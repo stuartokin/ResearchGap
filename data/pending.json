@@ -1,114 +1,289 @@
 [
  {
-  "id": "grey-walters-tortoises-first-autonomous-robots",
-  "field": "robotics",
+  "id": "welgemda-ribitol-first-limb-girdle-dystrophy-therapy",
+  "field": "life",
   "origin": "academic",
   "status": "landed",
-  "title": "Grey Walter's tortoises: first autonomous robots",
+  "title": "Welgemda (ribitol): first limb-girdle dystrophy therapy",
   "research": {
-   "year": 1948,
-   "what": "Neurophysiologist W. Grey Walter built small analogue-electronic robots with two valve 'neurons' to test how simple neural circuits could produce lifelike, exploratory behaviour. Origin: W. Grey Walter's Elmer and Elsie tortoises, Burden Neurological Institute, Bristol, 1948-49"
+   "year": 2018,
+   "what": "Preclinical work showed that oral ribitol, the sugar-alcohol substrate of the FKRP enzyme, restores glycosylation of alpha-dystroglycan in FKRP-deficient muscle models. Origin: Qi Long Lu's preclinical ribitol studies at Wake Forest University (c. 2018). This builds on 2016 work identifying ribitol-phosphate in alpha-dystroglycan. The sources name the lab but give no year, so the year is from my own recollection."
   },
   "change": {
-   "year": 1949,
-   "what": "Elmer and Elsie roamed freely, steered toward light, reacted to obstacles by touch and returned to recharge, so they are generally regarded as the first electronic autonomous robots with complex behaviour."
+   "year": 2026,
+   "what": "On 23 Nov 2026 the FDA approved Welgemda (ribitol, BBP-418) for LGMD2I/R9, the first approved therapy for any limb-girdle muscular dystrophy, with an immediate US launch."
   },
   "confidence": "medium",
-  "note": "They founded behaviour-based robotics and are cited as ancestors of Roomba-style robots, and Walter's 1950s successors were shown to the public at the 1951 Festival of Britain.",
+  "note": "A substrate-replacement small molecule moved from mouse and cell studies to the first approved treatment for a rare genetic muscle disease in about 8 years.",
   "refs": [
    {
-    "label": "University of Bristol: Grey Walter and his tortoises",
-    "url": "https://www.bristol.ac.uk/news/2008/212017945378.html",
+    "label": "FDA press release",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
     "status": "ok",
-    "checked": "2026-11-16"
+    "checked": "2026-11-30"
    },
    {
-    "label": "IEEE Spectrum: Meet the Roomba's Ancestor, the Cybernetic Tortoise",
-    "url": "https://spectrum.ieee.org/meet-roombas-ancestor-cybernetic-tortoise",
+    "label": "BridgeBio press release",
+    "url": "https://investor.bridgebio.com/news/news-details/2026/Welgemda-BBP-418-Ribitol-Receives-Traditional-Approval-as-the-First-and-Only-Treatment-for-Individuals-Living-with-LGMD2IR9/default.aspx",
     "status": "ok",
-    "checked": "2026-11-16"
+    "checked": "2026-11-30"
    },
    {
-    "label": "Wikipedia: History of robots (1940s)",
-    "url": "https://en.wikipedia.org/wiki/History_of_robots",
+    "label": "AJMC",
+    "url": "https://www.ajmc.com/view/fda-approves-oral-ribitol-for-lgmd2i-r9-a-first-in-limb-girdle-muscular-dystrophy",
     "status": "ok",
-    "checked": "2026-11-16"
+    "checked": "2026-11-30"
+   },
+   {
+    "label": "GlobeNewswire (MDA community release)",
+    "url": "https://www.manilatimes.net/2026/11/24/tmt-newswire/globenewswire/first-ever-treatment-for-limb-girdle-muscular-dystrophy-type-2ir9-approved-by-fda-a-milestone-for-a-community-that-has-waited-decades/2476665",
+    "status": "ok",
+    "checked": "2026-11-30"
    }
   ],
-  "subfield": "industrial",
-  "region": "uk",
+  "subfield": "medicines",
+  "region": "us",
+  "tags": [
+   "medicine",
+   "genetics"
+  ],
+  "readiness": {
+   "stage": "commercial",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "None of note; this is an oral small-molecule drug.",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "Welgemda",
+   "ribitol",
+   "BridgeBio",
+   "limb-girdle",
+   "FKRP"
+  ],
+  "proposed": "2026-11-30",
+  "attempts": 1
+ },
+ {
+  "id": "amazon-aurora-dsql-serverless-distributed-sql",
+  "field": "sw",
+  "origin": "industry",
+  "status": "landed",
+  "title": "Amazon Aurora DSQL: serverless distributed SQL",
+  "research": {
+   "year": 2012,
+   "what": "Globally consistent distributed SQL transactions across regions, as first described in Google's Spanner work, which depends on tightly synchronised clocks and strong consistency across geographies. Origin: Google Spanner (OSDI 2012), the lineage of globally consistent distributed SQL; the link to DSQL is my inference and AWS's own design papers are not cited here."
+  },
+  "change": {
+   "year": 2025,
+   "what": "AWS made Aurora DSQL generally available on 27 May 2025 as a PostgreSQL-compatible, serverless, active-active database with strong consistency across regions. It had been in preview since December 2024."
+  },
+  "confidence": "medium",
+  "note": "It brings multi-region strongly consistent SQL as a pay-per-use cloud service with no servers for customers to manage.",
+  "refs": [
+   {
+    "label": "AWS What's New: Amazon Aurora DSQL is now generally available (27 May 2025)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2025/05/amazon-aurora-dsql-generally-available",
+    "status": "ok",
+    "checked": "2026-11-30"
+   },
+   {
+    "label": "Aurora DSQL release notes (AWS documentation)",
+    "url": "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/release-notes.html",
+    "status": "ok",
+    "checked": "2026-11-30"
+   },
+   {
+    "label": "BigDATAwire: AWS announces general availability of Amazon Aurora DSQL",
+    "url": "https://www.bigdatawire.com/this-just-in/aws-announces-the-general-availability-of-amazon-aurora-dsql/",
+    "status": "ok",
+    "checked": "2026-11-30"
+   }
+  ],
+  "subfield": "apps",
+  "region": "us",
+  "readiness": {
+   "stage": "commercial",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "It is a managed multi-region database, so security rests on correct cloud access controls, private networking such as PrivateLink, and key management.",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "Aurora DSQL",
+   "distributed SQL",
+   "PostgreSQL",
+   "generally available",
+   "AWS"
+  ],
+  "proposed": "2026-11-30",
+  "attempts": 1
+ },
+ {
+  "id": "gemini-nano-scam-detection-in-chrome",
+  "field": "cyber",
+  "origin": "industry",
+  "status": "landed",
+  "title": "Gemini Nano scam detection in Chrome",
+  "research": {
+   "year": 2020,
+   "what": "Safe Browsing Enhanced Protection (real-time, proactive page checks) paired with a compact on-device LLM able to read and summarise risky web pages. Origin: Google Safe Browsing Enhanced Protection mode (2020) and the on-device Gemini Nano model (announced 2023)"
+  },
+  "change": {
+   "year": 2025,
+   "what": "Chrome 137 on desktop began using on-device Gemini Nano to analyse suspected tech-support scam pages for Enhanced Protection users, with signals sent to Safe Browsing for the verdict."
+  },
+  "confidence": "medium",
+  "note": "First mainstream browser use of an on-device LLM to catch previously unseen scam pages.",
+  "flags": {
+   "aiDriven": true
+  },
+  "refs": [
+   {
+    "label": "Google blog: Using AI to stop tech support scams in Chrome",
+    "url": "https://blog.google/security/using-ai-to-stop-tech-support-scams-in/",
+    "status": "ok",
+    "checked": "2026-11-30"
+   },
+   {
+    "label": "TechCrunch: Google rolls out AI tools to protect Chrome users against scams",
+    "url": "https://techcrunch.com/2025/05/08/google-rolls-out-ai-tools-to-protect-chrome-users-against-scams/",
+    "status": "ok",
+    "checked": "2026-11-30"
+   }
+  ],
+  "subfield": "network",
+  "region": "us",
+  "readiness": {
+   "stage": "commercial",
+   "basis": "ai-estimate"
+  },
+  "evidence_terms": [
+   "Chrome 137",
+   "Gemini Nano",
+   "Enhanced Protection",
+   "Safe Browsing"
+  ],
+  "proposed": "2026-11-30",
+  "attempts": 1
+ },
+ {
+  "id": "presseys-automatic-teacher-first-teaching-machine",
+  "field": "ai",
+  "origin": "academic",
+  "status": "landed",
+  "title": "Pressey's Automatic Teacher (first teaching machine)",
+  "research": {
+   "year": 1925,
+   "what": "Psychologist Sidney Pressey at Ohio State University developed a self-scoring multiple-choice machine that gave immediate feedback, shown to the American Psychological Association in 1924 and 1925. Origin: Pressey's self-scoring teaching machine, exhibited 1924/1925, described in School and Society (1926) and a second machine in 1927"
+  },
+  "change": {
+   "year": 1926,
+   "what": "Pressey filed a patent and published the 'Automatic Teacher' in 1926, then sought manufacturers; the machine was trialled in classrooms, though sales failed."
+  },
+  "confidence": "low",
+  "note": "An early adaptive-learning machine that presented content, took answers and gave feedback, a forerunner of intelligent tutoring; it is borderline as AI.",
+  "refs": [
+   {
+    "label": "Benjamin, A History of Teaching Machines",
+    "url": "https://aubreydaniels.com/sites/default/files/pdf/History%20of%20teaching%20machines.pdf",
+    "status": "ok",
+    "checked": "2026-11-30"
+   },
+   {
+    "label": "Slate: History of teaching machines",
+    "url": "https://slate.com/technology/2015/10/the-history-of-learning-machines-from-sidney-presser-and-b-f-skinner-to-mcgraw-hill.html",
+    "status": "ok",
+    "checked": "2026-11-30"
+   },
+   {
+    "label": "Watters: The Automatic Teacher",
+    "url": "https://medium.com/the-history-of-the-future-of-education/the-automatic-teacher-1c959c0c3325",
+    "status": "ok",
+    "checked": "2026-11-30"
+   }
+  ],
+  "subfield": "methods",
+  "region": "us",
   "readiness": {
    "stage": "pilot",
    "basis": "ai-estimate"
   },
   "security": {
    "expandsAttackSurface": false,
-   "note": "Hard-wired analogue control had no software or network link, so it had no cyber attack surface.",
+   "note": "A standalone mechanical device with no network or data exposure.",
    "basis": "ai-compiled"
   },
   "evidence_terms": [
-   "Grey Walter",
-   "Elmer and Elsie",
-   "Burden Neurological Institute",
-   "tortoises"
+   "Pressey",
+   "Automatic Teacher",
+   "teaching machine",
+   "Ohio State"
   ],
-  "proposed": "2026-11-16",
-  "attempts": 2
+  "proposed": "2026-11-30",
+  "attempts": 1
  },
  {
-  "id": "amazon-deepfleet-foundation-model-coordinating-warehouse-robots",
-  "field": "robotics",
-  "origin": "industry",
+  "id": "m-ssbauer-spectroscopy",
+  "field": "quantum",
+  "origin": "academic",
   "status": "landed",
-  "title": "Amazon DeepFleet: foundation model coordinating warehouse robots",
+  "title": "Mössbauer spectroscopy",
   "research": {
-   "year": 2025,
-   "what": "Amazon Robotics trained a suite of multi-agent foundation models on fleet movement data from hundreds of thousands of warehouse robots, to forecast and coordinate fleet movement. Origin: Amazon Robotics technical report 'DeepFleet: Multi-Agent Foundation Models for Mobile Robots', arXiv 2508.08574, August 2025."
+   "year": 1958,
+   "what": "Rudolf Mössbauer showed that atomic nuclei bound in a solid can emit and absorb gamma rays without recoil, which gives extremely sharp resonance lines. Origin: R. L. Mössbauer, Z. Physik 151, 124 (1958), doctoral work at Munich/Heidelberg under Maier-Leibnitz"
   },
   "change": {
-   "year": 2025,
-   "what": "Amazon announced around 30 June to 1 July 2025 that DeepFleet was in use to route its robot fleet across more than 300 sites, with a claimed 10% gain in robot travel efficiency."
+   "year": 1960,
+   "what": "The Pound–Rebka experiment in 1960 used the effect to measure gravitational redshift in the laboratory. Through the 1960s the technique then spread as a standard tool in solid-state physics, chemistry and materials research."
   },
   "confidence": "medium",
-  "note": "One of the first foundation models used in production to coordinate a very large mobile-robot fleet.",
+  "note": "It is a nuclear quantum effect that gave an analytical method sensitive to very small energy shifts. It was recognised with the 1961 Nobel Prize in Physics.",
   "refs": [
    {
-    "label": "Robotics 24/7: Amazon launches AI foundation model to power its robotic fleet",
-    "url": "https://www.robotics247.com/article/amazon_launches_new_ai_foundation_model_to_power_its_robotic_fleet_deploys_millionth_robot",
+    "label": "Springer: Mössbauer Spectroscopy chapter (1957/58 discovery, Pound–Rebka 1960, Nobel 1961)",
+    "url": "https://link.springer.com/chapter/10.1007/0-387-37590-2_5",
     "status": "ok",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
    },
    {
-    "label": "Digital Commerce 360: Amazon reveals DeepFleet",
-    "url": "https://www.digitalcommerce360.com/2025/07/03/amazon-deepfleet-ai-model-for-robotics/",
+    "label": "Stanford PH241: The Mössbauer Effect (1960s–70s applications)",
+    "url": "http://large.stanford.edu/courses/2022/ph241/spaugh2/",
     "status": "ok",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
    },
    {
-    "label": "arXiv: DeepFleet paper",
-    "url": "https://arxiv.org/abs/2508.08574",
+    "label": "RSC Education: The beginnings of Mössbauer spectroscopy",
+    "url": "https://edu.rsc.org/feature/the-beginnings-of-m%C3%B6ssbauer-spectroscopy/2020243.article",
     "status": "ok",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
    }
   ],
-  "subfield": "industrial",
-  "region": "us",
+  "subfield": "devices",
+  "region": "europe",
+  "tags": [
+   "nuclear"
+  ],
   "readiness": {
-   "stage": "scale",
+   "stage": "commercial",
    "basis": "ai-estimate"
   },
   "security": {
-   "expandsAttackSurface": true,
-   "note": "A single learned model steering a fleet of over a million robots creates one central point whose compromise or corrupted training data could disrupt operations.",
+   "expandsAttackSurface": false,
+   "note": "No direct cyber security implications.",
    "basis": "ai-compiled"
   },
   "evidence_terms": [
-   "DeepFleet",
-   "Amazon Robotics",
-   "foundation model",
-   "fleet"
+   "Mössbauer",
+   "gamma",
+   "Pound",
+   "Rebka"
   ],
-  "proposed": "2026-11-23",
+  "proposed": "2026-11-30",
   "attempts": 1
  }
 ]
