@@ -2,174 +2,16 @@
  "$schema": "./schema.json",
  "meta": {
   "title": "The Shrinking Gap from Research to Change",
-  "revision": 39,
+  "revision": 40,
   "version": "8.0",
-  "asOf": "2026-11-23",
+  "asOf": "2026-11-30",
   "horizonYears": 10,
   "startYear": 1925,
   "author": "Stuart Okin",
   "maintainedBy": "AI agents using Claude (Anthropic), without human review",
   "disclaimer": "Personal project by Stuart Okin, not affiliated with or endorsed by any employer. Data is compiled and maintained by AI agents without human review and may contain errors. Outlook years are AI estimates, not forecasts.",
-  "lastAgentRun": "2026-11-23T16:23Z",
+  "lastAgentRun": "2026-11-30T17:16Z",
   "changelog": [
-   {
-    "date": "2026-10-31",
-    "time": "01:34",
-    "revision": 26,
-    "summary": "AI levers researched for 2 technologies.",
-    "stats": {
-     "milestones": 479,
-     "sourceCited": 194,
-     "aiCompiled": 207,
-     "aiEstimate": 78,
-     "adoptionKnown": 76,
-     "landed": 379,
-     "regionKnown": 479
-    },
-    "usage": {
-     "calls": 8,
-     "inputTokens": 173468,
-     "outputTokens": 11194,
-     "searches": 14,
-     "model": "claude-sonnet-5-5"
-    },
-    "deepAudit": false,
-    "details": [
-     "levers   sodium-ion-grid-storage-at-scale: build; discovery, software, simulation",
-     "levers   robot-foundation-models-in-products: demo; simulation, software"
-    ]
-   },
-   {
-    "date": "2026-10-31",
-    "time": "02:07",
-    "revision": 26,
-    "summary": "Gemini research: 1 of 7 candidates passed the source checks and were queued for Claude's QA.",
-    "stats": {
-     "milestones": 479,
-     "sourceCited": 194,
-     "aiCompiled": 207,
-     "aiEstimate": 78,
-     "adoptionKnown": 76,
-     "landed": 379,
-     "regionKnown": 479
-    },
-    "usage": {
-     "calls": 0,
-     "inputTokens": 0,
-     "outputTokens": 0,
-     "searches": 0,
-     "model": "claude-sonnet-5-5"
-    },
-    "deepAudit": false,
-    "details": [
-     "pending  [gemini energy] First Nuclear Reactor in Western Europe (GLEEP)"
-    ]
-   },
-   {
-    "date": "2026-10-31",
-    "time": "02:13",
-    "revision": 27,
-    "summary": "7 added, 15 corrected, 0 outlook re-estimated, 1 disputed, 3 broken links.",
-    "stats": {
-     "milestones": 479,
-     "sourceCited": 198,
-     "aiCompiled": 203,
-     "aiEstimate": 78,
-     "adoptionKnown": 77,
-     "landed": 379,
-     "regionKnown": 479
-    },
-    "usage": {
-     "calls": 6,
-     "inputTokens": 669708,
-     "outputTokens": 45454,
-     "searches": 41,
-     "model": "claude-sonnet-5-5"
-    },
-    "deepAudit": false,
-    "details": [
-     "added: first-propane-fuelled-rocket-reaches-orbit-isar-spectrum",
-     "added: sodium-ion-grid-battery-system-goes-commercial-tener-sodium",
-     "added: mars-exploration-rovers-spirit-and-opportunity",
-     "added: international-space-station-first-resident-crew",
-     "added: point-contact-transistor",
-     "added: typex-rotor-cipher-machine-british",
-     "added: first-nuclear-reactor-in-western-europe-gleep",
-     "text-messaging-sms: source added",
-     "text-messaging-sms: source added",
-     "fibre-to-the-home: source added",
-     "global-satellite-phones: source added",
-     "software-defined-networking: source added",
-     "software-defined-networking: source added",
-     "ai-for-clean-energy-strategy: research.year 2025 → 2026",
-     "ai-for-clean-energy-strategy: source added",
-     "ai-for-clean-energy-strategy: source added",
-     "ai-for-clean-energy-strategy: sub-field ops → grids",
-     "machine-speed-flexibility-markets: source added",
-     "postscript-and-desktop-publishing: readiness commercial → scale",
-     "microsoft-windows: adoption estimate 1990",
-     "microsoft-windows: readiness commercial → scale",
-     "music-streaming: source added",
-     "disputed: fibre-to-the-home",
-     "tours: walk-through scripts refreshed (version 22)"
-    ]
-   },
-   {
-    "date": "2026-10-31",
-    "time": "02:16",
-    "revision": 27,
-    "summary": "AI levers researched for 2 technologies.",
-    "stats": {
-     "milestones": 479,
-     "sourceCited": 198,
-     "aiCompiled": 203,
-     "aiEstimate": 78,
-     "adoptionKnown": 77,
-     "landed": 379,
-     "regionKnown": 479
-    },
-    "usage": {
-     "calls": 8,
-     "inputTokens": 183830,
-     "outputTokens": 10140,
-     "searches": 15,
-     "model": "claude-sonnet-5-5"
-    },
-    "deepAudit": false,
-    "details": [
-     "levers   ai-for-clean-energy-strategy: rd; deploy, simulation, software, approvals",
-     "levers   network-wide-satellite-ai-tree-management-in-gb: demo; software, deploy"
-    ]
-   },
-   {
-    "date": "2026-10-31",
-    "time": "02:19",
-    "revision": 27,
-    "summary": "Stories researched for 4 milestones.",
-    "stats": {
-     "milestones": 479,
-     "sourceCited": 198,
-     "aiCompiled": 203,
-     "aiEstimate": 78,
-     "adoptionKnown": 77,
-     "landed": 379,
-     "regionKnown": 479
-    },
-    "usage": {
-     "calls": 10,
-     "inputTokens": 260308,
-     "outputTokens": 19819,
-     "searches": 23,
-     "model": "claude-sonnet-5-5"
-    },
-    "deepAudit": false,
-    "details": [
-     "story    bepirovirsen-first-antisense-drug-for-hepatitis-b",
-     "story    orca-t-tregzi-regulatory-t-cell-transplant-therapy",
-     "story    google-project-suncatcher-tpu-satellite-in-orbit",
-     "story    dynamic-line-rating-on-gb-transmission-lines"
-    ]
-   },
    {
     "date": "2026-10-31",
     "time": "02:33",
@@ -2278,6 +2120,188 @@
      "story    starcloud-1-first-llm-trained-in-orbit-on-an-h100",
      "story    escapade-low-cost-twin-smallsats-to-mars"
     ]
+   },
+   {
+    "date": "2026-11-30",
+    "time": "17:09",
+    "revision": 39,
+    "summary": "Gemini research: 0 of 1 candidates passed the source checks and were queued for Claude's QA.",
+    "stats": {
+     "milestones": 719,
+     "sourceCited": 527,
+     "aiCompiled": 114,
+     "aiEstimate": 78,
+     "adoptionKnown": 80,
+     "landed": 573,
+     "regionKnown": 719
+    },
+    "usage": {
+     "calls": 0,
+     "inputTokens": 0,
+     "outputTokens": 0,
+     "searches": 0,
+     "model": "claude-sonnet-5-5"
+    },
+    "deepAudit": false
+   },
+   {
+    "date": "2026-11-30",
+    "time": "17:16",
+    "revision": 40,
+    "summary": "10 added, 16 corrected, 0 outlook re-estimated, 0 disputed, 2 broken links.",
+    "stats": {
+     "milestones": 729,
+     "sourceCited": 541,
+     "aiCompiled": 110,
+     "aiEstimate": 78,
+     "adoptionKnown": 80,
+     "landed": 583,
+     "regionKnown": 729
+    },
+    "usage": {
+     "calls": 10,
+     "inputTokens": 722419,
+     "outputTokens": 52949,
+     "searches": 51,
+     "model": "claude-sonnet-5-5"
+    },
+    "deepAudit": false,
+    "details": [
+     "added: grey-walters-tortoises-first-autonomous-robots",
+     "added: amazon-deepfleet-foundation-model-coordinating-warehouse-robots",
+     "added: loop-transformer-flagship-llm-z-ai-glm-5-4",
+     "added: uk-6-ghz-automated-frequency-coordination-afc-wi-fi",
+     "added: agent2agent-a2a-protocol-for-ai-agents",
+     "added: openssh-10-0-defaults-to-ml-kem-post-quantum-key-exchange",
+     "added: first-ibm-quantum-system-two-outside-the-us-co-located-with-fugaku",
+     "added: eric-britains-first-robot",
+     "added: tunnel-esaki-diode",
+     "added: heart-lung-machine-and-open-heart-surgery",
+     "eavor-loop-first-commercial-closed-loop-geothermal-power-geretsried: broken source replaced (https://www.energie-experten.org/news/geothermie-in-geretsried-eavor-loop-erzeugt-erstmals-kommerziell-strom → https://geothermalinsider.com/learn/eavor-geothermal/)",
+     "upi-interoperable-instant-payment-interface-india: broken source replaced (https://www.sanskritiias.com/hindi/current-affairs/unified-payments-interface-upi → https://ies.gov.in/arthapedia/concept/unified-payments-interface-upi)",
+     "cochlear-implant: source added",
+     "cancer-immunotherapy: source added",
+     "car-t-cell-therapy: source added",
+     "reversible-pumped-storage-at-scale: source added",
+     "reversible-pumped-storage-at-scale: change.what updated",
+     "coradia-ilint-hydrogen-fuel-cell-passenger-train: note updated",
+     "20-ammonia-co-firing-in-a-large-commercial-coal-unit-jera-hekinan: change.what updated",
+     "eavor-loop-first-commercial-closed-loop-geothermal-power-geretsried: source added",
+     "eavor-loop-first-commercial-closed-loop-geothermal-power-geretsried: note updated",
+     "high-bandwidth-flash-hbf-for-ai-accelerators: source added",
+     "fugakunext-zettascale-ai-hpc-supercomputer-japan: source added",
+     "fugakunext-zettascale-ai-hpc-supercomputer-japan: sub-field chips → compute",
+     "fugakunext-zettascale-ai-hpc-supercomputer-japan: readiness pilot → research",
+     "fugakunext-zettascale-ai-hpc-supercomputer-japan: tags added"
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "time": "17:17",
+    "revision": 40,
+    "summary": "Gemini second opinion on 10 additions: 7 supported, 0 contradicted (disputed), 3 unclear, 2 guidance updates, security responses researched: 5 found, 9 open gaps.",
+    "stats": {
+     "milestones": 729,
+     "sourceCited": 541,
+     "aiCompiled": 110,
+     "aiEstimate": 78,
+     "adoptionKnown": 80,
+     "landed": 583,
+     "regionKnown": 729
+    },
+    "usage": {
+     "calls": 0,
+     "inputTokens": 0,
+     "outputTokens": 0,
+     "searches": 0,
+     "model": "claude-sonnet-5-5"
+    },
+    "deepAudit": false,
+    "details": [
+     "guidance: Supply Chain Security Guidance for Downstream Gas and Electricity",
+     "guidance: Draft NIST SP 2400-102e2026: Adversarial Machine Learning – A Taxonomy and Terminology of Attacks and Mitigations (initial public draft)",
+     "security: Agent2Agent (A2A) protocol for AI agents: Building A Secure Agentic AI Application Leveraging A2A Protocol (2025)",
+     "security: Legged inspection robots: Boston Dynamics Spot security measures sheet (spot-security.pdf) (2023)",
+     "security: Arm processors in laptops: Apple Platform Security Guide (edition adding Mac with Apple silicon boot process and startup disk security policy control) (2021)",
+     "security: Rakuten Mobile: first fully virtualised cloud-native Open RAN network: O-RAN Security Threat Modeling and Remediation Analysis v1.0 (O-RAN ALLIANCE Security Focus Group) (2021)",
+     "security: Transformer models: OpenAI GPT-2 staged release (withholding larger models over misuse concerns) (2019)",
+     "security gap: Amazon DeepFleet: foundation model coordinating warehouse robots",
+     "security gap: First IBM Quantum System Two outside the US, co-located with Fugaku",
+     "security gap: Trapped-ion commercial systems",
+     "security gap: Blade LFP battery",
+     "security gap: Commercial crew spaceflight",
+     "security gap: Horizon Robotics Journey 2: first Chinese automotive-grade AI chip in a production car",
+     "security gap: EUV lithography",
+     "security gap: Trapped-ion quantum computing",
+     "security gap: Wafer-scale AI chip",
+     "tours: walk-through scripts refreshed (version 37)"
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "time": "17:25",
+    "revision": 40,
+    "summary": "AI levers researched for 7 technologies.",
+    "stats": {
+     "milestones": 729,
+     "sourceCited": 541,
+     "aiCompiled": 110,
+     "aiEstimate": 78,
+     "adoptionKnown": 80,
+     "landed": 583,
+     "regionKnown": 729
+    },
+    "usage": {
+     "calls": 14,
+     "inputTokens": 193919,
+     "outputTokens": 20108,
+     "searches": 14,
+     "model": "claude-sonnet-5-5"
+    },
+    "deepAudit": false,
+    "details": [
+     "levers   spen-university-of-glasgow-cyber-defence-lab: rd; software, simulation",
+     "levers   ai-home-energy-agents: demo; software, simulation, deploy",
+     "levers   eu-ai-gigafactories-operational: approvals; simulation",
+     "levers   ntt-iown-apn-step3-regional-all-photonics-network: demo; deploy",
+     "levers   esa-moonlight-lunar-communications-and-navigation-service: build; simulation, deploy",
+     "levers   esa-space-rider-reusable-uncrewed-orbital-laboratory: demo; simulation",
+     "levers   sses-load-control-licence-assured-control-of-home-flexibility: approvals; approvals, software"
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "time": "17:29",
+    "revision": 40,
+    "summary": "Stories researched for 9 milestones.",
+    "stats": {
+     "milestones": 729,
+     "sourceCited": 541,
+     "aiCompiled": 110,
+     "aiEstimate": 78,
+     "adoptionKnown": 80,
+     "landed": 583,
+     "regionKnown": 729
+    },
+    "usage": {
+     "calls": 12,
+     "inputTokens": 310087,
+     "outputTokens": 28862,
+     "searches": 24,
+     "model": "claude-sonnet-5-5"
+    },
+    "deepAudit": false,
+    "details": [
+     "story    loop-transformer-flagship-llm-z-ai-glm-5-4",
+     "story    uk-6-ghz-automated-frequency-coordination-afc-wi-fi",
+     "story    agent2agent-a2a-protocol-for-ai-agents",
+     "story    htv-x1-japans-next-generation-iss-cargo-ship",
+     "story    waymo-driverless-robotaxi-rides-on-public-freeways",
+     "story    chinas-first-l3-conditional-self-driving-car-permits",
+     "story    nuzolvence-zoliflodacin-first-in-class-oral-gonorrhoea-drug",
+     "story    waskyra-first-gene-therapy-for-wiskott-aldrich-syndrome",
+     "story    jascayd-nerandomilast-first-pde4b-inhibitor-for-ipf"
+    ]
    }
   ],
   "adoptionDefinition": "Mainstream adoption: the year the technology reached widespread, routine use, roughly 10% or more of its potential market or standard practice in its sector.",
@@ -2357,7 +2381,11 @@
    "robotics|2025Q3": "2026-11-23",
    "life|2025Q3": "2026-11-23",
    "energy|2025Q2": "2026-11-23",
-   "hw|2025Q2": "2026-11-23"
+   "hw|2025Q2": "2026-11-23",
+   "sw|2025Q2": "2026-11-30",
+   "ai|2025Q2": "2026-11-30",
+   "quantum|2025Q2": "2026-11-30",
+   "cyber|2025Q2": "2026-11-30"
   },
   "researchFunnel": [
    {
@@ -2829,6 +2857,41 @@
     "rejected": 1,
     "retrying": 2,
     "date": "2026-11-23"
+   },
+   {
+    "agent": "claude",
+    "recent_proposed": 3,
+    "recent_queued": 3,
+    "recent_rejected": {},
+    "catchup_proposed": 8,
+    "catchup_queued": 5,
+    "catchup_rejected": {
+     "sources": 3
+    },
+    "backfill_proposed": 8,
+    "backfill_queued": 5,
+    "backfill_rejected": {
+     "sources": 3
+    },
+    "date": "2026-11-30"
+   },
+   {
+    "agent": "gemini",
+    "recent_proposed": 1,
+    "recent_queued": 0,
+    "recent_rejected": {
+     "duplicate": 1
+    },
+    "date": "2026-11-30"
+   },
+   {
+    "agent": "qa",
+    "confirmed_claude": 10,
+    "confirmed_gemini": 0,
+    "confirmed_deep": 0,
+    "rejected": 0,
+    "retrying": 5,
+    "date": "2026-11-30"
    }
   ],
   "secondOpinion": [
@@ -2998,6 +3061,20 @@
     "supported": 5,
     "not_supported": 3,
     "unclear": 4,
+    "unavailable": 0
+   },
+   {
+    "date": "2026-11-30",
+    "kind": "gemini-research",
+    "proposed": 1,
+    "queued": 0
+   },
+   {
+    "date": "2026-11-30",
+    "kind": "gemini-check",
+    "supported": 7,
+    "not_supported": 0,
+    "unclear": 3,
     "unavailable": 0
    }
   ],
@@ -4817,7 +4894,12 @@
     "expandsAttackSurface": true,
     "note": "Manufacturing concentration creates supply chain and integrity risks.",
     "basis": "ai-compiled",
-    "guidance": "hw"
+    "guidance": "hw",
+    "response": {
+     "none": true,
+     "checked": "2026-11-30",
+     "note": "I found no standard, guidance or product aimed at EUV lithography's own supply-chain or integrity risks; the closest items are export controls (Wassenaar EUV-mask entries, 2017–18, and the Dutch non-renewal of ASML's EUV licence in 2019), which limit who gets the tools and don't protect their integr"
+    }
    },
    "refs": [
     {
@@ -6098,7 +6180,16 @@
     "expandsAttackSurface": true,
     "note": "Prompt injection, data leakage and misuse at scale are new kinds of risk.",
     "basis": "ai-compiled",
-    "guidance": "ai"
+    "guidance": "ai",
+    "response": {
+     "title": "OpenAI GPT-2 staged release (withholding larger models over misuse concerns)",
+     "year": 2019,
+     "kind": "practice",
+     "url": "https://cdn.openai.com/GPT_2_August_Report.pdf",
+     "note": "From February 2019, OpenAI released its transformer-based GPT-2 in stages and withheld the larger models. This let it run misuse risk analyses, such as fake news, impersonation and automated abuse, before each larger model went out.",
+     "basis": "researched",
+     "checked": "2026-11-30"
+    }
    }
   },
   {
@@ -12857,7 +12948,12 @@
     "expandsAttackSurface": true,
     "note": "A large enough quantum computer would break today’s public-key cryptography.",
     "basis": "ai-compiled",
-    "guidance": "quantum"
+    "guidance": "quantum",
+    "response": {
+     "none": true,
+     "checked": "2026-11-30",
+     "note": "No standard, regulation, official guidance, product or established practice exists for trapped-ion quantum computing specifically; post-quantum cryptography (NIST FIPS 203/204/205) answers quantum computers of every kind, and the trapped-ion security work I found (shuttle-attack defences, an ECCWS 2"
+    }
    },
    "refs": [
     {
@@ -14852,7 +14948,12 @@
     "expandsAttackSurface": true,
     "note": "New model capabilities also help attackers find and exploit weaknesses.",
     "basis": "ai-compiled",
-    "guidance": "ai"
+    "guidance": "ai",
+    "response": {
+     "none": true,
+     "checked": "2026-11-30",
+     "note": "I found no standard, regulation, official guidance or product aimed specifically at wafer-scale AI chips; the closest items (Cerebras's disclosure policy, which covers services and APIs, and the SL5 draft for AI accelerators generally) are not specific to this technology."
+    }
    },
    "refs": [
     {
@@ -15926,7 +16027,12 @@
     "expandsAttackSurface": true,
     "note": "A large enough quantum computer would break today’s public-key cryptography.",
     "basis": "ai-compiled",
-    "guidance": "quantum"
+    "guidance": "quantum",
+    "response": {
+     "none": true,
+     "checked": "2026-11-30",
+     "note": "I found no standard, regulation, official guidance, product or established practice made specifically for trapped-ion systems. The public-key threat is covered by general post-quantum cryptography work, which applies to any quantum computer. The trapped-ion-specific items I found are academic propos"
+    }
    },
    "refs": [
     {
@@ -18327,7 +18433,16 @@
     "expandsAttackSurface": true,
     "note": "Robots operating on live networks combine physical and cyber risk.",
     "basis": "ai-compiled",
-    "guidance": "ot"
+    "guidance": "ot",
+    "response": {
+     "title": "Boston Dynamics Spot security measures sheet (spot-security.pdf)",
+     "year": 2023,
+     "kind": "product",
+     "url": "https://www.bostondynamics.com/sites/default/files/inline-files/spot-security.pdf",
+     "note": "Vendor sheet for the Spot legged inspection robot listing its built-in protections: TPM-bound encrypted storage, Secure Boot, TLS 1.2+ on the API, signed updates and an air-gap-ready mode. The 2023 date is the earliest I could verify, because the page says \"Last Updated: 2/28/2023\". An earlier versi",
+     "basis": "researched",
+     "checked": "2026-11-30"
+    }
    },
    "refs": [
     {
@@ -19836,7 +19951,12 @@
     "expandsAttackSurface": true,
     "note": "Battery management and dispatch systems are networked and remotely controllable.",
     "basis": "ai-compiled",
-    "guidance": "ot"
+    "guidance": "ot",
+    "response": {
+     "none": true,
+     "checked": "2026-11-30",
+     "note": "I found no standard, regulation, official guidance, product or practice made specifically for the Blade LFP battery. The closest result, BYD Battery's 2026 ISO/SAE 21434 certification, covers the company's general automotive cybersecurity management. The wider battery-storage and BMS security guidan"
+    }
    },
    "refs": [
     {
@@ -20282,6 +20402,30 @@
     "estimatedYear": 2028,
     "estimatedOn": "2026-10-27",
     "revisions": []
+   },
+   "aiLevers": {
+    "phase": "rd",
+    "bottleneck": "Lab announced Feb 2026 and still being set up; PhD talent pipelines take years, and no public evidence of validated tools ready for live networks.",
+    "levers": [
+     {
+      "k": "software",
+      "strength": "mid",
+      "note": "Machine learning could detect network anomalies and intrusions and automate alert triage in grid operational technology. Glasgow's cyber defence group already works on intelligent in-network protection."
+     },
+     {
+      "k": "simulation",
+      "strength": "low",
+      "note": "The partnership talks of testing ideas in real environments. A lab could replay attack scenarios on testbeds or emulated substation networks, but no public source confirms digital twins."
+     }
+    ],
+    "refs": [
+     {
+      "url": "https://www.cyber-cocoon.eu/project-members/",
+      "label": "CYBER-COCOON project members (University of Glasgow researcher profile)",
+      "quote": "developing intelligent in-network cyber-protection solutions for the critical networking infrastructure"
+     }
+    ],
+    "checked": "2026-11-30"
    }
   },
   {
@@ -20593,7 +20737,16 @@
     "expandsAttackSurface": true,
     "note": "Adds connected endpoints that need patching and secure configuration.",
     "basis": "ai-compiled",
-    "guidance": "hw"
+    "guidance": "hw",
+    "response": {
+     "title": "Apple Platform Security Guide (edition adding Mac with Apple silicon boot process and startup disk security policy control)",
+     "year": 2021,
+     "kind": "guidance",
+     "url": "https://www.securityweek.com/apple-platform-security-guide-gets-biggest-update-date/",
+     "note": "Apple's own guide was the first official document to describe the secure boot chain, LocalPolicy and Full/Reduced/Permissive security policies built for Arm-based Apple silicon Mac laptops; the year 2021 is inferred, not stated outright, because Dark Reading says the M1 Macs shipped \"last November\" ",
+     "basis": "researched",
+     "checked": "2026-11-30"
+    }
    },
    "refs": [
     {
@@ -23041,7 +23194,12 @@
    "security": {
     "expandsAttackSurface": true,
     "note": "Crewed commercial vehicles rely on software-heavy avionics and contractor ground systems. Cyber compromise could put crew safety at risk.",
-    "basis": "ai-compiled"
+    "basis": "ai-compiled",
+    "response": {
+     "none": true,
+     "checked": "2026-11-30",
+     "note": "I found no cybersecurity standard, regulation or guidance written specifically for commercial crew spaceflight; the closest items (SPD-5 in 2020, NASA-STD-1006 in 2019, NIST IR 8270, and the FAA human spaceflight occupant safety practices) cover space systems generally, not crewed commercial vehicle"
+    }
    },
    "refs": [
     {
@@ -23720,10 +23878,10 @@
    "confidence": "high",
    "note": "University research created a global medical device company.",
    "provenance": {
-    "verification": "ai-compiled",
+    "verification": "source-cited",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-11-30",
     "approximate": false
    },
    "region": "other",
@@ -23740,6 +23898,14 @@
    },
    "tags": [
     "medicine"
+   ],
+   "refs": [
+    {
+     "label": "Bionics Institute: Professor Graeme Clark AC",
+     "url": "https://www.bionicsinstitute.org/about/professor-graeme-clark-ac/",
+     "status": "ok",
+     "checked": "2026-11-30"
+    }
    ]
   },
   {
@@ -23762,10 +23928,10 @@
     "major": true
    },
    "provenance": {
-    "verification": "ai-compiled",
+    "verification": "source-cited",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-11-30",
     "approximate": false
    },
    "adoption": {
@@ -23786,7 +23952,15 @@
     "expandsAttackSurface": false,
     "note": "A drug therapy with no digital attack surface.",
     "basis": "ai-compiled"
-   }
+   },
+   "refs": [
+    {
+     "label": "Cancer Research Institute: Immune checkpoint inhibitors",
+     "url": "https://www.cancerresearch.org/immunotherapy-by-treatment-types/immunomodulators",
+     "status": "ok",
+     "checked": "2026-11-30"
+    }
+   ]
   },
   {
    "id": "car-t-cell-therapy",
@@ -23805,10 +23979,10 @@
    "confidence": "medium",
    "note": "Living drugs took nearly 25 years.",
    "provenance": {
-    "verification": "ai-compiled",
+    "verification": "source-cited",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-11-30",
     "approximate": false
    },
    "region": "other",
@@ -23824,7 +23998,15 @@
     "expandsAttackSurface": false,
     "note": "The cell manufacturing chain relies on digital chain-of-identity tracking, but the therapy itself adds little attack surface.",
     "basis": "ai-compiled"
-   }
+   },
+   "refs": [
+    {
+     "label": "Healio: FDA approves Kymriah as first CAR T-cell therapy",
+     "url": "https://www.healio.com/news/hematology-oncology/20170830/fda-approves-kymriah-as-first-chimeric-antigen-receptor-tcell-therapy",
+     "status": "ok",
+     "checked": "2026-11-30"
+    }
+   ]
   },
   {
    "id": "reversible-pumped-storage-at-scale",
@@ -23838,15 +24020,15 @@
    },
    "change": {
     "year": 1965,
-    "what": "Cruachan, the world’s first large reversible pumped-storage station, opens."
+    "what": "Cruachan, billed as the first reversible pumped-storage hydro station of its scale in the world, is officially opened by the Queen on 15 October 1965."
    },
    "confidence": "medium",
    "note": "Still one of GB’s largest stores of electricity.",
    "provenance": {
-    "verification": "ai-compiled",
+    "verification": "source-cited",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-11-30",
     "approximate": false
    },
    "region": "uk",
@@ -23870,7 +24052,15 @@
     "note": "Battery management and dispatch systems are networked and remotely controllable.",
     "basis": "ai-compiled",
     "guidance": "ot"
-   }
+   },
+   "refs": [
+    {
+     "label": "Visit Cruachan: History",
+     "url": "https://www.visitcruachan.co.uk/history/",
+     "status": "ok",
+     "checked": "2026-11-30"
+    }
+   ]
   },
   {
    "id": "solar-thermal-power-stations",
@@ -25539,6 +25729,40 @@
     "estimatedYear": 2028,
     "estimatedOn": "2026-10-27",
     "revisions": []
+   },
+   "aiLevers": {
+    "phase": "demo",
+    "bottleneck": "No proven way to let agents safely control home energy devices: lab work ignores real-world constraints; Ofgem's AI assurance, consumer and data rules are forming.",
+    "levers": [
+     {
+      "k": "software",
+      "strength": "high",
+      "note": "LLM-based agents are the product: orchestrators and specialist agents schedule EV charging, heat pumps, batteries and appliances against tariffs and grid limits, and integrate with supplier and device platforms."
+     },
+     {
+      "k": "simulation",
+      "strength": "mid",
+      "note": "Agent controllers are tested in simulated homes (price, comfort, feeder limits) before real use. Simulating many homes could also test regulatory rules, but that is only a proposal."
+     },
+     {
+      "k": "deploy",
+      "strength": "mid",
+      "note": "Once installed, agents run day-to-day dispatch of home flexibility against dynamic tariffs and real-time conditions. Vendors such as Zendure claim wide integration, but independent real-world evidence is thin."
+     }
+    ],
+    "refs": [
+     {
+      "url": "https://arxiv.org/html/2608.09029",
+      "label": "arXiv: Physically Constrained Agentic AI for Energy Scheduling",
+      "quote": "does not model humidity, heat-pump cycling and ramping, battery state of charge"
+     },
+     {
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-05/ethical-ai-use-in-the-energy-sector.pdf",
+      "label": "Ofgem: Ethical AI use in the energy sector (version 2)",
+      "quote": "AI can process highly granular energy consumption data."
+     }
+    ],
+    "checked": "2026-11-30"
    }
   },
   {
@@ -31179,25 +31403,25 @@
     "what": "The iLint began regular passenger service on 16 September 2018 between Cuxhaven, Bremerhaven, Bremervörde and Buxtehude in Lower Saxony."
    },
    "confidence": "medium",
-   "note": "It was the world's first fuel-cell passenger train in regular service, a way to replace diesel on non-electrified rail.",
+   "note": "Later reliability problems: by Aug 2025 only four of the 14 Lower Saxony trainsets were running because replacement fuel-cell modules had not arrived. Lower Saxony has also chosen battery trains for its next stage.",
    "refs": [
     {
      "label": "bahnimbild: iLINT: Weltweit erster Wasserstoffzug im Fahrgastbetrieb",
      "url": "https://bahnimbild.wordpress.com/2018/09/16/ilint-weltweit-erster-wasserstoffzug-im-fahrgastbetrieb/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "electrive.net: Mitfahrt im H2-Zug Coradia iLint von Alstom",
      "url": "https://www.electrive.net/2017/11/06/mitfahrt-im-h2-zug-coradia-ilint-von-alstom-video/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "Alstom: Coradia iLint, the world's first hydrogen-powered passenger train",
      "url": "https://www.alstom.com/solutions/rolling-stock/alstom-coradia-ilint-worlds-1st-hydrogen-powered-passenger-train",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "grids",
@@ -31211,7 +31435,8 @@
    },
    "gb": {
     "status": "not-yet",
-    "basis": "ai-estimate"
+    "basis": "ai-estimate",
+    "note": "This is relevant to GB rail decarbonisation on non-electrified lines, and to hydrogen supply chains and the hydrogen versus battery trade-off. I found no GB passenger deployment in my searches, so the status is low confidence."
    },
    "security": {
     "expandsAttackSurface": false,
@@ -31222,7 +31447,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -31256,19 +31481,19 @@
      "label": "National Energy Administration (NEA): commercial operation announcement, 6 Dec 2023",
      "url": "https://www.nea.gov.cn/2023-12/06/c_1310753869.htm",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "Xinhua: 高温气冷堆打开核电发展新空间",
      "url": "http://www.news.cn/politics/20241227/5da72677299747719e35ada8adad1410/c.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "Cinie: operating experience talk by Huaneng Shidaowan (prototype and timeline)",
      "url": "https://www.cinie.net/article/53783.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "grids",
@@ -31283,7 +31508,8 @@
    },
    "gb": {
     "status": "not-yet",
-    "basis": "ai-estimate"
+    "basis": "ai-estimate",
+    "note": "The UK AMR programme has chosen HTGR for a demonstration by the early 2030s, so HTR-PM is the nearest operating reference plant. It also supplies high-temperature industrial heat. HTR-PM is a demonstrator with two reactors, so I rate readin"
    },
    "security": {
     "expandsAttackSurface": false,
@@ -31294,7 +31520,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -31331,19 +31557,19 @@
      "label": "Chinese Academy of Sciences / Science and Technology Daily: 世界唯一运行的钍基熔盐堆实现钍铀核燃料转换",
      "url": "https://www.cas.cn/cm/202511/t20251103_5087041.shtml",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "Tencent News: 中国将建造全球首座钍基熔盐堆核电站 (licence June 2023, criticality Oct 2023)",
      "url": "https://news.qq.com/rain/a/20240731A08CK600",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "Wikipedia: TMSR (Chinese reactor project)",
      "url": "https://en.wikipedia.org/wiki/TMSR_(Chinese_reactor_project)",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "grids",
@@ -31357,7 +31583,8 @@
    },
    "gb": {
     "status": "not-yet",
-    "basis": "ai-estimate"
+    "basis": "ai-estimate",
+    "note": "There is no GB deployment. UK-Denmark thorium work at NNL with Copenhagen Atomics exists, but MSRs are far from GB grid deployment. Relevance is long-term advanced-reactor options."
    },
    "security": {
     "expandsAttackSurface": false,
@@ -31368,7 +31595,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -31392,7 +31619,7 @@
    },
    "change": {
     "year": 2024,
-    "what": "From 1 April 2024 JERA and IHI burned a 20% (by heat) ammonia blend in the 1 GW Unit 4 of the Hekinan coal plant, the first such test in a large commercial unit, and the trial finished in June 2024 with no worsening of NOx and about 20% lower SOx."
+    "what": "JERA and IHI achieved a 20% (by heat) ammonia substitution at the 1 GW Unit 4 of the Hekinan coal plant on 10 April 2024, the first such test in a large commercial unit. The trial concluded in June 2024 with no worse NOx and about 20% lower SOx."
    },
    "confidence": "high",
    "note": "Shows ammonia can displace part of coal in existing boilers by retrofitting burners; commercial operation is planned from about FY2027.",
@@ -31402,19 +31629,19 @@
      "label": "NEDO press release: JERA碧南火力発電所における燃料アンモニア転換実証試験を開始",
      "url": "https://www.nedo.go.jp/news/press/AA5_101733.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "Nikkei: JERA、石炭火力発電にアンモニア混焼の実証実験終了",
      "url": "https://www.nikkei.com/article/DGXZQOUC26B5B0W4A620C2000000/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "Nikkei ESG: JERA、アンモニア混焼を商用化へ",
      "url": "https://project.nikkeibp.co.jp/ESG/atcl/column/00005/021200555/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "grids",
@@ -31425,7 +31652,8 @@
    },
    "gb": {
     "status": "not-yet",
-    "basis": "ai-estimate"
+    "basis": "ai-estimate",
+    "note": "There is no GB coal fleet left, so this has no direct application. It matters as evidence for ammonia as a hydrogen carrier and fuel for dispatchable thermal plant, and for the cost of low-carbon thermal generation."
    },
    "security": {
     "expandsAttackSurface": false,
@@ -31436,7 +31664,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -31463,26 +31691,33 @@
     "what": "In early December 2025 the Eavor-Loop in Geretsried, Bavaria began feeding electricity into the German public grid, the first commercial closed-loop geothermal plant, using two vertical wells with twelve lateral branches and an ORC unit."
    },
    "confidence": "high",
-   "note": "Closed-loop design needs no contact with deep groundwater or reservoir permeability, so it can be sited without discovery risk.",
+   "note": "Only partial commercial operation: the first of four planned loops is on stream and output is far below the 8.2 MWe / 64 MWth design.",
    "desnz": "asset",
    "refs": [
     {
      "label": "IWR: Eavor-Loop in Geretsried liefert erstmals Strom",
      "url": "https://www.iwr.de/news/eavor-loop-in-geretsried-liefert-erstmals-strom-durchbruch-fuer-closed-loop-geothermie-und-grundlastfaehige-energie-news39453",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
-     "label": "energie-experten.org: Geothermie in Geretsried: Eavor-Loop erzeugt erstmals kommerziell Strom!",
-     "url": "https://www.energie-experten.org/news/geothermie-in-geretsried-eavor-loop-erzeugt-erstmals-kommerziell-strom",
+     "label": "Geothermal Insider – Eavor Geothermal: company profile (founded 2017; Alberta loop; Geretsried grid power Dec 2025)",
+     "url": "https://geothermalinsider.com/learn/eavor-geothermal/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30",
+     "replaced": "https://www.energie-experten.org/news/geothermie-in-geretsried-eavor-loop-erzeugt-erstmals-kommerziell-strom"
     },
     {
      "label": "Bayern Innovativ: Geothermieprojekt in Geretsried gestartet",
      "url": "https://www.bayern-innovativ.de/emagazin/detail/geothermieprojekt-in-geretsried-gestartet",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "https://www.powermag.com/eavors-first-of-its-kind-closed-loop-geothermal-project-produces-grid-power-in-germany/",
+     "url": "https://www.powermag.com/eavors-first-of-its-kind-closed-loop-geothermal-project-produces-grid-power-in-germany/",
+     "status": "ok",
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "grids",
@@ -31493,7 +31728,8 @@
    },
    "gb": {
     "status": "not-yet",
-    "basis": "ai-estimate"
+    "basis": "ai-estimate",
+    "note": "Closed-loop geothermal could give firm, low-carbon heat and power without needing aquifers, which is relevant to GB heat networks and baseload. No Eavor-type loop is operating in GB yet, and the Geretsried output is still small."
    },
    "security": {
     "expandsAttackSurface": false,
@@ -31504,7 +31740,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -31560,13 +31796,13 @@
      "label": "All Things Distributed: Reinventing virtualization with the AWS Nitro System",
      "url": "https://www.allthingsdistributed.com/2020/09/reinventing-virtualization-with-nitro.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "GeekWire: AWS unveils bare-metal instances (Nitro)",
      "url": "https://www.geekwire.com/2017/thats-metal-amazon-web-services-unveils-bare-metal-instances-ec2-compute-customers/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "chips",
@@ -31584,7 +31820,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -31620,13 +31856,13 @@
      "label": "量子位: 3年完成2款云端AI芯片研发量产，百度造芯为什么这么快？",
      "url": "https://www.qbitai.com/2021/10/29136.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "新浪科技/雷峰网: 百度昆仑AI芯片进一步展示“杀手锏”应用",
      "url": "https://tech.sina.cn/2020-04-02/detail-iimxxsth3318363.d.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "chips",
@@ -31644,7 +31880,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -31677,19 +31913,19 @@
      "label": "IT之家: 龙芯首款自主指令集 CPU 3A5000 发布",
      "url": "https://www.ithome.com/0/564/663.htm",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "快科技 (MyDrivers): 龙芯3A5000正式发布：首款自主指令系统LoongArch处理器",
      "url": "https://news.mydrivers.com/1/771/771338.htm",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "雷锋网 (Leiphone): 历史性突破！龙芯发布完全自主指令集架构LoongArch",
      "url": "https://www.leiphone.com/category/chips/t6IQJcIpORezKdqb.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "chips",
@@ -31707,7 +31943,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -31740,13 +31976,19 @@
      "label": "Sandisk press release: collaboration with SK hynix on HBF standardization",
      "url": "https://www.sandisk.com/company/newsroom/press-releases/2025/2025-08-06-sandisk-to-collaborate-with-sk-hynix-to-drive-standardization-of-high-bandwidth-flash-memory-technology",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "SDxCentral: SK Hynix, Sandisk unveil first standard for high-bandwidth flash",
      "url": "https://www.sdxcentral.com/news/sk-hynix-sandisk-unveil-first-standard-for-high-bandwidth-flash/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "https://www.sdxcentral.com/news/sk-hynix-sandisk-unveil-first-standard-for-high-bandwidth-flash/",
+     "url": "https://www.sdxcentral.com/news/sk-hynix-sandisk-unveil-first-standard-for-high-bandwidth-flash/",
+     "status": "ok",
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "chips",
@@ -31769,7 +32011,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -31783,7 +32025,7 @@
     "label": "Sandisk press release: collaboration with SK hynix on HBF standardization",
     "url": "https://www.sandisk.com/company/newsroom/press-releases/2025/2025-08-06-sandisk-to-collaborate-with-sk-hynix-to-drive-standardization-of-high-bandwidth-flash-memory-technology",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-11-30"
    },
    "flags": {},
    "aiLevers": {
@@ -31842,20 +32084,27 @@
      "label": "DatacenterDynamics: Riken partners with Nvidia and Fujitsu for FugakuNEXT",
      "url": "https://www.datacenterdynamics.com/en/news/japans-riken-partners-with-nvidia-and-fujitsu-for-zettascale-fugakunext-supercomputer/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "Notebookcheck: FugakuNEXT, Japan's $740 million zetta-scale supercomputer",
      "url": "https://www.notebookcheck.net/FugakuNEXT-Japan-s-740-million-supercomputer-aims-for-zetta-scale-performance-with-Nvidia-GPUs.1094896.0.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "https://www.riken.jp/en/news_pubs/news/2025/20250822_1/index.html",
+     "url": "https://www.riken.jp/en/news_pubs/news/2025/20250822_1/index.html",
+     "status": "ok",
+     "checked": "2026-11-30"
     }
    ],
-   "subfield": "chips",
+   "subfield": "compute",
    "region": "asia",
    "readiness": {
-    "stage": "pilot",
-    "basis": "ai-estimate"
+    "stage": "research",
+    "basis": "ai-estimate",
+    "checked": "2026-11-30"
    },
    "security": {
     "expandsAttackSurface": false,
@@ -31871,7 +32120,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -31885,9 +32134,13 @@
     "label": "DatacenterDynamics: Riken partners with Nvidia and Fujitsu for FugakuNEXT",
     "url": "https://www.datacenterdynamics.com/en/news/japans-riken-partners-with-nvidia-and-fujitsu-for-zettascale-fugakunext-supercomputer/",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-11-30"
    },
-   "flags": {}
+   "flags": {},
+   "tags": [
+    "semiconductors",
+    "ai-models"
+   ]
   },
   {
    "id": "webassembly-in-all-major-browsers",
@@ -31910,13 +32163,13 @@
      "label": "BleepingComputer: All Major Browsers Now Support WebAssembly (Nov 2017)",
      "url": "https://www.bleepingcomputer.com/news/security/all-major-browsers-now-support-webassembly/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "Bytecode Alliance: 10 Years of Wasm: A Retrospective",
      "url": "https://bytecodealliance.org/articles/ten-years-of-webassembly-a-retrospective",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "apps",
@@ -31934,7 +32187,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -31970,13 +32223,13 @@
      "label": "Google AI Blog: Federated Learning: Collaborative Machine Learning without Centralized Training Data",
      "url": "https://ai.googleblog.com/2017/04/federated-learning-collaborative.html?m=1",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "InfoWorld: Android Gboard smartens up with federated machine learning",
      "url": "https://www.infoworld.com/article/2259200/android-gboard-smartens-up-with-federated-machine-learning.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "apps",
@@ -31994,7 +32247,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -32026,13 +32279,13 @@
      "label": "Red Hat press release: Red Hat, Codenvy and Microsoft Collaborate on Language Server Protocol",
      "url": "https://www.redhat.com/en/about/press-releases/red-hat-codenvy-and-microsoft-collaborate-language-server-protocol",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "SD Times: Codenvy, Microsoft and Red Hat collaborate on Language Server Protocol",
      "url": "https://sdtimes.com/che/codenvy-microsoft-red-hat-collaborate-language-server-protocol/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "apps",
@@ -32050,7 +32303,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -32083,19 +32336,19 @@
      "label": "OSCHINA: TiDB 1.0 GA released (Chinese)",
      "url": "https://www.oschina.net/news/89638/tidb-1-0-ga-released",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "PingCAP docs: TiDB 1.0 release notes (Chinese)",
      "url": "https://docs.pingcap.com/zh/tidb/stable/release-1.0-ga/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "Tencent Cloud Developer: distributed databases in finance (Chinese)",
      "url": "https://cloud.tencent.cn/developer/article/1020277",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "apps",
@@ -32113,7 +32366,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -32146,19 +32399,19 @@
      "label": "Preferred Networks press release: Optuna beta released (Japanese)",
      "url": "https://www.preferred.jp/ja/news/pr20181203-2",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "@IT: PFN publishes hyperparameter optimisation library (Japanese)",
      "url": "https://atmarkit.itmedia.co.jp/ait/articles/1812/05/news042.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "Preferred Networks press release: Optuna v1.0 (Japanese)",
      "url": "https://www.preferred.jp/ja/news/pr20200114",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "apps",
@@ -32176,7 +32429,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -32209,19 +32462,19 @@
      "label": "Tencent Cloud Developer: Mini Programs officially released 9 January (Chinese)",
      "url": "https://cloud.tencent.com/developer/article/1153470",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "Sohu/36Kr: when WeChat Mini Programs began (Chinese)",
      "url": "https://www.sohu.com/a/500564515_121262956",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "MBA智库百科: 微信小程序 development timeline (Chinese)",
      "url": "https://wiki.mbalib.com/wiki/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "apps",
@@ -32239,7 +32492,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -32269,22 +32522,23 @@
    "note": "An open payments API and protocol that became the world's largest real-time payment system by volume, a model for public digital infrastructure.",
    "refs": [
     {
-     "label": "Sanskriti IAS: UPI explainer (Hindi)",
-     "url": "https://www.sanskritiias.com/hindi/current-affairs/unified-payments-interface-upi",
+     "label": "Arthapedia (Indian Economic Service): Unified Payments Interface (UPI)",
+     "url": "https://ies.gov.in/arthapedia/concept/unified-payments-interface-upi",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30",
+     "replaced": "https://www.sanskritiias.com/hindi/current-affairs/unified-payments-interface-upi"
     },
     {
      "label": "PIB: UPI completes 10 years (English)",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257087&reg=48&lang=2",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "PIB: UPI 10 years, launched 25 August 2016 (English)",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2302657&reg=48&lang=2",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "apps",
@@ -32302,7 +32556,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -32335,13 +32589,13 @@
      "label": "PEP 779 – Criteria for supported status for free-threaded Python (peps.python.org)",
      "url": "https://peps.python.org/779",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "Phoronix: Python 3.14 Released With Performance Improvements, Free-Threading & Zstd",
      "url": "https://www.phoronix.com/news/Python-3.14",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "apps",
@@ -32359,7 +32613,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -32415,13 +32669,13 @@
      "label": "Sina Finance: 华为原生鸿蒙HarmonyOS NEXT正式发布",
      "url": "https://finance.sina.com.cn/roll/2024-10-22/doc-inctmwys1413420.shtml",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "Chinese Wikipedia: 鸿蒙操作系统5",
      "url": "https://zh.wikipedia.org/zh-hans/%E9%B8%BF%E8%92%99%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F5",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "apps",
@@ -32439,7 +32693,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -32475,13 +32729,13 @@
      "label": "RunPod: Introduction to vLLM and PagedAttention",
      "url": "https://www.runpod.io/blog/introduction-to-vllm-and-pagedattention",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     },
     {
      "label": "UC Berkeley EECS tech report EECS-2025-192: vLLM: An Efficient Inference Engine for Large Language Models",
      "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2025/EECS-2025-192.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-11-30"
     }
    ],
    "subfield": "apps",
@@ -32508,7 +32762,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-11-30",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -33210,7 +33464,12 @@
    "security": {
     "expandsAttackSurface": true,
     "note": "Embedding AI processors in connected vehicles adds in-car compute and over-the-air update paths that attackers could target.",
-    "basis": "ai-compiled"
+    "basis": "ai-compiled",
+    "response": {
+     "none": true,
+     "checked": "2026-11-30",
+     "note": "No security standard, regulation, guidance or product aimed specifically at Journey 2 turned up; Horizon's ISO/SAE 21434 certification covers the company's processes, its CATARC trusted-security certification is for Journey 5, and its vulnerability-reporting page covers all products."
+    }
    },
    "provenance": {
     "verification": "source-cited",
@@ -33485,6 +33744,30 @@
    },
    "flags": {
     "disputed": true
+   },
+   "aiLevers": {
+    "phase": "approvals",
+    "bottleneck": "Evaluating bids and signing contracts after the 12 Nov 2026 close, with national co-funding secured and most public money only arriving from the 2028–2035 budget.",
+    "levers": [
+     {
+      "k": "simulation",
+      "strength": "low",
+      "note": "Digital-twin and thermal/power simulation can support site design, cooling layouts and grid-impact studies for gigawatt-class campuses. Applicability is inferred; the sources do not describe it."
+     }
+    ],
+    "refs": [
+     {
+      "url": "https://www.constructionindustry.ai/analysis/eu-ai-gigafactories-call-seven-sites-30-billion",
+      "label": "Construction Industry AI – EU AI Gigafactories call analysis",
+      "quote": "the bulk of the funds will come from the next Multiannual Financial Framework (2028–2035)"
+     },
+     {
+      "url": "https://ieu-monitoring.com/editorial/eu-launches-e30bn-ai-gigafactories-drive-to-close-europes-computing-gap/1246855",
+      "label": "EU AI Gigafactories call: next steps (30 July 2026 release)",
+      "quote": "Selected AI Gigafactories are expected to begin operations within a maximum of 18 months from the signature."
+     }
+    ],
+    "checked": "2026-11-30"
    }
   },
   {
@@ -34898,7 +35181,16 @@
    "security": {
     "expandsAttackSurface": true,
     "note": "Open interfaces and multi-vendor cloud software widen the supply chain and the software attack surface compared with closed RAN.",
-    "basis": "ai-compiled"
+    "basis": "ai-compiled",
+    "response": {
+     "title": "O-RAN Security Threat Modeling and Remediation Analysis v1.0 (O-RAN ALLIANCE Security Focus Group)",
+     "year": 2021,
+     "kind": "standard",
+     "url": "https://www.o-ran.org/blog/o-ran-alliance-introduces-33-new-specifications-released-since-march-2021",
+     "note": "This O-RAN ALLIANCE technical report is the first published O-RAN-specific security specification. It lists the assets to protect, the vulnerabilities and threats in Open RAN components and interfaces, and security principles for building a secure end-to-end system. The O-RAN Security Task Group ann",
+     "basis": "researched",
+     "checked": "2026-11-30"
+    }
    },
    "provenance": {
     "verification": "source-cited",
@@ -35400,7 +35692,36 @@
     "status": "ok",
     "checked": "2026-10-31"
    },
-   "flags": {}
+   "flags": {},
+   "aiLevers": {
+    "phase": "demo",
+    "bottleneck": "Turning proven proof-of-concept on-demand optical path control, wavelength conversion and exchange/gateway equipment into economical, interoperable commercial products for regional coverage by about 2028.",
+    "levers": [
+     {
+      "k": "deploy",
+      "strength": "low",
+      "note": "Automated on-demand provisioning cuts the field work needed to connect users. That helps roll-out and operations, but the sources describe it as automation rather than AI."
+     }
+    ],
+    "refs": [
+     {
+      "url": "https://ntt-review.jp/archive/ntttechnical.php?contents=ntr202601fa1_s.html",
+      "label": "NTT Technical Review, Efforts toward Deployment and Dissemination of IOWN APN step3",
+      "quote": "planned for commercial deployment around 2028"
+     },
+     {
+      "url": "https://group.ntt/en/newsrelease/2025/04/25/250425a.html",
+      "label": "NTT press release, 25 April 2025 (on-demand APN connection PoC)",
+      "quote": "launching APN Step 3 services in fiscal year 2028 and beyond"
+     },
+     {
+      "url": "https://ntt-review.jp/archive/ntttechnical.php?contents=ntr202601fa3.html",
+      "label": "NTT Technical Review, Control Technologies Supporting APN step3",
+      "quote": "intelligently control APN equipment"
+     }
+    ],
+    "checked": "2026-11-30"
+   }
   },
   {
    "id": "ambient-iot-battery-free-cellular-devices-3gpp-rel-19-20",
@@ -35587,7 +35908,36 @@
     "status": "ok",
     "checked": "2026-10-31"
    },
-   "flags": {}
+   "flags": {},
+   "aiLevers": {
+    "phase": "build",
+    "bottleneck": "Lunar Pathfinder is still in assembly and test, awaiting a Firefly Blue Ghost ride; the Moonlight constellation remains in design and procurement.",
+    "levers": [
+     {
+      "k": "simulation",
+      "strength": "mid",
+      "note": "Digital-twin and simulation models of lunar orbits, link budgets and navigation accuracy could support constellation design and LunaNet interoperability testing. Sources don't describe AI use; plausible application."
+     },
+     {
+      "k": "deploy",
+      "strength": "low",
+      "note": "Machine-learning scheduling of relay passes and automated anomaly detection could help operate a shared pay-per-use relay once the satellites fly. This is a possible use the sources don't describe."
+     }
+    ],
+    "refs": [
+     {
+      "url": "https://bsgn.esa.int/service/lunar-pathfinder/",
+      "label": "ESA BSGN – Lunar Pathfinder",
+      "quote": "securing the path to Launch Not Earlier Than November 2026"
+     },
+     {
+      "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/lunar-science-tech-demos/lunar-pathfinder",
+      "label": "ESA – Lunar Pathfinder: Europe's first step towards a connected Moon (12 Oct 2026)",
+      "quote": "Lunar Pathfinder is the first element of Moonlight"
+     }
+    ],
+    "checked": "2026-11-30"
+   }
   },
   {
    "id": "softbank-sceye-stratospheric-haps-mobile-service",
@@ -36666,7 +37016,31 @@
     "status": "ok",
     "checked": "2026-10-31"
    },
-   "flags": {}
+   "flags": {},
+   "aiLevers": {
+    "phase": "demo",
+    "bottleneck": "Qualifying the descent and landing system: a full-scale parafoil drop test failed, an investigation board is reviewing the cause, and the schedule will be reassessed.",
+    "levers": [
+     {
+      "k": "simulation",
+      "strength": "mid",
+      "note": "Descent, parafoil and re-entry models can be run against drop-test data. Machine-learning surrogates could help find the cause of the parafoil detachment and cut the number of repeat physical tests."
+     }
+    ],
+    "refs": [
+     {
+      "url": "https://europeanspaceflight.com/esa-provides-new-details-on-failed-space-rider-drop-test/",
+      "label": "European Spaceflight – ESA Provides New Details on Failed Space Rider Drop Test",
+      "quote": "an investigation board had been established to determine the cause of the failure"
+     },
+     {
+      "url": "https://europeanspaceflight.com/inaugural-space-rider-flight-to-occur-in-2028/",
+      "label": "European Spaceflight – Inaugural Space Rider Flight to Occur in 2028",
+      "quote": "all flight hardware has been manufactured and is currently awaiting integration or undergoing verification testing"
+     }
+    ],
+    "checked": "2026-11-30"
+   }
   },
   {
    "id": "zipline-national-drone-delivery-of-blood-rwanda",
@@ -38505,6 +38879,35 @@
     "url": "https://www.ofgem.gov.uk/consultation/smart-secure-electricity-systems-implementing-load-control-licensing-regime",
     "status": "ok",
     "checked": "2026-10-31"
+   },
+   "aiLevers": {
+    "phase": "approvals",
+    "bottleneck": "Finalising the legal regime (regulations, licence conditions, cyber guidance, Ofgem's application process) before applications open end-2026 and the licence becomes mandatory around end-2027.",
+    "levers": [
+     {
+      "k": "approvals",
+      "strength": "low",
+      "note": "Ofgem has nine months per application, processed in order. AI could triage evidence and check completeness against cyber criteria; licence decisions stay with Ofgem and the Security Governance Group."
+     },
+     {
+      "k": "software",
+      "strength": "low",
+      "note": "Licensees must meet ongoing monitoring and data requirements. Automated compliance reporting and anomaly detection could support this. No public source mentions AI here, so it is only a possible use."
+     }
+    ],
+    "refs": [
+     {
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-08/SSES-Implementation-Decision.pdf",
+      "label": "Ofgem SSES implementation decision (Aug 2026)",
+      "quote": "Ofgem has nine months to assess a complete licence application."
+     },
+     {
+      "url": "https://energygovuk.citizenspace.com/energy-security/sses-load-control-draft-regs-licence-conditions/",
+      "label": "DESNZ consultation on draft load control licence regulations and conditions",
+      "quote": "We currently plan to lay regulations and for licence applications to open by the end of 2026."
+     }
+    ],
+    "checked": "2026-11-30"
    }
   },
   {
@@ -45093,7 +45496,25 @@
      "rules": 2
     }
    },
-   "flags": {}
+   "flags": {},
+   "story": {
+    "research": "In October 2017 JAXA began a formal project, with Mitsubishi Heavy Industries, to develop a Kounotori successor, initially scoped for three spacecraft.",
+    "deploy": "by JAXA, launched from Tanegashima on 26 October 2025 on H3 flight 7; astronaut Kimiya Yui captured it at the ISS, berthing 30 October.",
+    "impact": "HTV-X1 delivered cargo, left the ISS on 7 March 2026, ran about 2.5 months of technology demonstrations and re-entered on 26 May 2026; JAXA says it met both primary objectives.",
+    "refs": [
+     {
+      "url": "https://newspaceeconomy.ca/2026/11/27/jaxa-htv-x-development-closeout-continuing-operations/",
+      "label": "New Space Economy: JAXA transfers HTV-X to continuing production and operations",
+      "quote": "The development project began in October 2017 with a scope covering three spacecraft."
+     },
+     {
+      "url": "https://global.jaxa.jp/press/2026/05/20260527-1_e.html",
+      "label": "JAXA press release: Successful Controlled Re-entry of HTV-X1",
+      "quote": "only spacecraft capable of transporting large-scale experimental equipment to the ISS"
+     }
+    ],
+    "checked": "2026-11-30"
+   }
   },
   {
    "id": "first-fda-cleared-continuously-learning-ai-device-virtue-qa",
@@ -45256,6 +45677,29 @@
      "date": "2026-11-03",
      "rules": 2
     }
+   },
+   "story": {
+    "research": "Google's self-driving engineers began freeway tests around 2009; Waymo then spent over a decade validating high-speed driving in simulation, on closed courses and with employees.",
+    "deploy": "Waymo began offering freeway trips to select public riders in the San Francisco Bay Area, Los Angeles and Phoenix on 12 November 2025.",
+    "impact": "By September 2026 Waymo reported over 1 million fully autonomous freeway miles with riders, and extended freeway rides to Miami and Austin.",
+    "refs": [
+     {
+      "url": "https://techcrunch.com/?p=3066981",
+      "label": "TechCrunch: Waymo robotaxis are now giving rides on freeways in LA, San Francisco, and Phoenix",
+      "quote": "conducted their first autonomous vehicle tests on the freeway"
+     },
+     {
+      "url": "https://www.cbsnews.com/sanfrancisco/news/waymo-robotaxis-freeways-san-francisco-bay-area-los-angeles-phoenix/",
+      "label": "CBS San Francisco: Waymo robotaxis begin using freeways",
+      "quote": "The company has been offering robotaxi freeway rides to employees and guests for over a year."
+     },
+     {
+      "url": "https://spectrumlocalnews.com/tx/south-texas-el-paso/news/2026/09/24/waymo-expands-fully-autonomous-freeways-rides-in-austin",
+      "label": "Spectrum News: Waymo expands fully autonomous freeway rides in Austin",
+      "quote": "driven over 1 million fully autonomous freeway miles with riders"
+     }
+    ],
+    "checked": "2026-11-30"
    }
   },
   {
@@ -45330,6 +45774,29 @@
      "date": "2026-11-03",
      "rules": 2
     }
+   },
+   "story": {
+    "research": "A safety-first pilot, launched in November 2023 by MIIT and three other government departments, to trial road operations of intelligent connected vehicles beyond testing.",
+    "deploy": "On 15 December 2025, MIIT cleared Changan's Deepal SL03 for set Chongqing roads and BAIC's Arcfox Alpha S for set Beijing roads.",
+    "impact": "Dedicated L3 licence plates followed in Chongqing and Beijing, including three issued to Arcfox. By October 2026, MIIT said a second batch of L3 pilot approvals was underway.",
+    "refs": [
+     {
+      "url": "http://english.scio.gov.cn/m/chinavoices/2025-12/17/content_118232360.html",
+      "label": "SCIO (China Daily): China's first L3 autonomous driving permits pave way for smarter mobility",
+      "quote": "began piloting road operations for intelligent connected vehicles under a safety-first principle"
+     },
+     {
+      "url": "https://cnevpost.com/2025/12/23/arcfox-deepal-secure-1st-dedicated-license-plates-l3/",
+      "label": "CnEVPost: Arcfox, Deepal secure China's 1st dedicated license plates for L3 autonomous driving",
+      "quote": "This marks MIIT's first issuance of L3 permits."
+     },
+     {
+      "url": "https://cnevpost.com/2026/10/22/china-advances-2nd-batch-level-3-approvals/",
+      "label": "CnEVPost: China advances second batch of Level 3 approvals after Changan and BAIC",
+      "quote": "work on the second batch of pilot approvals is now underway"
+     }
+    ],
+    "checked": "2026-11-30"
    }
   },
   {
@@ -45388,7 +45855,20 @@
      "rules": 2
     }
    },
-   "flags": {}
+   "flags": {},
+   "story": {
+    "research": "a 2018 NIH- and Entasis-funded phase 2 trial comparing single oral zoliflodacin with injected ceftriaxone; 96% of infected participants had urogenital cure.",
+    "deploy": "In the US, approved by the FDA on 12 December 2025; developed by Innoviva Specialty Therapeutics and GARDP, for patients aged 12 and over.",
+    "impact": "approval rested on the largest gonorrhoea trial ever (930 patients), where one oral dose was non-inferior to ceftriaxone plus azithromycin; it is among the first new US gonorrhoea treatments in nearly two decades.",
+    "refs": [
+     {
+      "url": "https://gardp.org/us-fda-approval-of-nuzolvence/",
+      "label": "GARDP: US FDA approval of Nuzolvence",
+      "quote": "the US FDA approved Nuzolvence® (zoliflodacin), a first-in-class oral antibiotic for gonorrhoea"
+     }
+    ],
+    "checked": "2026-11-30"
+   }
   },
   {
    "id": "waskyra-first-gene-therapy-for-wiskott-aldrich-syndrome",
@@ -45446,7 +45926,20 @@
      "rules": 2
     }
    },
-   "flags": {}
+   "flags": {},
+   "story": {
+    "research": "Lentiviral gene-therapy research by Alessandro Aiuti's team at Milan's San Raffaele Telethon Institute, adding a working WAS gene to patients' own blood stem cells.",
+    "deploy": "First reported in patients by the San Raffaele team in Science in July 2013; the FDA approved Waskyra for Fondazione Telethon on 9 December 2025.",
+    "impact": "The FDA approval rested on studies of 27 patients with severe WAS, and it was the first cell and gene therapy product approved from a non-profit applicant.",
+    "refs": [
+     {
+      "url": "https://www.sciencedaily.com/releases/2013/07/130711142403.htm",
+      "label": "ScienceDaily: 2013 lentiviral WAS gene therapy study",
+      "quote": "led by researchers at the San Raffaele Telethon Institute for Gene Therapy in Milan, Italy"
+     }
+    ],
+    "checked": "2026-11-30"
+   }
   },
   {
    "id": "jascayd-nerandomilast-first-pde4b-inhibitor-for-ipf",
@@ -45507,6 +46000,19 @@
    },
    "flags": {
     "disputed": true
+   },
+   "story": {
+    "research": "Boehringer Ingelheim developed nerandomilast (BI 1015550), an oral drug preferentially inhibiting PDE4B, and tested it in a phase 2 IPF trial published in 2022.",
+    "deploy": "The US FDA approved Boehringer Ingelheim's Jascayd for adults with IPF on 7 October 2025, the first new IPF treatment in over a decade.",
+    "impact": "In FIBRONEER-IPF, the 18 mg dose cut 52-week FVC decline by 68.8 mL versus placebo; the FDA added progressive pulmonary fibrosis on 19 December 2025.",
+    "refs": [
+     {
+      "url": "https://www.pulmonaryfibrosis.org/about-us/news-and-media/news/article/2025/12/22/fda-approves-nerandomilast-for-progressive-pulmonary-fibrosis",
+      "label": "Pulmonary Fibrosis Foundation: FDA approves nerandomilast for PPF (19 Dec 2025)",
+      "quote": "This decision follows the FDA’s Oct. 7, 2025, approval of Jascayd for idiopathic pulmonary fibrosis (IPF)."
+     }
+    ],
+    "checked": "2026-11-30"
    }
   },
   {
@@ -47695,6 +48201,745 @@
      "verdict": "supported",
      "reason": "The GMR effect was discovered in 1988, and the first commercial product using GMR heads shipped in late 1997.",
      "date": "2026-11-23",
+     "rules": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "id": "grey-walters-tortoises-first-autonomous-robots",
+   "field": "robotics",
+   "origin": "academic",
+   "status": "landed",
+   "title": "Grey Walter's tortoises: first autonomous robots",
+   "research": {
+    "year": 1948,
+    "what": "Neurophysiologist W. Grey Walter built small analogue-electronic robots with two valve 'neurons' to test how simple neural circuits could produce lifelike, exploratory behaviour. Origin: W. Grey Walter's Elmer and Elsie tortoises, Burden Neurological Institute, Bristol, 1948-49"
+   },
+   "change": {
+    "year": 1949,
+    "what": "Elmer and Elsie roamed freely, steered toward light, reacted to obstacles by touch and returned to recharge, so they are generally regarded as the first electronic autonomous robots with complex behaviour."
+   },
+   "confidence": "medium",
+   "note": "They founded behaviour-based robotics and are cited as ancestors of Roomba-style robots, and Walter's 1950s successors were shown to the public at the 1951 Festival of Britain.",
+   "refs": [
+    {
+     "label": "University of Bristol: Grey Walter and his tortoises",
+     "url": "https://www.bristol.ac.uk/news/2008/212017945378.html",
+     "status": "ok",
+     "checked": "2026-11-16"
+    },
+    {
+     "label": "IEEE Spectrum: Meet the Roomba's Ancestor, the Cybernetic Tortoise",
+     "url": "https://spectrum.ieee.org/meet-roombas-ancestor-cybernetic-tortoise",
+     "status": "ok",
+     "checked": "2026-11-16"
+    },
+    {
+     "label": "Wikipedia: History of robots (1940s)",
+     "url": "https://en.wikipedia.org/wiki/History_of_robots",
+     "status": "ok",
+     "checked": "2026-11-16"
+    }
+   ],
+   "subfield": "industrial",
+   "region": "uk",
+   "readiness": {
+    "stage": "pilot",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": false,
+    "note": "Hard-wired analogue control had no software or network link, so it had no cyber attack surface.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-11-30",
+    "lastChecked": "2026-11-30",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The Bristol University source explicitly states Grey Walter 'created the first autonomous robots' and that his first robots, Elmer and Elsie, were 'constructed between 1948 and 1949', directly supporting both claims.",
+     "date": "2026-11-30",
+     "rules": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "id": "amazon-deepfleet-foundation-model-coordinating-warehouse-robots",
+   "field": "robotics",
+   "origin": "industry",
+   "status": "landed",
+   "title": "Amazon DeepFleet: foundation model coordinating warehouse robots",
+   "research": {
+    "year": 2025,
+    "what": "Amazon Robotics trained a suite of multi-agent foundation models on fleet movement data from hundreds of thousands of warehouse robots, to forecast and coordinate fleet movement. Origin: Amazon Robotics technical report 'DeepFleet: Multi-Agent Foundation Models for Mobile Robots', arXiv 2508.08574, August 2025."
+   },
+   "change": {
+    "year": 2025,
+    "what": "Amazon announced around 30 June to 1 July 2025 that DeepFleet was in use to route its robot fleet across more than 300 sites, with a claimed 10% gain in robot travel efficiency."
+   },
+   "confidence": "medium",
+   "note": "One of the first foundation models used in production to coordinate a very large mobile-robot fleet.",
+   "refs": [
+    {
+     "label": "Robotics 24/7: Amazon launches AI foundation model to power its robotic fleet",
+     "url": "https://www.robotics247.com/article/amazon_launches_new_ai_foundation_model_to_power_its_robotic_fleet_deploys_millionth_robot",
+     "status": "ok",
+     "checked": "2026-11-23"
+    },
+    {
+     "label": "Digital Commerce 360: Amazon reveals DeepFleet",
+     "url": "https://www.digitalcommerce360.com/2025/07/03/amazon-deepfleet-ai-model-for-robotics/",
+     "status": "ok",
+     "checked": "2026-11-23"
+    },
+    {
+     "label": "arXiv: DeepFleet paper",
+     "url": "https://arxiv.org/abs/2508.08574",
+     "status": "ok",
+     "checked": "2026-11-23"
+    }
+   ],
+   "subfield": "industrial",
+   "region": "us",
+   "readiness": {
+    "stage": "scale",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": true,
+    "note": "A single learned model steering a fleet of over a million robots creates one central point whose compromise or corrupted training data could disrupt operations.",
+    "basis": "ai-compiled",
+    "response": {
+     "none": true,
+     "checked": "2026-11-30",
+     "note": "I found no security standard, regulation, official guidance or product made specifically for DeepFleet; only general robot-fleet and AI security material (such as IEC 62443) and Amazon's general responsible-AI statements, which do not count."
+    }
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-11-30",
+    "lastChecked": "2026-11-30",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The sources confirm DeepFleet is an AI foundation model for coordinating Amazon's warehouse robots, and its reveal, rollout, and a foundational research paper all occurred in 2025, supporting both the description and the years.",
+     "date": "2026-11-30",
+     "rules": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "id": "loop-transformer-flagship-llm-z-ai-glm-5-4",
+   "field": "ai",
+   "origin": "academic",
+   "status": "landed",
+   "title": "Loop Transformer flagship LLM (Z.ai GLM-5.4)",
+   "research": {
+    "year": 2018,
+    "what": "The Universal Transformer proposed applying the same weight-shared layers repeatedly, and later recurrent-depth work showed extra passes can substitute for extra parameters on reasoning tasks. Origin: Universal Transformer paper (Dehghani et al., 2018), followed by later recurrent-depth / looped language model research"
+   },
+   "change": {
+    "year": 2026,
+    "what": "Z.ai launched GLM-5.4 on 23 Nov 2026, its first flagship LLM built as a Loop Transformer, which runs 28 layers of a ~750B base twice per token. It is live to Coding Plan users."
+   },
+   "confidence": "medium",
+   "note": "This is the first looped-transformer architecture shipped at flagship scale, with the loop added to a pretrained base by continued training. Benchmarks and open weights had not yet been published.",
+   "flags": {
+    "aiDriven": true
+   },
+   "refs": [
+    {
+     "label": "Z.ai developer docs: GLM-5.4 overview",
+     "url": "https://docs.z.ai/guides/llm/glm-5-4",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "Technology.org: Z.ai launches GLM-5.4, first Loop Transformer",
+     "url": "https://www.technology.org/2026/11/25/zhipu-glm-5-4-loop-transformer-vision-1m-context/",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "DataCamp: GLM-5.4 first Loop Transformer",
+     "url": "https://www.datacamp.com/blog/glm-5-4",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "TestingCatalog: Z.ai launches GLM-5.4",
+     "url": "https://www.testingcatalog.com/z-ai-launches-glm-5-4-its-first-loop-transformer-model/",
+     "status": "ok",
+     "checked": "2026-11-30"
+    }
+   ],
+   "subfield": "methods",
+   "region": "us",
+   "tags": [
+    "ai-models"
+   ],
+   "readiness": {
+    "stage": "commercial",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": false,
+    "note": "Looped reasoning inside hidden layers moves part of the model's reasoning out of visible tokens, which may make its behaviour harder to audit.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-11-30",
+    "lastChecked": "2026-11-30",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The source confirms GLM-5.4 is Z.ai's flagship Loop Transformer, that the idea for looped transformers dates back to 2018, and that GLM-5.4 was released on November 23, 2026.",
+     "date": "2026-11-30",
+     "rules": 2
+    }
+   },
+   "story": {
+    "research": "Mostafa Dehghani and co-authors proposed the Universal Transformer in 2018, reusing the same layers repeatedly; later recurrent-depth research showed extra passes can substitute for parameters.",
+    "deploy": "Z.ai (Zhipu AI) launched GLM-5.4 on 23 November 2026, looping 28 GLM-5 layers twice; it is live to all GLM Coding Plan users.",
+    "impact": "Z.ai says GLM-5.4 reasons like a model up to four times its size, and Coding Plan users got 50% more weekly quota than on GLM-5.3. No flagship benchmarks are published yet.",
+    "refs": [
+     {
+      "url": "https://arxiv.org/pdf/1807.03819v1",
+      "label": "Universal Transformers (Dehghani et al., arXiv, July 2018)",
+      "quote": "In this paper, we propose the Universal Transformer."
+     },
+     {
+      "url": "https://www.testingcatalog.com/z-ai-launches-glm-5-4-its-first-loop-transformer-model/",
+      "label": "TestingCatalog: Z.ai launches GLM-5.4, its first Loop Transformer model",
+      "quote": "GLM-5.4 is live for all GLM Coding Plan users, looping 28 GLM-5 layers twice"
+     }
+    ],
+    "checked": "2026-11-30"
+   }
+  },
+  {
+   "id": "uk-6-ghz-automated-frequency-coordination-afc-wi-fi",
+   "field": "comms",
+   "origin": "government",
+   "status": "landed",
+   "title": "UK 6 GHz automated frequency coordination (AFC) Wi-Fi",
+   "research": {
+    "year": 2020,
+    "what": "Automated frequency coordination lets licence-exempt, higher-power Wi-Fi share the 6 GHz band by querying a database that protects incumbent users. Origin: US FCC 2020 Report and Order opening 6 GHz to unlicensed use with AFC for standard-power devices (from my own knowledge; not confirmed in the sources I retrieved)"
+   },
+   "change": {
+    "year": 2026,
+    "what": "UK regulations SI 2026/1131 and SI 2026/1132, in force 10 November 2026, let standard-power 6 GHz Wi-Fi devices operate across 5925–7125 MHz, including outdoors, if each device is controlled by an Ofcom-registered AFC system."
+   },
+   "confidence": "medium",
+   "note": "Gives Great Britain a binding legal basis for AFC-controlled outdoor Wi-Fi and fixed wireless access. Ofcom's AFC provider registration process is still under way.",
+   "flags": {
+    "policy": true
+   },
+   "refs": [
+    {
+     "label": "legislation.gov.uk: Dynamic Spectrum Access Devices (Exemption) Regulations 2026",
+     "url": "https://www.legislation.gov.uk/uksi/2026/1132/made",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "Ofcom: Expanding access to the 6 GHz band statement",
+     "url": "https://www.ofcom.org.uk/spectrum/innovative-use-of-spectrum/consultation-expanding-access-to-the-6-ghz-band-for-commercial-mobile-and-wi-fi-services",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "Entirety: UK 6 GHz rules, Ofcom AFC exemption takes effect",
+     "url": "https://www.entirety.biz/uk-6-ghz-rules-ofcom-afc-exemption-2026/",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "Space Internet Solutions: UK 6GHz AFC rules",
+     "url": "https://www.spaceinternetsolutions.com/post/uk-6ghz-afc-rules-higher-power-outdoor-wireless-bridges-starlink-amazon-leo",
+     "status": "ok",
+     "checked": "2026-11-30"
+    }
+   ],
+   "subfield": "internet",
+   "region": "us",
+   "tags": [
+    "networks",
+    "regulation"
+   ],
+   "readiness": {
+    "stage": "commercial",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": true,
+    "note": "Devices must check in with an AFC system at least every 24 hours, so the spectrum database becomes a critical dependency and a possible target.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-11-30",
+    "lastChecked": "2026-11-30",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "unclear",
+     "reason": "The sources confirm the implementation of UK 6 GHz AFC regulations in 2026, enabling real-world use, but they do not provide any information regarding when research for this began around 2020.",
+     "date": "2026-11-30",
+     "rules": 2
+    }
+   },
+   "story": {
+    "research": "US FCC regulatory work: its April 2020 order let standard-power 6 GHz access points operate only under an AFC system protecting incumbent microwave links.",
+    "deploy": "In the UK from 10 November 2026, when licence-exempt AFC-controlled standard-power Wi-Fi became legal across 5925–7125 MHz, under Ofcom-registered AFC systems.",
+    "impact": "Since then, rules allow up to 36 dBm EIRP on channels up to 320 MHz wide, but one source notes no registered AFC provider was announced, so operation cannot yet start.",
+    "refs": [
+     {
+      "url": "https://docs.fcc.gov/public/attachments/FCC-20-51A1.pdf",
+      "label": "FCC 20-51, Unlicensed Use of the 6 GHz Band Report and Order",
+      "quote": "We authorize standard-power access points using an automated frequency coordination (AFC) system."
+     },
+     {
+      "url": "https://www.spaceinternetsolutions.com/post/uk-6ghz-afc-rules-higher-power-outdoor-wireless-bridges-starlink-amazon-leo",
+      "label": "Space Internet Solutions: UK 6GHz AFC Rules",
+      "quote": "no registered provider has been announced, so standard-power operation cannot start until one is."
+     }
+    ],
+    "checked": "2026-11-30"
+   }
+  },
+  {
+   "id": "agent2agent-a2a-protocol-for-ai-agents",
+   "field": "ai",
+   "origin": "industry",
+   "status": "landed",
+   "title": "Agent2Agent (A2A) protocol for AI agents",
+   "research": {
+    "year": 2025,
+    "what": "An open protocol lets AI agents from different vendors discover each other through JSON agent cards, delegate tasks and coordinate. Origin: Google Cloud's A2A specification, announced at Google Cloud Next on 9 April 2025 with over 50 partners"
+   },
+   "change": {
+    "year": 2025,
+    "what": "Google released A2A as open source in April 2025, and in June 2025 donated it to the Linux Foundation, where AWS, Microsoft, Cisco, Salesforce, SAP and ServiceNow joined as founding members."
+   },
+   "confidence": "medium",
+   "note": "It became a common standard for agent-to-agent interoperability, separate from the payments protocol AP2 that is already in the dataset.",
+   "flags": {
+    "aiDriven": true
+   },
+   "refs": [
+    {
+     "label": "Linux Foundation: Agent2Agent protocol project launch (23 June 2025)",
+     "url": "https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "IBM Think: What is the A2A protocol?",
+     "url": "https://www.ibm.com/think/topics/agent2agent-protocol",
+     "status": "ok",
+     "checked": "2026-11-30"
+    }
+   ],
+   "subfield": "methods",
+   "region": "us",
+   "readiness": {
+    "stage": "commercial",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": true,
+    "note": "Agents that discover and delegate tasks to each other across vendors create new authentication, trust and prompt-injection risks.",
+    "basis": "ai-compiled",
+    "response": {
+     "title": "Building A Secure Agentic AI Application Leveraging A2A Protocol",
+     "year": 2025,
+     "kind": "guidance",
+     "url": "https://arxiv.org/pdf/2504.16902",
+     "note": "Published on 23 April 2025, about two weeks after A2A's launch, this paper gives MAESTRO threat modeling and secure-implementation guidance for A2A (AgentCard protection, authentication, authorization) with a repository of secure coding examples. It is research-authored guidance, not an official sta",
+     "basis": "researched",
+     "checked": "2026-11-30"
+    }
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-11-30",
+    "lastChecked": "2026-11-30",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The sources confirm the Agent2Agent (A2A) protocol for AI agents was introduced and launched in April-June 2025, with major companies already integrating and supporting its real-world use, aligning with both 'research began around 2025' and 'first product or real-world use around 2025'.",
+     "date": "2026-11-30",
+     "rules": 2
+    }
+   },
+   "story": {
+    "research": "Google Cloud engineers designed an open agent-to-agent specification with over 50 technology partners, so AI agents from different vendors and frameworks could communicate and collaborate.",
+    "deploy": "Google launched it at Cloud Next on 9 April 2025 with 50+ partners, then donated it to the Linux Foundation on 23 June 2025.",
+    "impact": "By April 2026, the Linux Foundation reported supporting organizations had grown from over 50 to over 150, with 22,000+ GitHub stars and native support in Microsoft and AWS agent platforms.",
+    "refs": [
+     {
+      "url": "https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/",
+      "label": "Google Developers Blog: Announcing the Agent2Agent Protocol (A2A)",
+      "quote": "we’re launching a new, open protocol called Agent2Agent (A2A), with support and contributions from more than 50 technology partners"
+     },
+     {
+      "url": "https://developers.googleblog.com/en/google-cloud-donates-a2a-to-linux-foundation/",
+      "label": "Google Developers Blog: Google Cloud donates A2A to Linux Foundation",
+      "quote": "the Linux Foundation announced the formation of the Agent2Agent project with"
+     },
+     {
+      "url": "https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year",
+      "label": "Linux Foundation: A2A Protocol Surpasses 150 Organizations (9 April 2026)",
+      "quote": "the number of supporting organizations has grown from more than 50 to over 150"
+     }
+    ],
+    "checked": "2026-11-30"
+   }
+  },
+  {
+   "id": "openssh-10-0-defaults-to-ml-kem-post-quantum-key-exchange",
+   "field": "quantum",
+   "origin": "academic",
+   "status": "landed",
+   "title": "OpenSSH 10.0 defaults to ML-KEM post-quantum key exchange",
+   "research": {
+    "year": 2017,
+    "what": "The CRYSTALS-Kyber lattice-based key-encapsulation scheme was designed to resist quantum attack, and NIST later standardised it as ML-KEM in FIPS 203. Origin: CRYSTALS-Kyber lattice key-encapsulation scheme (2017 design), standardised by NIST as ML-KEM, FIPS 203 (2024)"
+   },
+   "change": {
+    "year": 2025,
+    "what": "OpenSSH 10.0, released 9 April 2025, made the hybrid mlkem768x25519-sha256 exchange the default key agreement for SSH sessions."
+   },
+   "confidence": "high",
+   "note": "It put a NIST-standardised post-quantum algorithm into the default configuration of one of the most widely used remote-access tools.",
+   "refs": [
+    {
+     "label": "Quantum Computing Report: OpenSSH 10.0 default post-quantum key exchange",
+     "url": "https://quantumcomputingreport.com/openssh-10-0-introduces-default-post-quantum-key-exchange-algorithm/",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "SSD Nodes: Post-Quantum SSH, what changed",
+     "url": "https://www.ssdnodes.com/learn/post-quantum-ssh-what-changed",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "postquantum.wiki: Post-quantum SSH",
+     "url": "https://postquantum.wiki/post-quantum-ssh",
+     "status": "ok",
+     "checked": "2026-11-30"
+    }
+   ],
+   "subfield": "devices",
+   "region": "global",
+   "tags": [
+    "cryptography"
+   ],
+   "readiness": {
+    "stage": "scale",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": false,
+    "note": "It protects SSH sessions against harvest-now-decrypt-later attacks, though host and user authentication still use classical signatures.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-11-30",
+    "lastChecked": "2026-11-30",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "unclear",
+     "reason": "The sources confirm OpenSSH 10.0 defaults to ML-KEM post-quantum key exchange and that its first real-world use (introduction in 2024, default in 2025) is around 2025, but they do not provide information about when research began around 2017.",
+     "date": "2026-11-30",
+     "rules": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "id": "first-ibm-quantum-system-two-outside-the-us-co-located-with-fugaku",
+   "field": "quantum",
+   "origin": "industry",
+   "status": "landed",
+   "title": "First IBM Quantum System Two outside the US, co-located with Fugaku",
+   "research": {
+    "year": 2024,
+    "what": "IBM researchers showed sample-based quantum diagonalisation, which pairs a quantum processor with a supercomputer to tackle chemistry problems beyond exact classical diagonalisation. Origin: IBM and partners' sample-based quantum diagonalisation (SQD) quantum-centric supercomputing work on chemistry, 2024 (the IBM release cites SQD workflows)"
+   },
+   "change": {
+    "year": 2025,
+    "what": "IBM and RIKEN launched the first IBM Quantum System Two outside the US on 24 June 2025 in Kobe, co-located with the Fugaku supercomputer and running a 156-qubit Heron processor."
+   },
+   "confidence": "medium",
+   "note": "It is the first tight on-premises coupling of a quantum computer with a flagship supercomputer for hybrid quantum-HPC workloads.",
+   "refs": [
+    {
+     "label": "IBM Newsroom: IBM and RIKEN unveil first IBM Quantum System Two outside the U.S.",
+     "url": "https://newsroom.ibm.com/2025-06-23-ibm-and-riken-unveil-first-ibm-quantum-system-two-outside-of-the-u-s",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "RIKEN R-CCS announcement",
+     "url": "https://www.r-ccs.riken.jp/en/outreach/topics/20250624-1/",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "The Quantum Insider: IBM and RIKEN System Two",
+     "url": "https://thequantuminsider.com/2025/06/24/ibm-riken-system-two/",
+     "status": "ok",
+     "checked": "2026-11-30"
+    }
+   ],
+   "subfield": "devices",
+   "region": "asia",
+   "readiness": {
+    "stage": "commercial",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": true,
+    "note": "Tight coupling of quantum hardware with a national supercomputer creates a new shared-infrastructure target that needs securing.",
+    "basis": "ai-compiled",
+    "response": {
+     "none": true,
+     "checked": "2026-11-30",
+     "note": "I found no security standard, regulation, official guidance or product made specifically for the RIKEN IBM Quantum System Two (ibm_kobe) coupled to Fugaku; the closest items are generic quantum-HPC papers (e.g. IBM's 2026 Quantum-Centric Supercomputer reference architecture, which has a security lay"
+    }
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-11-30",
+    "lastChecked": "2026-11-30",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "unclear",
+     "reason": "The milestone title is fully supported, and the system's first use in 2025 is confirmed, but the sources do not provide information about when research began around 2024.",
+     "date": "2026-11-30",
+     "rules": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "id": "eric-britains-first-robot",
+   "field": "ai",
+   "origin": "industry",
+   "status": "landed",
+   "title": "Eric: Britain's first robot",
+   "research": {
+    "year": 1928,
+    "what": "Captain W. H. Richards and Alan Reffell built an aluminium humanoid with 13 motors and a hidden control system that could stand, bow, give a speech and answer a set of questions. Origin: Richards and Reffell collaboration, 1928, built for the Society of Model Engineers exhibition (design drawings later published in Model Engineer magazine)"
+   },
+   "change": {
+    "year": 1928,
+    "what": "Eric opened the Model Engineers' exhibition at the Royal Horticultural Hall in London in September 1928, then toured Britain, Europe and the USA as a public attraction."
+   },
+   "confidence": "medium",
+   "note": "An early interactive, speech-and-question-answering machine that shaped the public idea of the robot; the Science Museum rebuilt it in 2016.",
+   "refs": [
+    {
+     "label": "Science Museum Group: Replica of Eric",
+     "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8564641/replica-of-eric",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "Science Museum Blog: Rebuilding Eric",
+     "url": "https://blog.sciencemuseum.org.uk/rebuilding-eric-the-uks-first-robot/",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "Smithsonian Magazine: Eric",
+     "url": "https://www.smithsonianmag.com/smart-news/science-museum-rebuilding-eric-britains-first-robot-180959055/",
+     "status": "ok",
+     "checked": "2026-11-30"
+    }
+   ],
+   "subfield": "methods",
+   "region": "uk",
+   "readiness": {
+    "stage": "commercial",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": false,
+    "note": "A scripted, hidden-control showpiece with no network connection, so little direct cyber relevance.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-11-30",
+    "lastChecked": "2026-11-30",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "Both sources explicitly identify Eric as 'Britain's first robot' and confirm that the collaboration began in 1928, with his debut and creation also occurring in 1928.",
+     "date": "2026-11-30",
+     "rules": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "id": "tunnel-esaki-diode",
+   "field": "quantum",
+   "origin": "industry",
+   "status": "landed",
+   "title": "Tunnel (Esaki) diode",
+   "research": {
+    "year": 1957,
+    "what": "Leo Esaki's team found negative resistance from quantum tunnelling in heavily doped germanium p-n junctions. Origin: Esaki, Kurose and Suzuki, 'Internal Field Emission at Ge P-N Junction', Physical Society of Japan annual meeting, October 1957, at Tokyo Tsushin Kogyo (Sony)"
+   },
+   "change": {
+    "year": 1960,
+    "what": "General Electric and other firms began selling tunnel diodes from about 1960, and the 1960s saw them used in microwave oscillators, amplifiers and fast switching circuits."
+   },
+   "confidence": "medium",
+   "note": "It was the first solid-state device to put quantum tunnelling to practical use, and it led to Esaki's 1973 Nobel Prize. Sony made small batches from 1957, so the 1960s date refers to wider commercial supply.",
+   "refs": [
+    {
+     "label": "Wikipedia: Tunnel diode (invention 1957, Sony production, GE from c.1960)",
+     "url": "https://en.wikipedia.org/wiki/Tunnel_diode",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "Popular Electronics, Sept 1960, via RF Cafe: GE tunnel diodes on sale",
+     "url": "http://blog.rfcafe.com/references/popular-electronics/tunnel-diode-september-1960-popular-electronics.htm",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "Transistor Museum: GE 1960s tunnel diode history",
+     "url": "http://www.semiconductormuseum.com/MuseumStore/MuseumStore_1N3712_Index.htm",
+     "status": "ok",
+     "checked": "2026-11-30"
+    }
+   ],
+   "subfield": "devices",
+   "region": "asia",
+   "tags": [
+    "semiconductors"
+   ],
+   "readiness": {
+    "stage": "commercial",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": false,
+    "note": "Little direct cyber relevance. It is an early quantum-effect electronic component.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-11-30",
+    "lastChecked": "2026-11-30",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The sources confirm the invention of the Tunnel (Esaki) diode in 1957 and its broader manufacturing and general purpose use by other companies from about 1960.",
+     "date": "2026-11-30",
+     "rules": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "id": "heart-lung-machine-and-open-heart-surgery",
+   "field": "life",
+   "origin": "academic",
+   "status": "landed",
+   "title": "Heart-lung machine and open-heart surgery",
+   "research": {
+    "year": 1930,
+    "what": "After watching a patient die of pulmonary embolism, John Gibbon conceived a machine to take over heart and lung function, then built and tested pump-oxygenators in animals with his wife Mary through the 1930s. Origin: John and Mary Gibbon's experimental cardiopulmonary bypass work (from 1930; cats kept on full bypass in the late 1930s), later built with IBM engineering help in the late 1940s"
+   },
+   "change": {
+    "year": 1953,
+    "what": "On 6 May 1953 Gibbon used his machine at Jefferson Medical College Hospital in Philadelphia to close an atrial septal defect, the first successful open-heart operation using a heart-lung machine; the Mayo-Gibbon version then became the standard in the 1950s."
+   },
+   "confidence": "high",
+   "note": "It made direct-vision heart surgery possible, which underpins valve repair, congenital defect surgery, bypass grafting and transplants.",
+   "refs": [
+    {
+     "label": "National Inventors Hall of Fame: John Gibbon",
+     "url": "https://www.invent.org/inductees/john-gibbon",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "JACC Historical Breakthroughs: Origins and Evolution of Extracorporeal Circulation",
+     "url": "https://www.jacc.org/doi/10.1016/j.jacc.2022.02.027",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "Smithsonian NMAH: Mayo-Gibbon Heart-Lung Machine",
+     "url": "https://si.edu/es/object/mayo-gibbon-heart-lung-machine%3Anmah_1213038",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "Jefferson Innovator Magazine: Heart and Lung",
+     "url": "https://magazine.jefferson.edu/issues/fall-2020/heart-and-lung.html",
+     "status": "ok",
+     "checked": "2026-11-30"
+    }
+   ],
+   "subfield": "medicines",
+   "region": "us",
+   "readiness": {
+    "stage": "scale",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": false,
+    "note": "Modern perfusion and cardiac devices are increasingly networked, so device software and connectivity need security consideration.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-11-30",
+    "lastChecked": "2026-11-30",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The source confirms the invention of the heart-lung machine and its use in the first open-heart operation, with the idea conceived in 1930 and first successful use in 1953.",
+     "date": "2026-11-30",
      "rules": 2
     }
    },
@@ -50619,6 +51864,24 @@
    "summary": "The NCSC's tenth annual review covers 1 September 2025 to 31 August 2026. Secondary reports say it looks at AI-enabled threats to critical national infrastructure, restates the post-quantum migration timeline and signals work to make the CAF easier to use, which bears on AI, PQC and CAF-based regulation. I could only confirm the title, date and coverage period on the official page, so check the fu",
    "url": "https://www.ncsc.gov.uk/collection/annual-review-2026/introduction",
    "added": "2026-11-23",
+   "by": "guidance-agent"
+  },
+  {
+   "date": "2026-11",
+   "framework": "Ofgem / NCSC CAF v4.0",
+   "title": "Supply Chain Security Guidance for Downstream Gas and Electricity",
+   "summary": "Ofgem's guidance for downstream gas and electricity operators of essential services sets out principles and outcomes for managing supply-chain cyber risk. It is aligned to CAF v4.0 and the DGE CAF Overlay, and helps reduce risk from third-party suppliers, software and service dependencies.",
+   "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/supply-chain-guidance.pdf",
+   "added": "2026-11-30",
+   "by": "guidance-agent"
+  },
+  {
+   "date": "2026-11-09",
+   "framework": "NIST",
+   "title": "Draft NIST SP 2400-102e2026: Adversarial Machine Learning – A Taxonomy and Terminology of Attacks and Mitigations (initial public draft)",
+   "summary": "NIST's initial public draft updates its adversarial machine learning taxonomy with a focus on attacks on agentic AI systems and matching mitigations, and is open for comment until 18 December 2026. It gives a shared vocabulary that helps defenders reduce risks such as data poisoning, evasion and agent hijacking when AI is used in critical systems.",
+   "url": "https://csrc.nist.gov/News/2026/adversarial-machine-learning-taxonomy-2026-draft",
+   "added": "2026-11-30",
    "by": "guidance-agent"
   }
  ]
