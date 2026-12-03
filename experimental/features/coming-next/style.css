@@ -19,5 +19,11 @@
 .xcn-chip{text-align:left;color:var(--text);max-width:100%;white-space:normal;display:inline-flex;align-items:center;gap:.4em}
 .xcn-chip:hover,.xcn-chip:focus-visible{border-color:#4CD3C2}
 .xcn-ce{border-color:#B794F6}
+.xcn-se{border-color:#FF8A7A}
+.xcn-dot.xcn-sdot{background:#FF8A7A;border-radius:2px;margin-left:.4em}
+.xcn-chip .xcn-sdot{margin-left:0}
+.xcn-top .mini[data-xval="sec"][aria-pressed="true"]{background:rgba(255,138,122,.18);border-color:#FF8A7A}
+.xcn-more{color:var(--muted);border-style:dashed}
+.xcn-more:hover,.xcn-more:focus-visible{color:var(--text);border-color:#4CD3C2}
 .xcn-dot{display:inline-block;width:.6em;height:.6em;border-radius:50%;background:#B794F6;flex:none}
 .xcn-foot{margin-top:.6em}

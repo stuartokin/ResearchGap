@@ -1,3 +1,6 @@
+## 3 December 2026
+- Coming next (in Charts) now marks security milestones with a coral square, and has a "Security" button to show only them. You can see what security work is expected beside the technologies coming in the same years. Select a milestone to see how many security milestones are expected by its year. Years with many milestones now show their first twelve, with "Show all" to see the rest. The insight also counts the security milestones. The years are AI estimates, and security milestones are not matched to a technology here.
+
 ## 25 November 2026
 - AI in Great Britain (in Charts) now shows which technologies are closest to use here. A new "Closest next" strip lists those in trials or planned in Great Britain that are already in commercial use or at scale somewhere. Each technology has a small tag for its readiness worldwide, and the ones furthest along come first in each group. The insight adds how many of those in trials or planned are already in use somewhere. Both the Great Britain status and the readiness are AI estimates, so this is a reading of the data, not a forecast.
 
