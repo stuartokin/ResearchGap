@@ -2,185 +2,16 @@
  "$schema": "./schema.json",
  "meta": {
   "title": "The Shrinking Gap from Research to Change",
-  "revision": 40,
+  "revision": 41,
   "version": "8.0",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-07",
   "horizonYears": 10,
   "startYear": 1925,
   "author": "Stuart Okin",
   "maintainedBy": "AI agents using Claude (Anthropic), without human review",
   "disclaimer": "Personal project by Stuart Okin, not affiliated with or endorsed by any employer. Data is compiled and maintained by AI agents without human review and may contain errors. Outlook years are AI estimates, not forecasts.",
-  "lastAgentRun": "2026-11-30T17:16Z",
+  "lastAgentRun": "2026-12-07T17:38Z",
   "changelog": [
-   {
-    "date": "2026-10-31",
-    "time": "02:33",
-    "revision": 27,
-    "summary": "Gemini research: 2 of 10 candidates passed the source checks and were queued for Claude's QA.",
-    "stats": {
-     "milestones": 479,
-     "sourceCited": 198,
-     "aiCompiled": 203,
-     "aiEstimate": 78,
-     "adoptionKnown": 77,
-     "landed": 379,
-     "regionKnown": 479
-    },
-    "usage": {
-     "calls": 0,
-     "inputTokens": 0,
-     "outputTokens": 0,
-     "searches": 0,
-     "model": "claude-sonnet-5-5"
-    },
-    "deepAudit": false,
-    "details": [
-     "pending  [gemini space] First European lunar orbiter (SMART-1)",
-     "pending  [gemini quantum] Lamb Shift discovery and measurement"
-    ]
-   },
-   {
-    "date": "2026-10-31",
-    "time": "02:39",
-    "revision": 28,
-    "summary": "10 added, 16 corrected, 0 outlook re-estimated, 1 disputed, 2 broken links.",
-    "stats": {
-     "milestones": 489,
-     "sourceCited": 221,
-     "aiCompiled": 190,
-     "aiEstimate": 78,
-     "adoptionKnown": 77,
-     "landed": 389,
-     "regionKnown": 489
-    },
-    "usage": {
-     "calls": 6,
-     "inputTokens": 675363,
-     "outputTokens": 48967,
-     "searches": 43,
-     "model": "claude-sonnet-5-5"
-    },
-    "deepAudit": false,
-    "details": [
-     "added: socamm2-modular-lpddr-memory-for-ai-servers",
-     "added: quantum-diamond-microscope-for-chip-failure-analysis",
-     "added: zero-knowledge-proofs-in-the-eu-age-verification-app",
-     "added: cluster-based-disaggregated-backbone-routers-kddi",
-     "added: radio-astronomy-janskys-cosmic-radio-detection",
-     "added: continuous-human-presence-on-the-iss",
-     "added: mars-exploration-rovers-spirit-and-opportunity",
-     "added: point-contact-transistor",
-     "added: nuclear-magnetic-resonance-nmr-detection",
-     "added: lamb-shift-discovery-and-measurement",
-     "legged-inspection-robots: source added",
-     "polio-vaccine: source added",
-     "polio-vaccine: readiness commercial → scale",
-     "polio-vaccine: major → True",
-     "ai-cloudcasting: source added",
-     "demand-flexibility-service: source added",
-     "drone-inspection-of-transmission-towers: source added",
-     "cyber-assessment-framework: source added",
-     "liquid-air-energy-storage: source added",
-     "distributed-version-control: source added",
-     "distributed-version-control: source added",
-     "optical-character-recognition: source added",
-     "neural-network-fraud-detection: source added",
-     "machine-learning-spam-filters: source added",
-     "natural-sounding-ai-voices: source added",
-     "josephson-voltage-standard: source added",
-     "disputed: machine-learning-spam-filters"
-    ]
-   },
-   {
-    "date": "2026-10-31",
-    "time": "02:41",
-    "revision": 28,
-    "summary": "Gemini second opinion on 9 new additions: 1 supported, 8 disputed, 1 guidance update.",
-    "stats": {
-     "milestones": 489,
-     "sourceCited": 221,
-     "aiCompiled": 190,
-     "aiEstimate": 78,
-     "adoptionKnown": 77,
-     "landed": 389,
-     "regionKnown": 489
-    },
-    "usage": {
-     "calls": 0,
-     "inputTokens": 0,
-     "outputTokens": 0,
-     "searches": 0,
-     "model": "claude-sonnet-5-5"
-    },
-    "deepAudit": false,
-    "details": [
-     "disputed: socamm2-modular-lpddr-memory-for-ai-servers (second opinion from Gemini: not supported. The sources confirm SK hynix's mass production of SOCAMM2 in April 2026 for NVIDIA's Vera Rubin platform, but do not mention Dell's CAMM design, JEDEC standardization, or research beginning in 2022.)",
-     "disputed: quantum-diamond-microscope-for-chip-failure-analysis (second opinion from Gemini: not supported. The sources confirm the QDm.1 system's deployment in Taiwan in April 2026 as the first Asian install after a US install, and the company's spin-out from TU Munich in 2022, but they do not menti",
-     "disputed: zero-knowledge-proofs-in-the-eu-age-verification-app (second opinion from Gemini: not supported. The sources confirm the EU age-verification app was declared technically ready in April 2026 and uses zero-knowledge proofs for age verification without revealing personal data, but they do not",
-     "disputed: cluster-based-disaggregated-backbone-routers-kddi (second opinion from Gemini: not supported. While KDDI began driving the development of open, disaggregated routing technologies through TIP in 2020, its strategic partnership with DriveNets was established in May 2025, not at the start of ",
-     "disputed: radio-astronomy-janskys-cosmic-radio-detection (second opinion from Gemini: not supported. While many details are supported, one source states Jansky began tackling the problem in 1932, not 1931, and the sources do not mention 'Proc. IRE' as the publication journal or 'Bruce array' for the",
-     "disputed: mars-exploration-rovers-spirit-and-opportunity (second opinion from Gemini: not supported. The provided source text consists primarily of navigation links and article headlines, and does not contain the specific details about research beginning in 1997 with the Sojourner rover, nor does it",
-     "disputed: point-contact-transistor (second opinion from Gemini: not supported. While the sources confirm Shockley revived the idea in 1939 and Bardeen and Brattain demonstrated the point-contact transistor in December 1947 with a public announcement in 1948, they do not explicitly mention quantum ba",
-     "disputed: nuclear-magnetic-resonance-nmr-detection (second opinion from Gemini: not supported. The sources confirm Rabi's 1938 work at Columbia and the 1946 breakthrough by Bloch and Purcell, but do not explicitly state 'first product or real-world use' or that they detected NMR in 'bulk matter (wat",
-     "guidance: Cyber Assessment Framework: Core Profile (v4.0)",
-     "tours: walk-through scripts refreshed (version 23)"
-    ]
-   },
-   {
-    "date": "2026-10-31",
-    "time": "02:44",
-    "revision": 28,
-    "summary": "AI levers researched for 4 technologies.",
-    "stats": {
-     "milestones": 489,
-     "sourceCited": 221,
-     "aiCompiled": 190,
-     "aiEstimate": 78,
-     "adoptionKnown": 77,
-     "landed": 389,
-     "regionKnown": 489
-    },
-    "usage": {
-     "calls": 8,
-     "inputTokens": 181267,
-     "outputTokens": 11073,
-     "searches": 14,
-     "model": "claude-sonnet-5-5"
-    },
-    "deepAudit": false,
-    "details": [
-     "levers   eu-high-risk-ai-rules-apply: approvals; approvals",
-     "levers   satellite-direct-to-phones: build; simulation, deploy, software",
-     "levers   microsoft-maia-300-in-house-ai-inference-chip: build; software",
-     "levers   xona-pulsar-commercial-leo-navigation-pnt-service: deploy; simulation, deploy"
-    ]
-   },
-   {
-    "date": "2026-10-31",
-    "time": "02:47",
-    "revision": 28,
-    "summary": "Stories researched for 1 milestone.",
-    "stats": {
-     "milestones": 489,
-     "sourceCited": 221,
-     "aiCompiled": 190,
-     "aiEstimate": 78,
-     "adoptionKnown": 77,
-     "landed": 389,
-     "regionKnown": 489
-    },
-    "usage": {
-     "calls": 10,
-     "inputTokens": 283819,
-     "outputTokens": 16497,
-     "searches": 23,
-     "model": "claude-sonnet-5-5"
-    },
-    "deepAudit": false,
-    "details": [
-     "story    icotrokinra-oral-il-23-receptor-peptide-approved-uk"
-    ]
-   },
    {
     "date": "2026-10-31",
     "time": "14:20",
@@ -2302,6 +2133,238 @@
      "story    waskyra-first-gene-therapy-for-wiskott-aldrich-syndrome",
      "story    jascayd-nerandomilast-first-pde4b-inhibitor-for-ipf"
     ]
+   },
+   {
+    "date": "2026-12-07",
+    "time": "17:17",
+    "revision": 40,
+    "summary": "Gemini research: 2 of 8 candidates passed the source checks and were queued for Claude's QA.",
+    "stats": {
+     "milestones": 729,
+     "sourceCited": 541,
+     "aiCompiled": 110,
+     "aiEstimate": 78,
+     "adoptionKnown": 80,
+     "landed": 583,
+     "regionKnown": 729
+    },
+    "usage": {
+     "calls": 0,
+     "inputTokens": 0,
+     "outputTokens": 0,
+     "searches": 0,
+     "model": "claude-opus-5-5"
+    },
+    "deepAudit": true,
+    "details": [
+     "pending  [gemini ai] Backpropagation training for multilayer neural networks",
+     "pending  [gemini space] Voyager 1 launch for interstellar exploration"
+    ]
+   },
+   {
+    "date": "2026-12-07",
+    "time": "17:38",
+    "revision": 41,
+    "summary": "17 added, 57 corrected, 0 outlook re-estimated, 0 disputed, 11 broken links.",
+    "stats": {
+     "milestones": 745,
+     "sourceCited": 568,
+     "aiCompiled": 99,
+     "aiEstimate": 78,
+     "adoptionKnown": 80,
+     "landed": 599,
+     "regionKnown": 745
+    },
+    "usage": {
+     "calls": 26,
+     "inputTokens": 2876154,
+     "outputTokens": 113056,
+     "searches": 134,
+     "model": "claude-opus-5-5"
+    },
+    "deepAudit": true,
+    "details": [
+     "added: gemini-nano-scam-detection-in-chrome",
+     "added: m-ssbauer-spectroscopy",
+     "added: union-types-algebraic-sum-types-in-c-15-net-11",
+     "added: cari-heart-ai-coronary-inflammation-risk-on-nhs",
+     "added: post-quantum-bitcoin-spends-on-mainnet-without-a-fork",
+     "added: commercial-enriched-silicon-28-via-aerodynamic-separation",
+     "added: hyundai-mobed-eccentric-wheel-robot-first-production-sale",
+     "added: broadcom-tomahawk-6-first-102-4-tbps-ethernet-switch-chip",
+     "added: voice-preserving-live-speech-translation-in-google-meet",
+     "added: biomass-first-p-band-synthetic-aperture-radar-in-space",
+     "added: proba-3-first-precision-formation-flying-mission",
+     "added: rubin-observatory-lsst-camera-first-look",
+     "added: maser-microwave-amplification-by-stimulated-emission",
+     "added: fuzzy-logic-control-sendai-subway-hitachi",
+     "added: commercial-lisp-machines-symbolics-lm-2",
+     "added: tempest-emanation-security-standards",
+     "added: founder f-micro1",
+     "rydberg-atom-quantum-rf-receivers: broken source replaced (https://www.baqis.ac.cn/research/groups/?cid=921 → https://thequantuminsider.com/2023/12/22/rydberg-technologies-demonstrates-worlds-first-long-range-atomic-rf-communication-with-quantum-sensor-at-u-s-army-netmodx23-event/)",
+     "darpa-qbi-utility-scale-quantum-computer-by-2033: broken source replaced (https://www.hpcwire.com/2025/11/07/darpa-selects-11-participants-for-quantum-benchmarking-initiative-stage-b/ → https://quantumcomputingreport.com/darpa-selects-atom-computing-diraq-ibm-and-ionq-for-final-stage-c-verification-under-quantum-benchmarking-initiative/)",
+     "nb-iot-cellular-low-power-iot-on-existing-4g-networks: broken source replaced (https://www.mobileworldlive.com/deutsche-telekom/vodafone-rolls-out-its-first-nb-iot-network/ → https://www.vodafone.com/news/newsroom/technology/nbiot-commercial-launch-spain)",
+     "tensor-processing-unit: source added",
+     "graphcore-ipu: source added",
+     "open-weight-european-models: readiness scale → commercial",
+     "ai-voice-generation: source added",
+     "stateful-inspection-firewall: major → True",
+     "smart-meters-at-scale: source added",
+     "voltage-source-hvdc: change.what updated",
+     "capacitive-touchscreen: source added",
+     "capacitive-touchscreen: source added",
+     "compact-disc: source added",
+     "high-bandwidth-memory: source added",
+     "high-bandwidth-memory: readiness commercial → scale",
+     "contraceptive-pill: source added",
+     "implantable-pacemaker: source added",
+     "beta-blockers: change.year 1964 → 1965",
+     "beta-blockers: change.what updated",
+     "solar-thermal-power-stations: source added",
+     "inkjet-printer: readiness commercial → scale",
+     "inkjet-printer: tags added",
+     "two-factor-authentication-tokens: readiness commercial → scale",
+     "two-factor-authentication-tokens: tags added",
+     "java-value-classes-project-valhalla-jep-401-preview: sub-field apps → dev",
+     "nvidia-dlss-ai-upscaling-in-games: sub-field methods → vision",
+     "nvidia-dlss-ai-upscaling-in-games: readiness commercial → scale",
+     "nvidia-dlss-ai-upscaling-in-games: tags added",
+     "naver-hyperclova-first-korean-hyperscale-language-model: sub-field methods → language",
+     "naver-hyperclova-first-korean-hyperscale-language-model: readiness commercial → scale",
+     "naver-hyperclova-first-korean-hyperscale-language-model: tags added",
+     "darpa-qbi-utility-scale-quantum-computer-by-2033: sub-field devices → computing",
+     "darpa-qbi-utility-scale-quantum-computer-by-2033: readiness pilot → research",
+     "darpa-qbi-utility-scale-quantum-computer-by-2033: tags added",
+     "oss-fuzz-continuous-fuzzing-service: sub-field network → ops",
+     "oss-fuzz-continuous-fuzzing-service: tags added",
+     "dns-over-https-on-by-default-in-firefox: tags added",
+     "hacl-formally-verified-cryptography-shipped-in-firefox: sub-field network → crypto",
+     "47-day-public-tls-certificates-ca-b-forum-sc-081v3: sub-field network → identity",
+     "47-day-public-tls-certificates-ca-b-forum-sc-081v3: readiness research → commercial",
+     "47-day-public-tls-certificates-ca-b-forum-sc-081v3: tags added",
+     "nist-multi-party-threshold-cryptography-standards: sub-field network → crypto",
+     "nist-multi-party-threshold-cryptography-standards: tags added",
+     "polar-codes-in-5g-nr-control-channels: sub-field internet → mobile",
+     "polar-codes-in-5g-nr-control-channels: tags added",
+     "nb-iot-cellular-low-power-iot-on-existing-4g-networks: sub-field internet → mobile",
+     "nb-iot-cellular-low-power-iot-on-existing-4g-networks: tags added",
+     "rakuten-mobile-first-fully-virtualised-cloud-native-open-ran-network: sub-field internet → mobile",
+     "rakuten-mobile-first-fully-virtualised-cloud-native-open-ran-network: tags added",
+     "bbr-congestion-control-for-tcp: tags added",
+     "400zr-coherent-pluggable-optics-in-routers: sub-field internet → fibre",
+     "400zr-coherent-pluggable-optics-in-routers: tags added",
+     "ceramic-matrix-composites-in-jet-engines-cfm-leap: sub-field polymers → composites",
+     "ceramic-matrix-composites-in-jet-engines-cfm-leap: tags added",
+     "silicon-carbon-anode-batteries-in-smartphones-honor-qinghai-lake: sub-field polymers → energy-mat",
+     "silicon-carbon-anode-batteries-in-smartphones-honor-qinghai-lake: readiness scale → commercial",
+     "silicon-carbon-anode-batteries-in-smartphones-honor-qinghai-lake: tags added"
+    ]
+   },
+   {
+    "date": "2026-12-07",
+    "time": "17:38",
+    "revision": 41,
+    "summary": "Gemini second opinion on 16 additions: 13 supported, 2 contradicted (disputed), 1 unclear, 1 guidance update, security responses researched: 6 found, 6 open gaps.",
+    "stats": {
+     "milestones": 745,
+     "sourceCited": 568,
+     "aiCompiled": 99,
+     "aiEstimate": 78,
+     "adoptionKnown": 80,
+     "landed": 599,
+     "regionKnown": 745
+    },
+    "usage": {
+     "calls": 0,
+     "inputTokens": 0,
+     "outputTokens": 0,
+     "searches": 0,
+     "model": "claude-opus-5-5"
+    },
+    "deepAudit": true,
+    "details": [
+     "disputed: post-quantum-bitcoin-spends-on-mainnet-without-a-fork (second opinion from Gemini: contradicted. The sources state that the research began recently (building on 2026/recent methods like QSB and Binohash) rather than around 1979, and real-world use / product release occurred in 2026 rather ",
+     "disputed: commercial-enriched-silicon-28-via-aerodynamic-separation (second opinion from Gemini: contradicted. The sources state that research began around six months prior or involved recent laboratory results, but do not mention that research began around 1993.)",
+     "guidance: Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+     "security: Vehicle-to-grid for households: ISO 15118-20:2022 (Road vehicles — Vehicle to grid communication interface — Part 20: 2nd generation network layer and application layer req (2022)",
+     "security: Graphcore IPU: IPU Trusted Extensions (ITX) – Confidential Machine Learning within Graphcore IPUs (2022)",
+     "security: Generative adversarial networks: Identifying Outputs of Generative Adversarial Networks Act (IOGAN Act), Public Law 116-258 (2020)",
+     "security: AI synthetic news anchor (Xinhua–Sogou): Provisions on the Management of Online Audio and Video Information Services (CAC, 2019) (2019)",
+     "security: City-scale LTE-V2X vehicle-to-everything deployment (Wuxi): 3GPP TS 33.185 (Release 14): Security aspect for LTE support of Vehicle-to-Everything (V2X) services (2017)",
+     "security: EHang 216 passenger-carrying autonomous aerial vehicle: CAAC Special Conditions for EHang EH216-S Unmanned Aircraft System (2022)",
+     "security gap: Hyundai MobED eccentric-wheel robot: first production sale",
+     "security gap: Proba-3: first precision formation-flying mission",
+     "security gap: Radar microsatellites",
+     "security gap: Small-satellite launcher",
+     "security gap: Liquid air energy storage",
+     "security gap: Sidewalk delivery robots",
+     "tours: walk-through scripts refreshed (version 38)"
+    ]
+   },
+   {
+    "date": "2026-12-07",
+    "time": "17:49",
+    "revision": 41,
+    "summary": "AI levers researched for 7 technologies.",
+    "stats": {
+     "milestones": 745,
+     "sourceCited": 568,
+     "aiCompiled": 99,
+     "aiEstimate": 78,
+     "adoptionKnown": 80,
+     "landed": 599,
+     "regionKnown": 745
+    },
+    "usage": {
+     "calls": 10,
+     "inputTokens": 187737,
+     "outputTokens": 12353,
+     "searches": 15,
+     "model": "claude-opus-5-5"
+    },
+    "deepAudit": true,
+    "details": [
+     "levers   mofs-for-carbon-capture: demo; discovery",
+     "levers   european-cybersecurity-alert-system-cross-border-cyber-hubs: build; software, deploy",
+     "levers   first-commercial-natural-geologic-hydrogen-production: demo; discovery, simulation, approvals",
+     "levers   fully-autonomous-wind-blade-inspection-and-repair-robots-lebo: demo; software, deploy",
+     "levers   memory-safe-languages-by-default: deploy; none apply",
+     "levers   fault-tolerant-quantum-computer: rd; simulation, discovery",
+     "levers   automated-vulnerability-repair: demo; software, simulation, deploy"
+    ]
+   },
+   {
+    "date": "2026-12-07",
+    "time": "17:53",
+    "revision": 41,
+    "summary": "Stories researched for 8 milestones.",
+    "stats": {
+     "milestones": 745,
+     "sourceCited": 568,
+     "aiCompiled": 99,
+     "aiEstimate": 78,
+     "adoptionKnown": 80,
+     "landed": 599,
+     "regionKnown": 745
+    },
+    "usage": {
+     "calls": 12,
+     "inputTokens": 401806,
+     "outputTokens": 23090,
+     "searches": 25,
+     "model": "claude-opus-5-5"
+    },
+    "deepAudit": true,
+    "details": [
+     "story    cari-heart-ai-coronary-inflammation-risk-on-nhs",
+     "story    union-types-algebraic-sum-types-in-c-15-net-11",
+     "story    post-quantum-bitcoin-spends-on-mainnet-without-a-fork",
+     "story    commercial-enriched-silicon-28-via-aerodynamic-separation",
+     "story    hyundai-mobed-eccentric-wheel-robot-first-production-sale",
+     "story    webgpu-ships-in-firefox-and-safari-reaching-all-browsers",
+     "story    kubernetes-dynamic-resource-allocation-reaches-ga",
+     "story    ascon-lightweight-cryptography-standard-nist-sp-800-232"
+    ]
    }
   ],
   "adoptionDefinition": "Mainstream adoption: the year the technology reached widespread, routine use, roughly 10% or more of its potential market or standard practice in its sector.",
@@ -2385,7 +2448,10 @@
    "sw|2025Q2": "2026-11-30",
    "ai|2025Q2": "2026-11-30",
    "quantum|2025Q2": "2026-11-30",
-   "cyber|2025Q2": "2026-11-30"
+   "cyber|2025Q2": "2026-11-30",
+   "comms|2025Q2": "2026-12-07",
+   "materials|2025Q2": "2026-12-07",
+   "space|2025Q2": "2026-12-07"
   },
   "researchFunnel": [
    {
@@ -2892,6 +2958,44 @@
     "rejected": 0,
     "retrying": 5,
     "date": "2026-11-30"
+   },
+   {
+    "agent": "claude",
+    "recent_proposed": 7,
+    "recent_queued": 6,
+    "recent_rejected": {
+     "sources": 1
+    },
+    "catchup_proposed": 5,
+    "catchup_queued": 5,
+    "catchup_rejected": {},
+    "backfill_proposed": 9,
+    "backfill_queued": 5,
+    "backfill_rejected": {
+     "duplicate": 2,
+     "sources": 2
+    },
+    "date": "2026-12-07"
+   },
+   {
+    "agent": "gemini",
+    "recent_proposed": 8,
+    "recent_queued": 2,
+    "recent_rejected": {
+     "sources": 4,
+     "duplicate": 1,
+     "years": 1
+    },
+    "date": "2026-12-07"
+   },
+   {
+    "agent": "qa",
+    "confirmed_claude": 16,
+    "confirmed_gemini": 0,
+    "confirmed_deep": 0,
+    "rejected": 3,
+    "retrying": 4,
+    "date": "2026-12-07"
    }
   ],
   "secondOpinion": [
@@ -3075,6 +3179,20 @@
     "supported": 7,
     "not_supported": 0,
     "unclear": 3,
+    "unavailable": 0
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "gemini-research",
+    "proposed": 8,
+    "queued": 2
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "gemini-check",
+    "supported": 13,
+    "not_supported": 2,
+    "unclear": 1,
     "unavailable": 0
    }
   ],
@@ -4933,7 +5051,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "adoption": {
@@ -5923,6 +6041,24 @@
     "estimatedYear": 2029,
     "estimatedOn": "2026-10-27",
     "revisions": []
+   },
+   "aiLevers": {
+    "phase": "deploy",
+    "bottleneck": "Huge legacy C/C++ codebases: rewriting them in Rust is slow and costly, so the move happens mainly in new code while old code stays exposed.",
+    "levers": [],
+    "refs": [
+     {
+      "url": "https://www.darpa.mil/news/2024/memory-safety-vulnerabilities",
+      "label": "DARPA – TRACTOR programme announcement (2024)",
+      "quote": "the challenge has been rewriting legacy code at scale that matches the vastness of the problem"
+     },
+     {
+      "url": "https://blog.google/security/rust-in-android-move-fast-fix-things/",
+      "label": "Google – Rust in Android: move fast and fix things",
+      "quote": "a 1000x reduction in memory safety vulnerability density compared to Android’s C and C++ code"
+     }
+    ],
+    "checked": "2026-12-07"
    }
   },
   {
@@ -7162,7 +7298,41 @@
      "status": "ok",
      "checked": "2026-11-01"
     }
-   ]
+   ],
+   "aiLevers": {
+    "phase": "rd",
+    "bottleneck": "Scaling hardware: getting good yields of Josephson junctions on multi-module qLDPC chips, long-range couplers, real-time decoding, and lower magic-state overhead, all working together at scale.",
+    "levers": [
+     {
+      "k": "simulation",
+      "strength": "mid",
+      "note": "ML decoders are pretrained on simulated noise and then fine-tuned on hardware data. Learned noise models could speed up co-design of codes, couplers and decoders before fabrication."
+     },
+     {
+      "k": "discovery",
+      "strength": "low",
+      "note": "AI search over code constructions and chip layouts, such as lower-degree qLDPC codes and coupler geometry, is plausible. No public evidence shows it driving IBM's design choices."
+     }
+    ],
+    "refs": [
+     {
+      "url": "https://www.ibm.com/quantum/blog/qdc-2026",
+      "label": "IBM Quantum blog, QDC 2026",
+      "quote": "The hardest-to-yield elements of our modular qLDPC processor are its Josephson junctions."
+     },
+     {
+      "url": "https://gazewire.com/technology-innovation/quantum-and-enterprise/ibm-advances-modular-quantum-architecture-for-2029-fault-tolerant-target",
+      "label": "GazeWire on IBM Starling progress report",
+      "quote": "Parallel work continues on reducing the overhead of magic-state injection, a remaining bottleneck for fault-tolerant logical operations."
+     },
+     {
+      "url": "https://arxiv.org/abs/2512.07737",
+      "label": "arXiv: AlphaQubit 2 neural decoder",
+      "quote": "AlphaQubit 2, a neural-network decoder that achieves near-optimal logical error rates"
+     }
+    ],
+    "checked": "2026-12-07"
+   }
   },
   {
    "id": "quantum-navigation-in-service",
@@ -8002,7 +8172,46 @@
      "status": "ok",
      "checked": "2026-11-01"
     }
-   ]
+   ],
+   "aiLevers": {
+    "phase": "demo",
+    "bottleneck": "Trust in AI-written patches. Correctness and regression risk mean humans must review each fix, so maintainer review capacity limits fully autonomous use at scale.",
+    "levers": [
+     {
+      "k": "software",
+      "strength": "high",
+      "note": "LLM agents combined with fuzzing, static/dynamic analysis and SMT solvers find bugs, write proof-of-vulnerability inputs, generate patches and critique them before a human reviews them (AIxCC CRSs, CodeMender)."
+     },
+     {
+      "k": "simulation",
+      "strength": "mid",
+      "note": "Automated validation runs exploit reproduction, regression tests, differential testing and fuzzing against each candidate patch to show it closes the bug without breaking the build."
+     },
+     {
+      "k": "deploy",
+      "strength": "mid",
+      "note": "Orchestration such as Wiz plus CodeMender links findings to deployment context, ranks the riskiest flaws and sends tested patches into developers' IDE and CI workflows for approval."
+     }
+    ],
+    "refs": [
+     {
+      "url": "https://www.darpa.mil/news/2025/aixcc-results",
+      "label": "DARPA – AIxCC final results (Aug 2025)",
+      "quote": "In the Final Competition, teams also discovered 18 real, non-synthetic vulnerabilities that are being responsibly disclosed to open source project maintainers."
+     },
+     {
+      "url": "https://deepmind.google/blog/introducing-codemender-an-ai-agent-for-code-security/",
+      "label": "Google DeepMind – Introducing CodeMender",
+      "quote": "Currently, all patches generated by CodeMender are reviewed by human researchers before they're submitted upstream."
+     },
+     {
+      "url": "https://www.helpnetsecurity.com/2026/07/24/google-codemender-ai-agent-code-security/",
+      "label": "Help Net Security – CodeMender preview (Jul 2026)",
+      "quote": "Google has launched a preview of CodeMender, an AI agent built to scan code for security flaws"
+     }
+    ],
+    "checked": "2026-12-07"
+   }
   },
   {
    "id": "ai-anomaly-detection-in-ot-networks",
@@ -9418,6 +9627,25 @@
     "expandsAttackSurface": false,
     "note": "Materials technology; no digital attack surface.",
     "basis": "ai-compiled"
+   },
+   "aiLevers": {
+    "phase": "demo",
+    "bottleneck": "Pilots run at about 1 t/day or less. Long-term sorbent durability in real flue gas, regeneration energy and scalable low-cost MOF manufacturing are still unproven.",
+    "levers": [
+     {
+      "k": "discovery",
+      "strength": "mid",
+      "note": "Generative AI and machine-learning force fields screen thousands of MOFs for CO2 selectivity and humidity stability. Leading pilot sorbents such as CALF-20 and MIL-160 came from conventional chemistry."
+     }
+    ],
+    "refs": [
+     {
+      "url": "https://www.alcf.anl.gov/science/projects/mofa-generative-ai-driven-mof-discovery-carbon-capture-exascale",
+      "label": "Argonne ALCF – MOFA generative AI MOF discovery",
+      "quote": "integrates generative AI and atomistic simulations to discover and evaluate metal-organic frameworks for carbon capture"
+     }
+    ],
+    "checked": "2026-12-07"
    }
   },
   {
@@ -14846,10 +15074,10 @@
    "note": "Custom AI chips designed and deployed in about three years.",
    "company": "Google",
    "provenance": {
-    "verification": "ai-compiled",
+    "verification": "source-cited",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "us",
@@ -14867,7 +15095,15 @@
     "note": "Models and training data become valuable assets to steal or tamper with.",
     "basis": "ai-compiled",
     "guidance": "ai"
-   }
+   },
+   "refs": [
+    {
+     "label": "Google Cloud blog, 18 May 2016",
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/google-supercharges-machine-learning-tasks-with-custom-chip?e=48754805",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "id": "graphcore-ipu",
@@ -14887,10 +15123,10 @@
    "note": "A UK AI chip company, later acquired by SoftBank.",
    "company": "Graphcore",
    "provenance": {
-    "verification": "ai-compiled",
+    "verification": "source-cited",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "uk",
@@ -14907,8 +15143,25 @@
     "expandsAttackSurface": true,
     "note": "New model capabilities also help attackers find and exploit weaknesses.",
     "basis": "ai-compiled",
-    "guidance": "ai"
-   }
+    "guidance": "ai",
+    "response": {
+     "title": "IPU Trusted Extensions (ITX) – Confidential Machine Learning within Graphcore IPUs",
+     "year": 2022,
+     "kind": "product",
+     "url": "https://arxiv.org/abs/2205.09005",
+     "note": "ITX is a set of experimental hardware extensions (a hardware root of trust plus encryption engines), built by Graphcore and Microsoft into the GC200 IPU, that adds trusted execution environments to the IPU so AI models and data stay protected from an untrusted host; it is a hardware security feature",
+     "basis": "researched",
+     "checked": "2026-12-07"
+    }
+   },
+   "refs": [
+    {
+     "label": "Network World on Graphcore",
+     "url": "https://www.networkworld.com/article/969878/nvidia-competitor-graphcore-preps-us-initiative.html",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "id": "wafer-scale-ai-chip",
@@ -15056,7 +15309,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "us",
@@ -15106,7 +15359,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "europe",
@@ -15115,9 +15368,9 @@
    ],
    "subfield": "language",
    "readiness": {
-    "stage": "scale",
+    "stage": "commercial",
     "basis": "ai-estimate",
-    "checked": "2026-10-29"
+    "checked": "2026-12-07"
    },
    "security": {
     "expandsAttackSurface": true,
@@ -15153,10 +15406,10 @@
    "note": "Raises new authentication questions for voice-based security.",
    "company": "ElevenLabs",
    "provenance": {
-    "verification": "ai-compiled",
+    "verification": "source-cited",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "europe",
@@ -15182,7 +15435,15 @@
      "basis": "researched",
      "checked": "2026-11-16"
     }
-   }
+   },
+   "refs": [
+    {
+     "label": "ElevenLabs company history",
+     "url": "https://corpdigest.com/company/elevenlabs/company-history",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "id": "ai-coding-editor-cursor",
@@ -15205,7 +15466,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "us",
@@ -15250,7 +15511,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "other",
@@ -15262,7 +15523,10 @@
    },
    "tags": [
     "networks"
-   ]
+   ],
+   "flags": {
+    "major": true
+   }
   },
   {
    "id": "security-appliances-on-custom-chips",
@@ -15285,7 +15549,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "us",
@@ -16534,7 +16798,12 @@
    "security": {
     "expandsAttackSurface": true,
     "note": "Cheaper access to orbit adds more satellites and ground segments that could be attacked or jammed.",
-    "basis": "ai-compiled"
+    "basis": "ai-compiled",
+    "response": {
+     "none": true,
+     "checked": "2026-12-07",
+     "note": "Existing security responses cover space systems or launch in general (for example SPD-5 in 2020, the UK Space Industry Regulations 2021 and Australia's launch rules requiring cyber strategies, and NOAA CRSRA guidance for satellites), but none was created specifically for small-satellite launch vehic"
+    }
    },
    "refs": [
     {
@@ -16962,10 +17231,10 @@
     "major": true
    },
    "provenance": {
-    "verification": "ai-compiled",
+    "verification": "source-cited",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "adoption": {
@@ -16993,7 +17262,15 @@
     "note": "Puts many remotely controllable devices at the grid edge, where coordinated misuse could move demand at scale.",
     "basis": "ai-compiled",
     "guidance": "edge"
-   }
+   },
+   "refs": [
+    {
+     "label": "OECD Smart Grids (2011) – Telegestore",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2011/04/smart-grids_g1g13d46/9789264115071-en.pdf",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "id": "voltage-source-hvdc",
@@ -17007,7 +17284,7 @@
    },
    "change": {
     "year": 1997,
-    "what": "First commercial transmission with HVDC Light."
+    "what": "ABB's 3 MW Hällsjön–Grängesberg pilot in Sweden becomes the first VSC-HVDC (HVDC Light) transmission; the first commercial link (Gotland, 50 MW) follows in 1999."
    },
    "confidence": "medium",
    "note": "Made offshore wind links and interconnectors practical.",
@@ -17015,7 +17292,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "europe",
@@ -17338,10 +17615,10 @@
    "confidence": "medium",
    "note": "A UK government lab idea now on every phone.",
    "provenance": {
-    "verification": "ai-compiled",
+    "verification": "source-cited",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "europe",
@@ -17364,6 +17641,20 @@
    },
    "tags": [
     "semiconductors"
+   ],
+   "refs": [
+    {
+     "label": "CERN – Another of CERN's many inventions!",
+     "url": "https://repository.cern/records/xrg56-9ha60",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Newhaven Display – touchscreen history",
+     "url": "https://newhavendisplay.com/blog/touchscreen-types-history-how-they-work/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
    ]
   },
   {
@@ -17383,10 +17674,10 @@
    "confidence": "high",
    "note": "Industry standards alliance at its best.",
    "provenance": {
-    "verification": "ai-compiled",
+    "verification": "source-cited",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "europe",
@@ -17403,7 +17694,15 @@
     "expandsAttackSurface": false,
     "note": "Little direct attack surface; data at rest still needs protecting.",
     "basis": "ai-compiled"
-   }
+   },
+   "refs": [
+    {
+     "label": "Wikipedia – Compact disc",
+     "url": "https://en.wikipedia.org/wiki/Compact_disc",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "id": "high-bandwidth-memory",
@@ -17422,10 +17721,10 @@
    "confidence": "medium",
    "note": "Now a bottleneck for AI chips.",
    "provenance": {
-    "verification": "ai-compiled",
+    "verification": "source-cited",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "asia",
@@ -17435,14 +17734,23 @@
    ],
    "subfield": "memory",
    "readiness": {
-    "stage": "commercial",
-    "basis": "ai-estimate"
+    "stage": "scale",
+    "basis": "ai-estimate",
+    "checked": "2026-12-07"
    },
    "security": {
     "expandsAttackSurface": false,
     "note": "Little direct attack surface; data at rest still needs protecting.",
     "basis": "ai-compiled"
-   }
+   },
+   "refs": [
+    {
+     "label": "3D InCites – AMD Fiji launch",
+     "url": "https://www.3dincites.com/2015/07/at-amd-die-stacking-hits-the-big-time/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "id": "ai-designed-chip-layouts",
@@ -17767,7 +18075,16 @@
     "expandsAttackSurface": true,
     "note": "Models can be fooled by manipulated inputs, and the data behind them can be poisoned.",
     "basis": "ai-compiled",
-    "guidance": "ai"
+    "guidance": "ai",
+    "response": {
+     "title": "Identifying Outputs of Generative Adversarial Networks Act (IOGAN Act), Public Law 116-258",
+     "year": 2020,
+     "kind": "regulation",
+     "url": "https://www.congress.gov/116/plaws/publ258/PLAW-116publ258.pdf",
+     "note": "This US federal law names generative adversarial networks directly and directs NSF and NIST to fund research, measurements and standards for detecting and examining GAN-generated or manipulated content such as deepfakes.",
+     "basis": "researched",
+     "checked": "2026-12-07"
+    }
    },
    "refs": [
     {
@@ -17951,7 +18268,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "adoption": {
@@ -17990,7 +18307,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "uk",
@@ -18083,7 +18400,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "adoption": {
@@ -18267,7 +18584,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "us",
@@ -18534,7 +18851,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "adoption": {
@@ -19842,7 +20159,12 @@
     "expandsAttackSurface": true,
     "note": "Battery management and dispatch systems are networked and remotely controllable.",
     "basis": "ai-compiled",
-    "guidance": "ot"
+    "guidance": "ot",
+    "response": {
+     "none": true,
+     "checked": "2026-12-07",
+     "note": "No standard, regulation, guidance, product or practice written specifically to secure liquid air energy storage plants or their control and dispatch systems could be found; available cyber security work covers energy storage, grid or industrial control systems in general (e.g., IEC 62443, UL 2900, t"
+    }
    },
    "refs": [
     {
@@ -21346,7 +21668,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "asia",
@@ -21385,7 +21707,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "us",
@@ -21425,7 +21747,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "us",
@@ -21932,7 +22254,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "adoption": {
@@ -22070,7 +22392,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "europe",
@@ -22316,15 +22638,19 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": true
    },
    "region": "us",
    "subfield": "identity",
    "readiness": {
-    "stage": "commercial",
-    "basis": "ai-estimate"
-   }
+    "stage": "scale",
+    "basis": "ai-estimate",
+    "checked": "2026-12-07"
+   },
+   "tags": [
+    "cryptography"
+   ]
   },
   {
    "id": "captcha",
@@ -22388,7 +22714,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": true
    },
    "region": "us",
@@ -22422,7 +22748,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "us",
@@ -22455,7 +22781,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "us",
@@ -22489,7 +22815,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "uk",
@@ -22519,7 +22845,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "us",
@@ -22770,7 +23096,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "uk",
@@ -23285,7 +23611,12 @@
     "expandsAttackSurface": true,
     "note": "Imagery and data services add supply chain and data integrity dependencies.",
     "basis": "ai-compiled",
-    "guidance": "data"
+    "guidance": "data",
+    "response": {
+     "none": true,
+     "checked": "2026-12-07",
+     "note": "No standard, regulation, guidance, product or practice made to protect radar (SAR) microsatellites or their imagery/data services specifically could be found; what exists is general small-satellite or space cyber guidance (e.g., MITRE's Cyber Best Practices for Small Satellites), general certificati"
+    }
    },
    "refs": [
     {
@@ -23622,7 +23953,12 @@
     "expandsAttackSurface": true,
     "note": "Connected robots in homes and hospitals add privacy and safety risks.",
     "basis": "ai-compiled",
-    "guidance": "autonomy"
+    "guidance": "autonomy",
+    "response": {
+     "none": true,
+     "checked": "2026-12-07",
+     "note": "I found no standard, regulation, official guidance, product or established practice made specifically to secure sidewalk delivery robots: US personal delivery device laws (from 2017) cover operation and traffic safety, and the closest candidate, ISO/TR 4448-1:2024, is a broad overview report that on"
+    }
    },
    "refs": [
     {
@@ -23760,10 +24096,10 @@
    "confidence": "high",
    "note": "Social change as much as medical.",
    "provenance": {
-    "verification": "ai-compiled",
+    "verification": "source-cited",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "us",
@@ -23780,6 +24116,14 @@
    },
    "tags": [
     "medicine"
+   ],
+   "refs": [
+    {
+     "label": "EBSCO – Birth control invented",
+     "url": "https://www.ebsco.com/research-starters/history/birth-control-invented/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
    ]
   },
   {
@@ -23799,10 +24143,10 @@
    "confidence": "high",
    "note": "Fast because the need was urgent and the device simple.",
    "provenance": {
-    "verification": "ai-compiled",
+    "verification": "source-cited",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "europe",
@@ -23820,6 +24164,14 @@
    },
    "tags": [
     "medicine"
+   ],
+   "refs": [
+    {
+     "label": "Wikipedia – Åke Senning",
+     "url": "https://en.wikipedia.org/wiki/%C3%85ke_Senning",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
    ]
   },
   {
@@ -23833,16 +24185,16 @@
     "what": "James Black at ICI in Cheshire designs drugs to block adrenaline receptors."
    },
    "change": {
-    "year": 1964,
-    "what": "Propranolol is launched."
+    "year": 1965,
+    "what": "ICI launches propranolol (Inderal), after clinical trials began in 1964."
    },
    "confidence": "high",
    "note": "A British discovery; Black shared the 1988 Nobel Prize.",
    "provenance": {
-    "verification": "ai-compiled",
+    "verification": "source-cited",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "uk",
@@ -23859,7 +24211,15 @@
     "expandsAttackSurface": false,
     "note": "Not applicable; a drug with no digital component.",
     "basis": "ai-compiled"
-   }
+   },
+   "refs": [
+    {
+     "label": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1369014",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1369014",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "id": "cochlear-implant",
@@ -24079,10 +24439,10 @@
    "confidence": "medium",
    "note": "Overtaken by cheaper photovoltaics.",
    "provenance": {
-    "verification": "ai-compiled",
+    "verification": "source-cited",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "us",
@@ -24104,7 +24464,15 @@
     "note": "Inverters and turbine controllers are networked and often vendor-managed remotely.",
     "basis": "ai-compiled",
     "guidance": "ot"
-   }
+   },
+   "refs": [
+    {
+     "label": "SolarPACES – USA CSP history",
+     "url": "https://www.solarpaces.org/worldwide-csp/csp-potential-solar-thermal-energy-by-country/usa/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ]
   },
   {
    "id": "wave-power-to-the-grid",
@@ -24126,7 +24494,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "uk",
@@ -24226,7 +24594,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "europe",
@@ -24272,21 +24640,25 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "asia",
    "subfield": "devices",
    "readiness": {
-    "stage": "commercial",
-    "basis": "ai-estimate"
+    "stage": "scale",
+    "basis": "ai-estimate",
+    "checked": "2026-12-07"
    },
    "security": {
     "expandsAttackSurface": true,
     "note": "Adds connected endpoints that need patching and secure configuration.",
     "basis": "ai-compiled",
     "guidance": "hw"
-   }
+   },
+   "tags": [
+    "semiconductors"
+   ]
   },
   {
    "id": "electronic-paper-displays",
@@ -24308,7 +24680,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "us",
@@ -24349,7 +24721,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "us",
@@ -24968,7 +25340,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "europe",
@@ -25153,7 +25525,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-27",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "approximate": false
    },
    "region": "other",
@@ -25675,7 +26047,16 @@
     "expandsAttackSurface": true,
     "note": "Puts many remotely controllable devices at the grid edge, where coordinated misuse could move demand at scale.",
     "basis": "ai-compiled",
-    "guidance": "edge"
+    "guidance": "edge",
+    "response": {
+     "title": "ISO 15118-20:2022 (Road vehicles — Vehicle to grid communication interface — Part 20: 2nd generation network layer and application layer req",
+     "year": 2022,
+     "kind": "standard",
+     "url": "https://www.ampeco.com/ev-charging-glossary/iso-15118-20/",
+     "note": "The first standard to natively define bidirectional (V2G/V2H) power transfer between an EV and its charger, and it requires mutually authenticated TLS 1.3 plus PKI certificates for every session, so vehicles and chargers must prove who they are before power flows in either direction.",
+     "basis": "researched",
+     "checked": "2026-12-07"
+    }
    }
   },
   {
@@ -32794,13 +33175,13 @@
      "label": "Genbeta: La Fundación Linux, Red Hat y Google presentan sigstore",
      "url": "https://www.genbeta.com/actualidad/fundacion-linux-red-hat-google-presentan-sigstore-que-quiere-evitar-futuros-ciberataques-como-solarwinds",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Geeksroom: Linux Foundation lanza servicio gratuito para autentificar software",
      "url": "https://geeksroom.com/2021/03/fundacion-linux-sigstore/130214/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "apps",
@@ -32818,7 +33199,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -32851,16 +33232,16 @@
      "label": "InfoQ: Project Valhalla's First Preview: JEP 401 (Aug 2026)",
      "url": "https://infoq.com/news/2026/08/jep401-value-objects-preview",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "The Next Web: Java's biggest language change in a decade is finally landing (15 Jun 2026)",
      "url": "https://thenextweb.com/news/java-project-valhalla-jep-401-value-classes-jdk-28",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
-   "subfield": "apps",
+   "subfield": "dev",
    "region": "us",
    "readiness": {
     "stage": "pilot",
@@ -32880,7 +33261,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -32894,7 +33275,7 @@
     "label": "InfoQ: Project Valhalla's First Preview: JEP 401 (Aug 2026)",
     "url": "https://infoq.com/news/2026/08/jep401-value-objects-preview",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-12-07"
    },
    "flags": {},
    "aiLevers": {
@@ -32951,14 +33332,14 @@
     {
      "label": "Analytics India Magazine – BharatGen's trillion-parameter plan",
      "url": "https://analyticsindiamag.com/ai-features/indias-sovereign-ai-debate-is-stuck-bharatgens-trillion-parameter-plan-isnt",
-     "status": "ok",
-     "checked": "2026-10-31"
+     "status": "broken",
+     "checked": "2026-12-07"
     },
     {
      "label": "BharatGen – ₹988.6 crore under IndiaAI Mission",
      "url": "https://bharatgen.com/bharatgen-secures-988-6cr-via-india-ai-mission/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "apps",
@@ -32981,7 +33362,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -32995,8 +33376,8 @@
    "basis": {
     "label": "Analytics India Magazine – BharatGen's trillion-parameter plan",
     "url": "https://analyticsindiamag.com/ai-features/indias-sovereign-ai-debate-is-stuck-bharatgens-trillion-parameter-plan-isnt",
-    "status": "ok",
-    "checked": "2026-10-31"
+    "status": "broken",
+    "checked": "2026-12-07"
    },
    "aiLevers": {
     "phase": "build",
@@ -33057,13 +33438,13 @@
      "label": "NEC press release – 国産マルチモーダル基盤モデルの開発に向けて本格始動",
      "url": "https://jpn.nec.com/press/202607/20260716_01.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Impress Watch – 「実世界ネイティブAI」実現へ",
      "url": "https://www.watch.impress.co.jp/docs/news/2125812.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "apps",
@@ -33086,7 +33467,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -33100,7 +33481,7 @@
     "label": "NEC press release – 国産マルチモーダル基盤モデルの開発に向けて本格始動",
     "url": "https://jpn.nec.com/press/202607/20260716_01.html",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-12-07"
    }
   },
   {
@@ -33127,26 +33508,27 @@
      "label": "NVIDIA GeForce news: Battlefield V adds DLSS, Metro Exodus launches with DLSS",
      "url": "https://www.nvidia.com/en-us/geforce/news/battlefield-v-metro-exodus-ray-tracing-dlss/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "TechPowerUp: Battlefield V gets NVIDIA DLSS support (13 Feb 2019)",
      "url": "https://www.techpowerup.com/252521/battlefield-v-gets-nvidia-dlss-support",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Engadget: Battlefield V finally supports DLSS (13 Feb 2019)",
      "url": "https://www.engadget.com/2019-02-13-battlefield-v-finally-supports-dlss-anti-aliasing.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
-   "subfield": "methods",
+   "subfield": "vision",
    "region": "us",
    "readiness": {
-    "stage": "commercial",
-    "basis": "ai-estimate"
+    "stage": "scale",
+    "basis": "ai-estimate",
+    "checked": "2026-12-07"
    },
    "security": {
     "expandsAttackSurface": false,
@@ -33157,7 +33539,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -33166,7 +33548,12 @@
      "date": "2026-10-31",
      "rules": 2
     }
-   }
+   },
+   "tags": [
+    "ai-models",
+    "computer-vision",
+    "semiconductors"
+   ]
   },
   {
    "id": "alipay-smile-to-pay-first-commercial-face-payment-china",
@@ -33192,19 +33579,19 @@
      "label": "Xinhua via Sina Finance: 杭州一肯德基店支持刷脸支付 未来你的脸就是通行证?",
      "url": "http://finance.sina.com.cn/roll/2017-09-02/doc-ifykpuui0530960.shtml",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "China News Service: 刷脸支付进入商用时代 肯德基KPro餐厅技术加码引关注",
      "url": "https://www.chinanews.com/cj/2017/09-08/8326449.shtml",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Sina Finance: 百胜中国推出全新KPRO餐厅 让刷脸支付成为可能",
      "url": "http://finance.sina.com.cn/chanjing/gsnews/2017-09-13/doc-ifykpzey3559987.shtml",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "methods",
@@ -33222,7 +33609,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -33257,19 +33644,19 @@
      "label": "21世纪经济报道: 2016云栖大会：杭州城市数据大脑正式发布",
      "url": "http://m.21jingji.com/article/20161013/herald/5762803470edd14508f2900215af63a6.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "雷锋网 (Leiphone): 复盘阿里城市大脑这3年",
      "url": "https://www.leiphone.com/category/smartcity/Pq1EAaIrVXM4mDMv.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "21世纪经济报道: “城市大脑”落地 阿里人工智能 向纵深迈进",
      "url": "https://m.21jingji.com/article/20171012/1a9440f353f92260a9017e9c94da7611.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "methods",
@@ -33287,7 +33674,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -33322,19 +33709,19 @@
      "label": "fast.ai: Google's AutoML: Cutting Through the Hype",
      "url": "https://www.fast.ai/posts/2018-07-23-auto-ml-3.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "AI Frontiers: Understanding AutoML and Neural Architecture Search",
      "url": "https://aifrontiers.com/2018/09/16/understand-automl-and-neural-architecture-search/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "AI Frontiers: An Unassuming Genius: The Man behind Google's AutoML",
      "url": "https://aifrontiers.com/2018/08/08/an-unassuming-genius-the-man-behind-google-brains-automl/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "methods",
@@ -33352,7 +33739,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -33387,13 +33774,13 @@
      "label": "新华网 – 全球首个“AI合成主播”在新华社上岗",
      "url": "https://www.xinhuanet.com/politics/2018-11/07/c_1123678126.htm",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "南方都市/每经网 – “AI合成主播”亮相乌镇互联网大会 搜狗分身技术",
      "url": "https://www.nbd.com.cn/articles/2018-11-07/1270445.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "methods",
@@ -33405,13 +33792,22 @@
    "security": {
     "expandsAttackSurface": true,
     "note": "Realistic synthetic presenters make deepfake-style impersonation and disinformation easier to produce.",
-    "basis": "ai-compiled"
+    "basis": "ai-compiled",
+    "response": {
+     "title": "Provisions on the Management of Online Audio and Video Information Services (CAC, 2019)",
+     "year": 2019,
+     "kind": "regulation",
+     "url": "https://english.www.gov.cn/statecouncil/ministries/201911/30/content_WS5dec5772c6d0bcf8c4c1886c.html",
+     "note": "China's cyberspace regulator required that audio and video made with deep learning or virtual reality, such as AI-generated news presenters, carry conspicuous labels, and banned using these technologies to make fake news.",
+     "basis": "researched",
+     "checked": "2026-12-07"
+    }
    },
    "provenance": {
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -33446,13 +33842,13 @@
      "label": "量子位 – 地平线车规级AI芯片上车，“前装量产第一芯”",
      "url": "https://www.qbitai.com/2020/03/12188.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "澎湃新闻 – 中国首款车规级AI芯片“地平线征程2”出货量超10万",
      "url": "https://www.thepaper.cn/newsDetail_forward_10238222",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "methods",
@@ -33475,7 +33871,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -33507,13 +33903,13 @@
      "label": "Utsubo – 3D Gaussian Splatting Guide (2026): Tools, Viewers & Costs",
      "url": "https://www.utsubo.com/blog/gaussian-splatting-guide",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Radiancefields.com – Hesai Launches Kosmo for Gaussian Splatting Capture",
      "url": "https://radiancefields.com/hesai-launches-kosmo-lidar-and-8k-capture-system-for-gaussian-splatting",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "methods",
@@ -33531,7 +33927,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -33582,13 +33978,13 @@
      "label": "Gihyo: NTT announces tsuzumi, commercial service from March 2024",
      "url": "https://gihyo.jp/article/2023/11/ntt-llm-tsuzumi",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Impress Watch: NTT tsuzumi service launched",
      "url": "https://www.watch.impress.co.jp/docs/news/1578993.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "methods",
@@ -33606,7 +34002,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -33639,20 +34035,21 @@
      "label": "Electronic Times (etnews): Naver unveils HyperCLOVA",
      "url": "https://www.etnews.com/20210525000052",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "AI Times (인공지능신문): Naver unveils hyperscale Korean language model HyperCLOVA",
      "url": "https://www.aitimes.kr/news/articleView.html?idxno=21122",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
-   "subfield": "methods",
+   "subfield": "language",
    "region": "asia",
    "readiness": {
-    "stage": "commercial",
-    "basis": "ai-estimate"
+    "stage": "scale",
+    "basis": "ai-estimate",
+    "checked": "2026-12-07"
    },
    "security": {
     "expandsAttackSurface": false,
@@ -33663,7 +34060,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -33673,7 +34070,10 @@
      "rules": 2
     }
    },
-   "flags": {}
+   "flags": {},
+   "tags": [
+    "ai-models"
+   ]
   },
   {
    "id": "eu-ai-gigafactories-operational",
@@ -33696,13 +34096,13 @@
      "label": "European Commission (Futurium): call for up to seven AI Gigafactories",
      "url": "https://futurium.ec.europa.eu/en/apply-ai-alliance/posts/commission-opens-call-seven-ai-gigafactories-across-europe",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Open Future: EU launches AI Gigafactories call for tenders",
      "url": "https://openfuture.eu/note/eu-launches-the-ai-gigafactories-call-for-tenders/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "methods",
@@ -33725,7 +34125,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -33740,7 +34140,7 @@
     "label": "European Commission (Futurium): call for up to seven AI Gigafactories",
     "url": "https://futurium.ec.europa.eu/en/apply-ai-alliance/posts/commission-opens-call-seven-ai-gigafactories-across-europe",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-12-07"
    },
    "flags": {
     "disputed": true
@@ -33791,19 +34191,19 @@
      "label": "Extropic: From One to One Billion (Z1 early access 2027)",
      "url": "https://extropic.ai/writing/from-one-to-one-billion/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "PR Newswire: Normal Computing CN101 tape-out and roadmap (CN301 late 2027/early 2028)",
      "url": "https://www.prnewswire.com/news-releases/normal-computing-announces-tape-out-of-worlds-first-thermodynamic-computing-chip-302527154.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "ARIA: Developing a world-first thermodynamic computing chip",
      "url": "https://aria.org.uk/insights-1/developing-a-world-first-thermodynamic-computing-chip",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "methods",
@@ -33826,7 +34226,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -33840,7 +34240,7 @@
     "label": "Extropic: From One to One Billion (Z1 early access 2027)",
     "url": "https://extropic.ai/writing/from-one-to-one-billion/",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-12-07"
    },
    "flags": {},
    "aiLevers": {
@@ -33902,19 +34302,19 @@
      "label": "C114: 把AI送入太空，三体计算星座能做什么？(2027年建成百星星座)",
      "url": "https://m.c114.com.cn/w16-1304669.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Sina Finance: 开启AI太空征途 我国“三体计算星座”进入组网阶段",
      "url": "https://finance.sina.com.cn/jjxw/2025-05-26/doc-inexwtay0990625.shtml",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Huxiu: 之江实验室李超：2027年建成100颗“三体计算星座”",
      "url": "https://www.huxiu.com/moment/1216531.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "methods",
@@ -33937,7 +34337,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -33951,7 +34351,7 @@
     "label": "C114: 把AI送入太空，三体计算星座能做什么？(2027年建成百星星座)",
     "url": "https://m.c114.com.cn/w16-1304669.html",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-12-07"
    },
    "aiLevers": {
     "phase": "deploy",
@@ -34007,13 +34407,13 @@
      "label": "Wallstreetcn: 华为昇腾AI芯片路线图公布",
      "url": "https://wallstreetcn.com/articles/3755816",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "ScienceNet (科学网): 华为公布昇腾AI芯片未来3年迭代路线图",
      "url": "https://news.sciencenet.cn/htmlnews/2025/9/551684.shtm",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "methods",
@@ -34036,7 +34436,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -34050,7 +34450,7 @@
     "label": "Wallstreetcn: 华为昇腾AI芯片路线图公布",
     "url": "https://wallstreetcn.com/articles/3755816",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-12-07"
    },
    "aiLevers": {
     "phase": "build",
@@ -34113,13 +34513,14 @@
      "label": "R&D World: Rydberg Technologies demonstrates first long-range atomic RF communication at US Army event",
      "url": "https://www.rdworldonline.com/rydberg-technologies-demonstrates-first-long-range-atomic-rf-communication-with-quantum-sensor-at-us-army-event/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
-     "label": "北京量子信息科学研究院 (BAQIS): 原子系综精密测量团队",
-     "url": "https://www.baqis.ac.cn/research/groups/?cid=921",
+     "label": "The Quantum Insider (Dec 2023): Rydberg Technologies atomic RF receiver at U.S. Army NetModX23",
+     "url": "https://thequantuminsider.com/2023/12/22/rydberg-technologies-demonstrates-worlds-first-long-range-atomic-rf-communication-with-quantum-sensor-at-u-s-army-netmodx23-event/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07",
+     "replaced": "https://www.baqis.ac.cn/research/groups/?cid=921"
     }
    ],
    "subfield": "devices",
@@ -34137,7 +34538,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -34170,13 +34571,13 @@
      "label": "UCL News: First quantum computer built using silicon chips",
      "url": "https://www.ucl.ac.uk/news/2025/sep/first-quantum-computer-built-using-silicon-chips",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Data Center Dynamics: Quantum Motion delivers silicon CMOS-based system to NQCC",
      "url": "https://www.datacenterdynamics.com/en/news/quantum-motion-delivers-silicon-cmos-based-quantum-computer-to-uks-national-quantum-computing-centre/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "devices",
@@ -34194,7 +34595,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -34250,26 +34651,28 @@
      "label": "DARPA – Quantum Benchmarking Initiative",
      "url": "https://www.darpa.mil/research/programs/quantum-benchmarking-initiative",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
-     "label": "HPCwire – DARPA Selects 11 Participants for QBI Stage B",
-     "url": "https://www.hpcwire.com/2025/11/07/darpa-selects-11-participants-for-quantum-benchmarking-initiative-stage-b/",
+     "label": "Quantum Computing Report – DARPA picks four companies for QBI Stage C (Oct 2026)",
+     "url": "https://quantumcomputingreport.com/darpa-selects-atom-computing-diraq-ibm-and-ionq-for-final-stage-c-verification-under-quantum-benchmarking-initiative/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07",
+     "replaced": "https://www.hpcwire.com/2025/11/07/darpa-selects-11-participants-for-quantum-benchmarking-initiative-stage-b/"
     },
     {
      "label": "Quantum Zeitgeist – DARPA QBI adds four teams to final stage",
      "url": "https://quantumzeitgeist.com/qbi-darpas-quantum-partnership-benchmarking-initiative/",
-     "status": "ok",
-     "checked": "2026-10-31"
+     "status": "broken",
+     "checked": "2026-12-07"
     }
    ],
-   "subfield": "devices",
+   "subfield": "computing",
    "region": "us",
    "readiness": {
-    "stage": "pilot",
-    "basis": "ai-estimate"
+    "stage": "research",
+    "basis": "ai-estimate",
+    "checked": "2026-12-07"
    },
    "security": {
     "expandsAttackSurface": false,
@@ -34285,7 +34688,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -34300,11 +34703,14 @@
     "label": "DARPA – Quantum Benchmarking Initiative",
     "url": "https://www.darpa.mil/research/programs/quantum-benchmarking-initiative",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-12-07"
    },
    "flags": {
     "disputed": true
-   }
+   },
+   "tags": [
+    "cryptography"
+   ]
   },
   {
    "id": "geo-high-orbit-quantum-satellite-with-atomic-optical-clock",
@@ -34326,20 +34732,20 @@
     {
      "label": "解放日报 via 上海市人民政府: 地表量子通信距离将基本达成网络“全球通” 高轨量子卫星有望2027年问世",
      "url": "https://www.shanghai.gov.cn/nw4411/20240910/1dfc2744720c436086d8dfd1d105bef8.html",
-     "status": "ok",
-     "checked": "2026-10-31"
+     "status": "broken",
+     "checked": "2026-12-07"
     },
     {
      "label": "新浪财经: 潘建伟院士预测“无条件安全”的全球量子通信网突破，量子星座与高轨卫星上路",
      "url": "https://finance.sina.com.cn/jjxw/2024-09-09/doc-incnpyim8660874.shtml",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "第一财经 via 观察者网: 潘建伟：明年计划发射2-3颗低轨卫星，10年内建成量子星座",
      "url": "https://www.guancha.cn/industry-science/2024_10_04_750682.shtml",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "devices",
@@ -34362,7 +34768,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -34375,8 +34781,8 @@
    "basis": {
     "label": "解放日报 via 上海市人民政府: 地表量子通信距离将基本达成网络“全球通” 高轨量子卫星有望2027年问世",
     "url": "https://www.shanghai.gov.cn/nw4411/20240910/1dfc2744720c436086d8dfd1d105bef8.html",
-    "status": "ok",
-    "checked": "2026-10-31"
+    "status": "broken",
+    "checked": "2026-12-07"
    },
    "flags": {},
    "aiLevers": {
@@ -34430,16 +34836,16 @@
      "label": "Google Online Security Blog: Announcing OSS-Fuzz",
      "url": "https://security.googleblog.com/2016/12/announcing-oss-fuzz-continuous-fuzzing.html?m=1",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "USENIX Security 2017 slides: OSS-Fuzz, Google's continuous fuzzing service",
      "url": "https://www.usenix.org/sites/default/files/conference/protected-files/usenixsecurity17_slides_serebryany.pdf",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
-   "subfield": "network",
+   "subfield": "ops",
    "region": "us",
    "readiness": {
     "stage": "scale",
@@ -34449,7 +34855,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -34459,7 +34865,10 @@
      "rules": 2
     }
    },
-   "flags": {}
+   "flags": {},
+   "tags": [
+    "networks"
+   ]
   },
   {
    "id": "dns-over-https-on-by-default-in-firefox",
@@ -34482,13 +34891,13 @@
      "label": "Mozilla blog: Firefox continues push to bring DNS over HTTPS by default for US users",
      "url": "https://blog.mozilla.org/en/products/firefox/firefox-news/firefox-continues-push-to-bring-dns-over-https-by-default-for-us-users/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "WeLiveSecurity (ESET): Firefox turns on DNS over HTTPS by default for US users",
      "url": "https://www.welivesecurity.com/2020/02/28/firefox-turns-on-dns-over-https-default-usa/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "network",
@@ -34501,7 +34910,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -34511,7 +34920,11 @@
      "rules": 2
     }
    },
-   "flags": {}
+   "flags": {},
+   "tags": [
+    "cryptography",
+    "networks"
+   ]
   },
   {
    "id": "pointer-authentication-in-shipping-chips-apple-a12",
@@ -34534,13 +34947,13 @@
      "label": "LLVM Dev Meeting 2019: arm64e, an ABI for pointer authentication (Apple)",
      "url": "https://llvm.org/devmtg/2019-10/slides/McCall-Bougacha-arm64e.pdf",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Google Project Zero: Examining Pointer Authentication on the iPhone XS",
      "url": "https://projectzero.google/2019/02/examining-pointer-authentication-on.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "network",
@@ -34553,7 +34966,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -34586,16 +34999,16 @@
      "label": "Mozilla Security Blog: Verified cryptography for Firefox 57",
      "url": "https://blog.mozilla.org/security/2017/09/13/verified-cryptography-firefox-57/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "SSTIC 2018 (French): HACL*, une bibliothèque cryptographique formellement vérifiée dans Firefox",
      "url": "https://www.sstic.org/media/SSTIC2018/SSTIC-actes/hacl_cryptographie_formellement_verifiee_dans_fire/SSTIC2018-Article-hacl_cryptographie_formellement_verifiee_dans_firefox-beurdouche_zinzindohoue.pdf",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
-   "subfield": "network",
+   "subfield": "crypto",
    "region": "europe",
    "tags": [
     "cryptography"
@@ -34608,7 +35021,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -34641,13 +35054,13 @@
      "label": "EPFL (German): SwissCovid: EPFL testet Proximity Tracing App",
      "url": "https://actu.epfl.ch/news/swisscovid-epfl-testet-proximity-tracing-app/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Ubique (German): Making of SwissCovid",
      "url": "https://stories.ubique.ch/swisscovid/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "network",
@@ -34660,7 +35073,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -34696,20 +35109,21 @@
      "label": "DigiCert: TLS certificate lifetimes will officially reduce to 47 days",
      "url": "https://www.digicert.com/blog/tls-certificate-lifetimes-will-officially-reduce-to-47-days",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Sectigo: 47-day SSL certificate lifespan approved",
      "url": "https://www.sectigo.com/47-day-ssl",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
-   "subfield": "network",
+   "subfield": "identity",
    "region": "global",
    "readiness": {
-    "stage": "research",
-    "basis": "ai-estimate"
+    "stage": "commercial",
+    "basis": "ai-estimate",
+    "checked": "2026-12-07"
    },
    "forecast": {
     "estimatedYear": 2029,
@@ -34720,7 +35134,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -34734,8 +35148,13 @@
     "label": "DigiCert: TLS certificate lifetimes will officially reduce to 47 days",
     "url": "https://www.digicert.com/blog/tls-certificate-lifetimes-will-officially-reduce-to-47-days",
     "status": "ok",
-    "checked": "2026-10-31"
-   }
+    "checked": "2026-12-07"
+   },
+   "tags": [
+    "cryptography",
+    "regulation",
+    "networks"
+   ]
   },
   {
    "id": "aspa-rpki-based-bgp-route-leak-detection",
@@ -34758,19 +35177,19 @@
      "label": "IETF draft-ietf-sidrops-aspa-verification-26",
      "url": "https://www.ietf.org/archive/id/draft-ietf-sidrops-aspa-verification-26.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "MANRS: Estimating the timeline for ASPA deployment",
      "url": "https://manrs.org/2023/05/estimating-the-timeline-for-aspa-deployment/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Safeguard: ASPA explained, RPKI route leak detection and deployment",
      "url": "https://safeguard.sh/resources/blog/aspa-explained-autonomous-system-provider-authorization-rpki-route-leak-detection-and-deployment",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "network",
@@ -34788,7 +35207,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -34802,7 +35221,7 @@
     "label": "IETF draft-ietf-sidrops-aspa-verification-26",
     "url": "https://www.ietf.org/archive/id/draft-ietf-sidrops-aspa-verification-26.html",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-12-07"
    },
    "flags": {},
    "aiLevers": {
@@ -34856,22 +35275,22 @@
      "label": "NIST CSRC: Multi-Party Threshold Cryptography project",
      "url": "https://csrc.nist.gov/projects/threshold-cryptography",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "NIST CSRC: Threshold call submissions and deadlines",
      "url": "https://csrc.nist.gov/Projects/threshold-cryptography/tcall-1",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "ACM Computing Surveys: A Survey of Threshold Signatures",
      "url": "https://dl.acm.org/doi/10.1145/3772274",
-     "status": "ok",
-     "checked": "2026-10-31"
+     "status": "broken",
+     "checked": "2026-12-07"
     }
    ],
-   "subfield": "network",
+   "subfield": "crypto",
    "region": "us",
    "readiness": {
     "stage": "research",
@@ -34886,7 +35305,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -34901,7 +35320,7 @@
     "label": "NIST CSRC: Multi-Party Threshold Cryptography project",
     "url": "https://csrc.nist.gov/projects/threshold-cryptography",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-12-07"
    },
    "flags": {
     "disputed": true
@@ -34939,7 +35358,11 @@
      }
     ],
     "checked": "2026-11-01"
-   }
+   },
+   "tags": [
+    "cryptography",
+    "regulation"
+   ]
   },
   {
    "id": "iris-secure-eu-government-satellite-communications",
@@ -34962,19 +35385,19 @@
      "label": "ESA Connectivity & Secure Communications: ESA Programme Related to EU Secure Connectivity - IRIS²",
      "url": "https://resilience.esa.int/esa-programme-related-to-eu-secure-connectivity-and-iris%C2%B2",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Copernicus OBSERVER: What is IRIS²?",
      "url": "https://www.copernicus.eu/en/news/news/observer-what-is-iris2",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Kratos Space (Satellite 2026 coverage): Europe's IRIS² constellation looks ready to pass go-ahead",
      "url": "https://www.kratosspace.com/constellations/articles/europes-iris2-constellation-after-adopting-compromises-and-securing-ses-approval-looks-ready-to-pass",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "network",
@@ -34992,7 +35415,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -35006,7 +35429,7 @@
     "label": "ESA Connectivity & Secure Communications: ESA Programme Related to EU Secure Connectivity - IRIS²",
     "url": "https://resilience.esa.int/esa-programme-related-to-eu-secure-connectivity-and-iris%C2%B2",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-12-07"
    },
    "flags": {}
   },
@@ -35031,22 +35454,22 @@
      "label": "Huawei: Huawei recognizes Dr. Erdal Arikan, the father of polar codes (2018)",
      "url": "https://www.huawei.com/en/news/2018/7/Huawei-Dr-Erdal-Arikan-Polar-Codes",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "ar5iv/arXiv 1804.04389: Design of Polar Codes in 5G New Radio",
      "url": "https://ar5iv.labs.arxiv.org/html/1804.04389",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Computerworld: Surprise! Polar codes are coming in from the cold",
      "url": "https://www.computerworld.com/article/1664023/surprise-polar-codes-are-coming-in-from-the-cold.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
-   "subfield": "internet",
+   "subfield": "mobile",
    "region": "asia",
    "readiness": {
     "stage": "scale",
@@ -35061,7 +35484,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -35071,7 +35494,10 @@
      "rules": 2
     }
    },
-   "flags": {}
+   "flags": {},
+   "tags": [
+    "networks"
+   ]
   },
   {
    "id": "nb-iot-cellular-low-power-iot-on-existing-4g-networks",
@@ -35094,22 +35520,23 @@
      "label": "Vodafone: NB-IoT commercial launch in Vodafone Spain",
      "url": "https://www.vodafone.com/news/technology/nbiot-commercial-launch-spain",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
-     "label": "Mobile World Live: Vodafone debuts its first NB-IoT network",
-     "url": "https://www.mobileworldlive.com/deutsche-telekom/vodafone-rolls-out-its-first-nb-iot-network/",
+     "label": "Vodafone newsroom: NB-IoT commercial launch in Vodafone Spain",
+     "url": "https://www.vodafone.com/news/newsroom/technology/nbiot-commercial-launch-spain",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07",
+     "replaced": "https://www.mobileworldlive.com/deutsche-telekom/vodafone-rolls-out-its-first-nb-iot-network/"
     },
     {
      "label": "Vodafone: Vodafone networks ready for multi-vendor NB-IoT deployments",
      "url": "https://www.vodafone.com/news/newsroom/technology/multi-vendor-nbiot",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
-   "subfield": "internet",
+   "subfield": "mobile",
    "region": "europe",
    "readiness": {
     "stage": "scale",
@@ -35124,7 +35551,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -35134,7 +35561,10 @@
      "rules": 2
     }
    },
-   "flags": {}
+   "flags": {},
+   "tags": [
+    "networks"
+   ]
   },
   {
    "id": "rakuten-mobile-first-fully-virtualised-cloud-native-open-ran-network",
@@ -35157,22 +35587,22 @@
      "label": "SDxCentral: Rakuten Mobile Delivers Its Virtualized Reality (8 Apr 2020)",
      "url": "https://www.sdxcentral.com/news/rakuten-mobile-delivers-its-virtualized-reality/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Accenture Newsroom: Accenture helps Rakuten Mobile launch fully virtualized cloud-native mobile network",
      "url": "https://newsroom.accenture.com/news/2020/accenture-helps-rakuten-mobile-launch-fully-virtualized-cloud-native-mobile-network",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Rakuten Group: 1&1 and Rakuten partnership press release",
      "url": "https://global.rakuten.com/corp/news/press/2021/0804_03.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
-   "subfield": "internet",
+   "subfield": "mobile",
    "region": "asia",
    "readiness": {
     "stage": "commercial",
@@ -35196,7 +35626,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -35206,7 +35636,10 @@
      "rules": 2
     }
    },
-   "flags": {}
+   "flags": {},
+   "tags": [
+    "networks"
+   ]
   },
   {
    "id": "bbr-congestion-control-for-tcp",
@@ -35228,20 +35661,20 @@
     {
      "label": "ACM Queue: BBR: Congestion-Based Congestion Control",
      "url": "https://queue.acm.org/doi/fullHtml/10.1145/3012426.3022184",
-     "status": "ok",
-     "checked": "2026-10-31"
+     "status": "broken",
+     "checked": "2026-12-07"
     },
     {
      "label": "Google Research publication page: BBR",
      "url": "https://research.google.com/pubs/pub45646.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Web Scalability blog: Google introduce a new TCP congestion control algorithm (Linux commit)",
      "url": "https://blog.webscalability.com/blog/2016/09/google-introduce-a-new-tcp-congestion-control-algorithm/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "internet",
@@ -35259,7 +35692,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -35269,7 +35702,10 @@
      "rules": 2
     }
    },
-   "flags": {}
+   "flags": {},
+   "tags": [
+    "networks"
+   ]
   },
   {
    "id": "city-scale-lte-v2x-vehicle-to-everything-deployment-wuxi",
@@ -35292,13 +35728,13 @@
      "label": "Huawei: LTE-V2X commercial solution deployed at the World IoT Expo, Wuxi (2018)",
      "url": "https://www.huawei.com/cn/news/2018/9/wiot-2018-award-lte-v2x-commercial-solution",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Communications World (cww.net.cn): IMT-2020 C-V2X group interoperability tests",
      "url": "https://www.cww.net.cn/article?id=59B1E7F0D0584FE293194F2A43259DFE",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "internet",
@@ -35310,13 +35746,22 @@
    "security": {
     "expandsAttackSurface": true,
     "note": "Connecting vehicles, roadside units and traffic signals widens the attack surface of road transport.",
-    "basis": "ai-compiled"
+    "basis": "ai-compiled",
+    "response": {
+     "title": "3GPP TS 33.185 (Release 14): Security aspect for LTE support of Vehicle-to-Everything (V2X) services",
+     "year": 2017,
+     "kind": "standard",
+     "url": "https://www.etsi.org/deliver/etsi_ts/133100_133199/133185/14.00.00_60/ts_133185v140000p.pdf",
+     "note": "3GPP's first security specification for LTE-V2X sets out security requirements, architecture and procedures for V2X communication over the PC5 sidelink and LTE-Uu interfaces, which is the radio technology used in the Wuxi city-scale deployment.",
+     "basis": "researched",
+     "checked": "2026-12-07"
+    }
    },
    "provenance": {
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -35349,19 +35794,19 @@
      "label": "Comcast press release: Comcast and CommScope milestone for FDX DOCSIS 4.0",
      "url": "https://corporate.comcast.com/press/releases/comcast-commscope-notch-milestone-next-generation-connectivity-millions-across-us",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Light Reading: Mediacom boots up its first DOCSIS 4.0 deployment",
      "url": "https://www.lightreading.com/cable-technology/mediacom-picks-dance-partners-for-its-first-docsis-4-0-deployment",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "ModemGuides: DOCSIS 4.0 rollout tracker 2026",
      "url": "https://www.modemguides.com/blogs/modemguides-blog/when-will-your-isp-support-docsis-4-0-rollout-tracker",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "internet",
@@ -35379,7 +35824,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -35412,19 +35857,19 @@
      "label": "Optics & Photonics News: Taara Launches Photonics Communications Platform",
      "url": "https://www.optica-opn.org/home/industry/2026/february/taara_launches_photonics_communications_platform/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Computer Weekly: Taara unveils photonics platform for wireless comms",
      "url": "https://www.computerweekly.com/news/366639454/Taara-unveils-photonics-platform-for-wireless-comms",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "IEEE Spectrum: Taara brings fiber-optic speeds to open-air laser links",
      "url": "https://spectrum.ieee.org/free-space-optical-link-taara",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "internet",
@@ -35442,7 +35887,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -35498,19 +35943,19 @@
      "label": "Fórum SBTVD: DTV+ o que é a TV 3.0",
      "url": "https://forumsbtvd.org.br/dtv-o-que-e-a-tv-3-0-como-funciona-e-o-que-muda-nos-canais-abertos-do-brasil/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Planalto: Lula institui a TV 3.0",
      "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2025/08/lula-institui-no-brasil-a-tv-3-0-que-comeca-a-funcionar-em-2026",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Agência Brasil: EBC estação de testes da TV 3.0",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-04/ebc-comeca-implantacao-da-tv-30-com-nova-estacao-de-testes",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "internet",
@@ -35533,7 +35978,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -35584,22 +36029,22 @@
      "label": "Acacia: two new 400G QSFP-DD pluggable coherent modules",
      "url": "https://acacia-inc.com/blog/acacia-introduces-two-new-400g-qsfp-dd-pluggable-coherent-optical-modules/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Acacia: Arelion and CENIC implement Bright 400ZR+",
      "url": "https://acacia-inc.com/blog/arelion-and-cenic-implement-bright-400zr-coherent-pluggables-for-high-performance-and-more-cost-effective-and-efficient-networks-3/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Semiconductor Today: Acacia launches 400G QSFP-DD modules",
      "url": "https://www.semiconductor-today.com/news_items/2022/mar/acacia-070322.shtml",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
-   "subfield": "internet",
+   "subfield": "fibre",
    "region": "us",
    "readiness": {
     "stage": "scale",
@@ -35614,7 +36059,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -35624,7 +36069,10 @@
      "rules": 2
     }
    },
-   "flags": {}
+   "flags": {},
+   "tags": [
+    "networks"
+   ]
   },
   {
    "id": "ntt-iown-apn-step3-regional-all-photonics-network",
@@ -35647,13 +36095,13 @@
      "label": "NTT Technical Review: Efforts toward Deployment and Dissemination of IOWN APN step3",
      "url": "https://ntt-review.jp/archive/ntttechnical.php?contents=ntr202601fa1_s.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "NTT DATA: What Makes IOWN So Impressive? (IOWN roadmap)",
      "url": "https://www.nttdata.com/global/en/insights/focus/2025/039",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "internet",
@@ -35676,7 +36124,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -35690,7 +36138,7 @@
     "label": "NTT Technical Review: Efforts toward Deployment and Dissemination of IOWN APN step3",
     "url": "https://ntt-review.jp/archive/ntttechnical.php?contents=ntr202601fa1_s.html",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-12-07"
    },
    "flags": {},
    "aiLevers": {
@@ -35744,19 +36192,19 @@
      "label": "arXiv: A Tale of Two Mobile Generations: 5G-Advanced and 6G in 3GPP Release 20",
      "url": "https://arxiv.org/pdf/2506.11828",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "HiCellTek: Release 19 Frozen, Release 20 Underway",
      "url": "https://hicelltek.com/en/blog/3gpp-release-19-freeze-release-20-5g-advanced/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "eREDCAP: 3GPP release status table",
      "url": "https://eredcap.com/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "internet",
@@ -35779,7 +36227,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -35793,7 +36241,7 @@
     "label": "arXiv: A Tale of Two Mobile Generations: 5G-Advanced and 6G in 3GPP Release 20",
     "url": "https://arxiv.org/pdf/2506.11828",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-12-07"
    },
    "flags": {},
    "aiLevers": {
@@ -35857,19 +36305,19 @@
      "label": "ESA: ESA launches Moonlight to establish lunar communications and navigation infrastructure",
      "url": "https://www.esa.int/Newsroom/Press_Releases/ESA_launches_Moonlight_to_establish_lunar_communications_and_navigation_infrastructure",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Space.com: Europe launches ambitious 'Moonlight' program",
      "url": "https://www.space.com/europe-moonlight-program-lunar-navigation-communications",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Institute of Internet Economics: LunaNet and the emerging networked Moon",
      "url": "https://instituteofinterneteconomics.org/lunanet-lunar-communications-and-the-emerging-networked-moon/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "internet",
@@ -35892,7 +36340,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -35906,7 +36354,7 @@
     "label": "ESA: ESA launches Moonlight to establish lunar communications and navigation infrastructure",
     "url": "https://www.esa.int/Newsroom/Press_Releases/ESA_launches_Moonlight_to_establish_lunar_communications_and_navigation_infrastructure",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-12-07"
    },
    "flags": {},
    "aiLevers": {
@@ -35960,19 +36408,19 @@
      "label": "Light Reading: SoftBank completes HAPS trial, eyes 2027 deployment",
      "url": "https://www.lightreading.com/satellite/softbank-completes-stratospheric-haps-trial-eyes-2027-deployment",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "SoftBank Corp. press release: pre-commercial HAPS services in Japan in 2026",
      "url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20250626_01/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "New Atlas: Sceye's cell tower in the sky",
      "url": "https://newatlas.com/aircraft/sceye-flying-cell-tower-beams-phone-signal-stratosphere/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "internet",
@@ -35995,7 +36443,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -36009,7 +36457,7 @@
     "label": "Light Reading: SoftBank completes HAPS trial, eyes 2027 deployment",
     "url": "https://www.lightreading.com/satellite/softbank-completes-stratospheric-haps-trial-eyes-2027-deployment",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-12-07"
    },
    "flags": {},
    "aiLevers": {
@@ -36068,22 +36516,22 @@
      "label": "Oak Ridge National Laboratory: Ceramic matrix composites take flight in LEAP jet engine (2017)",
      "url": "https://www.ornl.gov/news/ceramic-matrix-composites-take-flight-leap-jet-engine/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "GE Aerospace: GE Aviation reaches new milestones in advanced manufacturing (2021)",
      "url": "https://www.geaerospace.com/news/press-releases/other-news-information/ge-aviation-reaches-new-milestones-advanced-manufacturing",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "GE: GE recognized by the American Ceramics Society for world first commercializing CMCs (2019)",
      "url": "https://www.ge.com/news/press-releases/ge-recognized-american-ceramics-society-world-first-commercializing-ceramic-matrix",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
-   "subfield": "polymers",
+   "subfield": "composites",
    "region": "us",
    "readiness": {
     "stage": "scale",
@@ -36098,7 +36546,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -36108,7 +36556,10 @@
      "rules": 2
     }
    },
-   "flags": {}
+   "flags": {},
+   "tags": [
+    "materials"
+   ]
   },
   {
    "id": "hand-tearable-ultra-thin-stainless-steel-foil",
@@ -36131,13 +36582,13 @@
      "label": "新华网 – 奋进强国路｜0.015毫米“手撕钢”是怎样“擀”出来的 (2024)",
      "url": "http://www.news.cn/20240909/231e4f73c91440c39fbe16fdf0e6b82c/c.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "澎湃新闻 – 薄如蝉翼、论克计价，太钢“手撕钢”铸就世界不锈钢最薄纪录",
      "url": "https://www.thepaper.cn/newsDetail_forward_25386956",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "polymers",
@@ -36155,7 +36606,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -36191,13 +36642,13 @@
      "label": "中国科学院金属研究所 – 热烈祝贺“奋斗者”号全海深载人潜水器成功完成万米海试",
      "url": "http://www.imr.cas.cn/xwzx/zhxw/202011/t20201129_5803349.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "中国新闻网（新浪）– “奋斗者”号潜水器载人舱球壳“钛”厉害",
      "url": "https://news.sina.cn/2020-11-28/detail-iiznezxs4193591.d.html",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "polymers",
@@ -36215,7 +36666,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -36248,26 +36699,27 @@
      "label": "IT之家 (ITHome): 荣耀青海湖电池官宣，全球首发硅碳负极技术",
      "url": "https://android.ithome.com/archiver/676/747.htm",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "快科技 (MyDrivers): 荣耀青海湖技术公布：行业首发硅碳负极电池",
      "url": "https://news.mydrivers.com/1/895/895469.htm",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "BI News: 马斯克点燃的电池技术，快被华为、荣耀等手机厂商卷疯了",
      "url": "https://www.bianews.com/news/details?id=189262",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
-   "subfield": "polymers",
+   "subfield": "energy-mat",
    "region": "asia",
    "readiness": {
-    "stage": "scale",
-    "basis": "ai-estimate"
+    "stage": "commercial",
+    "basis": "ai-estimate",
+    "checked": "2026-12-07"
    },
    "security": {
     "expandsAttackSurface": false,
@@ -36278,7 +36730,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -36291,7 +36743,11 @@
    },
    "flags": {
     "disputed": true
-   }
+   },
+   "tags": [
+    "storage",
+    "materials"
+   ]
   },
   {
    "id": "first-fossil-free-steel-delivered-hybrit-hydrogen-reduced-iron",
@@ -36314,19 +36770,19 @@
      "label": "SSAB: The world's first fossil-free steel ready for delivery",
      "url": "https://www.ssab.com/en/news/2021/08/the-worlds-first-fossilfree-steel-ready-for-delivery",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "CBC/Reuters: HYBRIT first customer delivery of coal-free steel",
      "url": "https://www.cbc.ca/1.6146061",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Vattenfall: HYBRIT fossil-free steel ready for delivery",
      "url": "https://group.vattenfall.com/press-and-media/pressreleases/2021/hybrit-the-worlds-first-fossil-free-steel-ready-for-delivery",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "polymers",
@@ -36344,7 +36800,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -36377,13 +36833,13 @@
      "label": "전자신문 (ETNews): 삼성전자, 동진쎄미켐 'EUV PR' 첫 도입",
      "url": "https://www.etnews.com/20221201000133",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "블로터 (Bloter): 삼성전자 등에 업은 동진쎄미켐, EUV PR 양산에 '기대감'",
      "url": "https://www.bloter.net/news/articleView.html?idxno=47277",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "polymers",
@@ -36401,7 +36857,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -36434,19 +36890,19 @@
      "label": "CIM Magazine: ELYSIS aims for full commercial maturity by 2030",
      "url": "https://magazine.cim.org/en/news/2025/elysis-achieves-commercial-size-cell-milestone-en/",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Canary Media: Arvida demonstration plant possibly by 2027; Rio Tinto licensed the technology",
      "url": "https://www.canarymedia.com/articles/clean-aluminum/alcoa-riotinto-hit-low-carbon-production-milestone",
      "status": "ok",
-     "checked": "2026-10-31"
+     "checked": "2026-12-07"
     },
     {
      "label": "Alcoa Corp Form 8-K (SEC): 450 kA cell started 13 Nov 2025",
      "url": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526019438/aa-ex99_1.htm",
-     "status": "ok",
-     "checked": "2026-10-31"
+     "status": "broken",
+     "checked": "2026-12-07"
     }
    ],
    "subfield": "polymers",
@@ -36469,7 +36925,7 @@
     "verification": "source-cited",
     "addedBy": "deep-search",
     "added": "2026-10-31",
-    "lastChecked": "2026-10-31",
+    "lastChecked": "2026-12-07",
     "approximate": false,
     "secondOpinion": {
      "model": "gemini",
@@ -36483,7 +36939,7 @@
     "label": "CIM Magazine: ELYSIS aims for full commercial maturity by 2030",
     "url": "https://magazine.cim.org/en/news/2025/elysis-achieves-commercial-size-cell-milestone-en/",
     "status": "ok",
-    "checked": "2026-10-31"
+    "checked": "2026-12-07"
    },
    "flags": {},
    "aiLevers": {
@@ -37201,7 +37657,16 @@
    "security": {
     "expandsAttackSurface": true,
     "note": "Networked, remotely commanded crewless aircraft add a command-and-control link that attackers could target.",
-    "basis": "ai-compiled"
+    "basis": "ai-compiled",
+    "response": {
+     "title": "CAAC Special Conditions for EHang EH216-S Unmanned Aircraft System",
+     "year": 2022,
+     "kind": "regulation",
+     "url": "https://www.icao.int/sites/default/files/Meetings/a41/Documents/WP/wp_444_en.pdf",
+     "note": "CAAC's aircraft-specific airworthiness special conditions, effective 9 February 2022, include data-link security requirements to prevent unauthorized access to and control of the passenger UAS and to keep malicious data-link attacks from affecting flight safety.",
+     "basis": "researched",
+     "checked": "2026-12-07"
+    }
    },
    "provenance": {
     "verification": "source-cited",
@@ -39668,6 +40133,30 @@
    },
    "flags": {
     "disputed": true
+   },
+   "aiLevers": {
+    "phase": "build",
+    "bottleneck": "Delayed joint procurement of detection tools and missing cooperation agreements, common incident classification and technical standards mean the hubs have not started operating.",
+    "levers": [
+     {
+      "k": "software",
+      "strength": "mid",
+      "note": "Hubs are meant to use AI and data analytics for threat correlation, detection and cyber threat intelligence. This improves tools but doesn't fix procurement or governance hold-ups."
+     },
+     {
+      "k": "deploy",
+      "strength": "low",
+      "note": "Once the hubs are running, AI could triage and auto-tag shared alerts into a common taxonomy, which would ease interoperability across national hubs. Agreeing the standards themselves stays political."
+     }
+    ],
+    "refs": [
+     {
+      "url": "https://cybersecurity-centre.europa.eu/funding-opportunities/call-expressions-interest_en",
+      "label": "ECCC Calls for Expressions of Interest – Cyber Hubs",
+      "quote": "use advanced technology such as Artificial Intelligence (AI) and data analytics to detect and share warnings"
+     }
+    ],
+    "checked": "2026-12-07"
    }
   },
   {
@@ -40848,6 +41337,40 @@
    },
    "flags": {
     "disputed": true
+   },
+   "aiLevers": {
+    "phase": "demo",
+    "bottleneck": "No one has yet shown sustained flow rates or certified reserves. Flow tests come first, then certification, then an exploitation permit, before any commercial production.",
+    "levers": [
+     {
+      "k": "discovery",
+      "strength": "high",
+      "note": "Machine-learning prospectivity screening and AI-boosted multiphysics imaging (Mantle8 HOREX, Getech) build probability maps of hydrogen deposits, which cuts the number of exploration wells and cost per prospect."
+     },
+     {
+      "k": "simulation",
+      "strength": "mid",
+      "note": "3D models of hydrogen generation, migration and reservoirs, plus reservoir simulation from SYSMOG and flow-test data, to estimate renewability and deliverability for reserve certification."
+     },
+     {
+      "k": "approvals",
+      "strength": "low",
+      "note": "Could automate compilation of the required half-yearly impact monitoring, tracer-test and drilling reports for regulators. Permit decisions stay with French authorities."
+     }
+    ],
+    "refs": [
+     {
+      "url": "https://hydrogen-central.com/natural-hydrogen-fde-validates-its-mega-deposit-in-lorraine-targeting-production-by-end-2028/",
+      "label": "Hydrogen Central: FDE validates Lorraine deposit, targets end-2028 production",
+      "quote": "The group plans flow-rate measurements in the second half of 2026, independent certification of reserves in 2027"
+     },
+     {
+      "url": "https://h2energycommunity.com/news/mantle8-raises-31-million-to-advance-natural-hydrogen-exploration-in-france",
+      "label": "H2 Energy Community: Mantle8 raises €31M",
+      "quote": "AI-driven modeling to create probability maps for hydrogen deposits while reducing drilling requirements"
+     }
+    ],
+    "checked": "2026-12-07"
    }
   },
   {
@@ -42484,7 +43007,36 @@
     "status": "ok",
     "checked": "2026-10-31"
    },
-   "flags": {}
+   "flags": {},
+   "aiLevers": {
+    "phase": "demo",
+    "bottleneck": "Making control autonomous: the robot must recognise blade condition and repair reliably at height without a remote operator; overseas proof also remains ahead.",
+    "levers": [
+     {
+      "k": "software",
+      "strength": "high",
+      "note": "Combining sensing, 3D blade-surface scans, AI and control so the robot sees damage, plans the repair, then polishes, cleans and coats with no operator. LEBO calls this 'Physical AI'."
+     },
+     {
+      "k": "deploy",
+      "strength": "mid",
+      "note": "AI analysis of ground photos flags damage before the robot goes up, so each turbine gets planned repairs and fewer site visits during the busy spring season."
+     }
+    ],
+    "refs": [
+     {
+      "url": "https://www.japan.go.jp/kizuna/2025/08/robots_ai_wind_turbine_maintenance.html",
+      "label": "Government of Japan KIZUNA (Aug 2025)",
+      "quote": "At present, the work is performed by a ground-based operator using remote control"
+     },
+     {
+      "url": "https://www.leborobotics.com/en/blade-maintenance-robot",
+      "label": "LEBO ROBOTICS: Blade Maintenance Robot",
+      "quote": "AI blade inspection pre-selects target damage and robot checks for damage"
+     }
+    ],
+    "checked": "2026-12-07"
+   }
   },
   {
    "id": "kepler-first-commercial-optical-data-relay-constellation",
@@ -46397,7 +46949,30 @@
      "rules": 2
     }
    },
-   "flags": {}
+   "flags": {},
+   "story": {
+    "research": "a 2017 W3C 'GPU for the Web' community group, proposed by Apple's Dean Jackson, designing a safe web API for modern GPU graphics and compute.",
+    "deploy": "in Firefox 141 on Windows in July 2025, then Safari 26 across Apple platforms in September 2025, joining Chrome and Edge.",
+    "impact": "by November 2025 WebGPU was officially supported in Chrome, Edge, Firefox and Safari, opening the way to in-browser 3D, gaming and AI; its Dawn and wgpu engines also ship as standalone packages.",
+    "refs": [
+     {
+      "url": "https://www.w3.org/community/blog/2017/02/07/proposed-group-gpu-for-the-web-community-group",
+      "label": "W3C: Proposed Group – GPU for the Web Community Group (Feb 2017)",
+      "quote": "design a new Web API that exposes these modern technologies"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/WebGPU",
+      "label": "Wikipedia: WebGPU",
+      "quote": "Firefox first released WebGPU in July 2025 with Firefox 141 on Windows."
+     },
+     {
+      "url": "https://web.dev/blog/webgpu-supported-major-browsers",
+      "label": "web.dev: WebGPU is now supported in major browsers",
+      "quote": "officially supported across Chrome, Edge, Firefox, and Safari"
+     }
+    ],
+    "checked": "2026-12-07"
+   }
   },
   {
    "id": "kubernetes-dynamic-resource-allocation-reaches-ga",
@@ -46454,7 +47029,30 @@
      "rules": 2
     }
    },
-   "flags": {}
+   "flags": {},
+   "story": {
+    "research": "a SIG Node enhancement proposal, KEP-3063, accepted as implementable for Kubernetes 1.25 and merged as alpha code in Kubernetes 1.26 (2022).",
+    "deploy": "in Kubernetes v1.34 (2025), when the Kubernetes project graduated DRA's core resource.k8s.io APIs to general availability.",
+    "impact": "DRA support became a requirement of CNCF's Kubernetes AI Conformance Program, launched November 2025. Certified platforms grew from 18 to 31 within about five months.",
+    "refs": [
+     {
+      "url": "https://www.kubernetes.dev/resources/keps/3063/",
+      "label": "Kubernetes contributor site – KEP-3063: dynamic resource allocation",
+      "quote": "Kubernetes 1.26: Code merged as “alpha”."
+     },
+     {
+      "url": "https://kubernetes.io/blog/2025/09/01/kubernetes-v1-34-dra-updates/",
+      "label": "Kubernetes blog – Kubernetes v1.34: DRA has graduated to GA",
+      "quote": "The headline feature of the v1.34 release is that the core of DRA has graduated to General Availability."
+     },
+     {
+      "url": "https://rafay.co/ai-and-cloud-native-blog/why-cncf-kubernetes-ai-conformance-matters----and-why-rafay-is-leading-the-way",
+      "label": "Rafay – Why CNCF Kubernetes AI Conformance Matters",
+      "quote": "Since launch, the program has grown from 18 to 31 certified platforms"
+     }
+    ],
+    "checked": "2026-12-07"
+   }
   },
   {
    "id": "sora-2-text-to-video-with-synchronized-audio",
@@ -47019,7 +47617,30 @@
      "rules": 2
     }
    },
-   "flags": {}
+   "flags": {},
+   "story": {
+    "research": "2014 research at TU Graz's IAIK, where Christoph Dobraunig, Maria Eichlseder, Florian Mendel and Martin Schläffer designed Ascon, a low-memory authenticated cipher, for CAESAR competition.",
+    "deploy": "as an official standard when NIST published SP 800-232 on 13 August 2025, specifying Ascon-AEAD128, Ascon-Hash256, Ascon-XOF128 and Ascon-CXOF128 for constrained devices.",
+    "impact": "Ascon, which beat 56 other candidates in NIST's competition, is NIST's endorsed option for small devices such as medical implants and keyless car openers; no public deployment figure was found.",
+    "refs": [
+     {
+      "url": "https://www.isec.tugraz.at/ascon-wins-nist-lwc/",
+      "label": "TU Graz ISEC – Ascon is New NIST Standard for Lightweight Crypto",
+      "quote": "Ascon was developed in 2014 at IAIK, TU Graz"
+     },
+     {
+      "url": "https://csrc.nist.gov/Projects/Lightweight-Cryptography",
+      "label": "NIST CSRC – Lightweight Cryptography project",
+      "quote": "This standard specifies four functions based on the Ascon family"
+     },
+     {
+      "url": "https://www.eurekalert.org/news-releases/979350",
+      "label": "EurekAlert (TU Graz) – Algorithm from TU Graz becomes international cryptography standard",
+      "quote": "Algorithm prevailed against 56 other candidates"
+     }
+    ],
+    "checked": "2026-12-07"
+   }
   },
   {
    "id": "sda-transport-layer-tranche-1-operational-launch",
@@ -48944,6 +49565,1170 @@
     }
    },
    "flags": {}
+  },
+  {
+   "id": "gemini-nano-scam-detection-in-chrome",
+   "field": "cyber",
+   "origin": "industry",
+   "status": "landed",
+   "title": "Gemini Nano scam detection in Chrome",
+   "research": {
+    "year": 2020,
+    "what": "Safe Browsing Enhanced Protection (real-time, proactive page checks) paired with a compact on-device LLM able to read and summarise risky web pages. Origin: Google Safe Browsing Enhanced Protection mode (2020) and the on-device Gemini Nano model (announced 2023)"
+   },
+   "change": {
+    "year": 2025,
+    "what": "Chrome 137 on desktop began using on-device Gemini Nano to analyse suspected tech-support scam pages for Enhanced Protection users, with signals sent to Safe Browsing for the verdict."
+   },
+   "confidence": "medium",
+   "note": "First mainstream browser use of an on-device LLM to catch previously unseen scam pages.",
+   "flags": {
+    "aiDriven": true
+   },
+   "refs": [
+    {
+     "label": "Google blog: Using AI to stop tech support scams in Chrome",
+     "url": "https://blog.google/security/using-ai-to-stop-tech-support-scams-in/",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "TechCrunch: Google rolls out AI tools to protect Chrome users against scams",
+     "url": "https://techcrunch.com/2025/05/08/google-rolls-out-ai-tools-to-protect-chrome-users-against-scams/",
+     "status": "ok",
+     "checked": "2026-11-30"
+    }
+   ],
+   "subfield": "network",
+   "region": "us",
+   "readiness": {
+    "stage": "commercial",
+    "basis": "ai-estimate"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "unclear",
+     "reason": "The provided sources do not mention research beginning around 2020.",
+     "date": "2026-12-07",
+     "rules": 2
+    }
+   }
+  },
+  {
+   "id": "m-ssbauer-spectroscopy",
+   "field": "quantum",
+   "origin": "academic",
+   "status": "landed",
+   "title": "Mössbauer spectroscopy",
+   "research": {
+    "year": 1958,
+    "what": "Rudolf Mössbauer showed that atomic nuclei bound in a solid can emit and absorb gamma rays without recoil, which gives extremely sharp resonance lines. Origin: R. L. Mössbauer, Z. Physik 151, 124 (1958), doctoral work at Munich/Heidelberg under Maier-Leibnitz"
+   },
+   "change": {
+    "year": 1960,
+    "what": "The Pound–Rebka experiment in 1960 used the effect to measure gravitational redshift in the laboratory. Through the 1960s the technique then spread as a standard tool in solid-state physics, chemistry and materials research."
+   },
+   "confidence": "medium",
+   "note": "It is a nuclear quantum effect that gave an analytical method sensitive to very small energy shifts. It was recognised with the 1961 Nobel Prize in Physics.",
+   "refs": [
+    {
+     "label": "Springer: Mössbauer Spectroscopy chapter (1957/58 discovery, Pound–Rebka 1960, Nobel 1961)",
+     "url": "https://link.springer.com/chapter/10.1007/0-387-37590-2_5",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "Stanford PH241: The Mössbauer Effect (1960s–70s applications)",
+     "url": "http://large.stanford.edu/courses/2022/ph241/spaugh2/",
+     "status": "ok",
+     "checked": "2026-11-30"
+    },
+    {
+     "label": "RSC Education: The beginnings of Mössbauer spectroscopy",
+     "url": "https://edu.rsc.org/feature/the-beginnings-of-m%C3%B6ssbauer-spectroscopy/2020243.article",
+     "status": "ok",
+     "checked": "2026-11-30"
+    }
+   ],
+   "subfield": "devices",
+   "region": "europe",
+   "tags": [
+    "nuclear"
+   ],
+   "readiness": {
+    "stage": "commercial",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": false,
+    "note": "No direct cyber security implications.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The sources confirm research began around 1958 (publication of the discovery) and a real-world use or application (such as the Pound-Rebka measurement or related experimental work) occurred around 1960.",
+     "date": "2026-12-07",
+     "rules": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "id": "union-types-algebraic-sum-types-in-c-15-net-11",
+   "field": "sw",
+   "origin": "academic",
+   "status": "landed",
+   "title": "Union types (algebraic sum types) in C# 15 / .NET 11",
+   "research": {
+    "year": 1980,
+    "what": "Algebraic data types, where a value is exactly one of a fixed set of cases and pattern matching can be checked for missing cases, were introduced in a functional programming language. Origin: Hope functional language (Burstall, MacQueen and Sannella, University of Edinburgh, 1980 LISP conference paper), which introduced algebraic data types with pattern matching"
+   },
+   "change": {
+    "year": 2026,
+    "what": "Microsoft shipped .NET 11 on 10 November 2026 with C# 15 as the default language version, adding stable union types with compiler-checked exhaustive switch expressions and closed hierarchies to one of the most widely used enterprise languages."
+   },
+   "confidence": "medium",
+   "note": "It brings compile-time-checked sum types into mainstream C# without any preview flag, so the compiler catches missing error and outcome cases that previously appeared only at runtime.",
+   "refs": [
+    {
+     "label": "InfoQ: Microsoft Releases .NET 11: C# 15 Union Types",
+     "url": "https://www.infoq.com/news/2026/11/dotnet-11-release/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Visual Studio Magazine: .NET 11 Ships with C# 15 Unions",
+     "url": "https://visualstudiomagazine.com/articles/2026/11/10/net-11-ships-with-csharp-15-unions-faster-tools-and-coreclr-for-maui.aspx",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "TecAdmin: .NET 11 Released: C# 15 Unions",
+     "url": "https://tecadmin.net/dotnet-11-released-whats-new/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ],
+   "subfield": "dev",
+   "region": "uk",
+   "readiness": {
+    "stage": "scale",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": false,
+    "note": "Exhaustive case checking cuts bugs from unhandled states, which modestly improves software robustness and adds no new attack surface.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The sources confirm that .NET 11 with C# 15 union types was released in November 2026, which aligns with the milestone's first product or real-world use around 2026 and research beginning around 1980.",
+     "date": "2026-12-07",
+     "rules": 2
+    }
+   },
+   "flags": {},
+   "story": {
+    "research": "a University of Edinburgh language project: Burstall, MacQueen and Sannella's 1980 Hope language introduced user-defined algebraic data types with pattern matching.",
+    "deploy": "in .NET 11, released by Microsoft on 10 November 2026, with C# 15 as default language version and union types no longer needing preview settings.",
+    "impact": "ASP.NET Core and System.Text.Json have supported C# unions in JSON request and response bodies, and generated OpenAPI documents describe them; no adoption figures have been published yet.",
+    "refs": [
+     {
+      "url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
+      "label": "Microsoft .NET Blog, Announcing .NET 11",
+      "quote": "ASP.NET Core supports C# unions wherever it uses System.Text.Json"
+     },
+     {
+      "url": "https://visualstudiomagazine.com/articles/2026/11/10/net-11-ships-with-csharp-15-unions-faster-tools-and-coreclr-for-maui.aspx",
+      "label": "Visual Studio Magazine, .NET 11 Ships with C# 15 Unions",
+      "quote": "C# 15 is the default for net11.0 projects, and these features do not require the preview language setting."
+     }
+    ],
+    "checked": "2026-12-07"
+   }
+  },
+  {
+   "id": "cari-heart-ai-coronary-inflammation-risk-on-nhs",
+   "field": "ai",
+   "origin": "academic",
+   "status": "landed",
+   "title": "CaRi-Heart AI coronary inflammation risk on NHS",
+   "research": {
+    "year": 2017,
+    "what": "University of Oxford researchers created the perivascular CT fat attenuation index (FAI), which picks up coronary artery inflammation from changes in the fat around the arteries on routine CT scans. Origin: Antonopoulos, Antoniades et al., 'Detecting human coronary inflammation by imaging perivascular fat', Science Translational Medicine, July 2017 (followed by the CRISP-CT study, Lancet 2018)"
+   },
+   "change": {
+    "year": 2026,
+    "what": "On 2 December 2026 NICE guidance recommended Caristo's AI tool CaRi-Heart for everyone in England who has a cardiac CT scan after chest pain. The tool gives a 10-year risk score for a fatal cardiac event."
+   },
+   "confidence": "medium",
+   "note": "An AI imaging biomarker from UK academic research has moved from pilot use to a national NHS recommendation. It finds heart attack risk that standard scans miss.",
+   "flags": {
+    "aiDriven": true
+   },
+   "refs": [
+    {
+     "label": "Oxford University Hospitals: CaRi-Heart approved for NHS use (2 Dec 2026)",
+     "url": "https://www.ouh.nhs.uk/news/articles/2516/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Irish News/PA: NHS approves AI tool that predicts heart attacks a decade in advance",
+     "url": "https://www.irishnews.com/news/uk/nhs-approves-ai-tool-that-predicts-heart-attacks-a-decade-in-advance-JEXVDUNJVJONFFST3DE3KN6MTI/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Science Translational Medicine 2017: Detecting human coronary inflammation by imaging perivascular fat",
+     "url": "https://www.science.org/doi/10.1126/scitranslmed.aal2658",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Medscape: Imaging perivascular fat may flag coronary inflammation (2017)",
+     "url": "https://www.medscape.com/viewarticle/883817",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ],
+   "subfield": "vision",
+   "region": "uk",
+   "tags": [
+    "medicine",
+    "computer-vision"
+   ],
+   "readiness": {
+    "stage": "scale",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": false,
+    "note": "Cloud-based analysis of patient CT scans brings health-data confidentiality risks, and manipulated images or models could distort risk scores.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The sources confirm that research on the CaRi-Heart AI technology began around 2017 (specifically noted as taking 15 years of work leading up to 2026) and that its first real-world use or approval for the NHS occurred around 2026.",
+     "date": "2026-12-07",
+     "rules": 2
+    }
+   },
+   "story": {
+    "research": "a 2017 University of Oxford study by Antonopoulos, Antoniades and colleagues creating the CT fat attenuation index, which reads coronary inflammation from surrounding fat.",
+    "deploy": "as routine NHS care in England after NICE guidance on 2 December 2026 recommended Caristo Diagnostics' CaRi-Heart for patients having cardiac CT for chest pain.",
+    "impact": "it has been authorised by the US FDA, and in an NHS-funded pilot of over 2,000 patients across five trusts, doctors changed treatment recommendations for over half (Caristo figures).",
+    "refs": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/caristo-wins-nice-backing-to-uncover-hidden-heart-risk-across-the-uk-302954608.html",
+      "label": "Caristo press release (PR Newswire), December 2026",
+      "quote": "doctors changed their treatment recommendations for over half of patients after seeing CaRi-Heart results"
+     }
+    ],
+    "checked": "2026-12-07"
+   }
+  },
+  {
+   "id": "post-quantum-bitcoin-spends-on-mainnet-without-a-fork",
+   "field": "cyber",
+   "origin": "industry",
+   "status": "landed",
+   "title": "Post-quantum Bitcoin spends on mainnet without a fork",
+   "research": {
+    "year": 1979,
+    "what": "Hash-based one-time signatures showed that digital signatures can rest only on hash functions, which later work (StarkWare's Quantum-Safe Bitcoin and Robin Linus's Binohash) adapted to run inside existing Bitcoin Script. Origin: Lamport hash-based one-time signature scheme (1979); adapted for Bitcoin Script via StarkWare Quantum-Safe Bitcoin (QSB) and Binohash, as cited in the Fireblocks PQB whitepaper"
+   },
+   "change": {
+    "year": 2026,
+    "what": "Fireblocks released its open-source Post-Quantum Bitcoin (PQB) format on 1 December 2026, with transactions sent to miners through MARA's Slipstream service. Espresso Systems then reported Practical Quantum Safe Bitcoin (PQSB) spends that were mined on the live Bitcoin network, all under current consensus rules."
+   },
+   "confidence": "medium",
+   "note": "This is the first practical way to lock and spend real bitcoin behind hash-based signatures without waiting for a soft fork, and it arrived alongside the 2 December 2026 NSA/CISA/ONCD push to speed up post-quantum migration.",
+   "refs": [
+    {
+     "label": "Fireblocks: Introducing Post-Quantum Bitcoin (PQB)",
+     "url": "https://www.fireblocks.com/blog/post-quantum-bitcoin-pqb-launch",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "CoinInsider: Fireblocks releases Post-Quantum Bitcoin format",
+     "url": "https://www.coininsider.org/news/fireblocks-post-quantum-bitcoin-pqb-format/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "The Block: Espresso reveals quantum-safe Bitcoin method behind mainnet transaction",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Cryptonews: Bitcoin post-quantum signatures and Fireblocks PQB launch",
+     "url": "https://cryptonews.net/news/bitcoin/33858321/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ],
+   "subfield": "crypto",
+   "region": "us",
+   "tags": [
+    "cryptography"
+   ],
+   "readiness": {
+    "stage": "pilot",
+    "basis": "ai-estimate"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "contradicted",
+     "reason": "The sources state that the research began recently (building on 2026/recent methods like QSB and Binohash) rather than around 1979, and real-world use / product release occurred in 2026 rather than around 2026.",
+     "date": "2026-12-07",
+     "rules": 2
+    },
+    "qaNote": "Second opinion (Gemini): contradicted. The sources state that the research began recently (building on 2026/recent methods like QSB and Binohash) rather than around 1979, and real-world use / product release occurred in 2026 rather than around 2026."
+   },
+   "flags": {
+    "disputed": true
+   },
+   "story": {
+    "research": "work by StarkWare researcher Avihu Levy (Quantum-Safe Bitcoin) and BitVM creator Robin Linus (Binohash), fitting hash-based signatures into existing Bitcoin Script.",
+    "deploy": "on Bitcoin mainnet in August 2026, when StarkWare demonstrated a quantum-safe transaction; Fireblocks released open-source PQB format on 1 December 2026, routed via MARA's Slipstream.",
+    "impact": "PQB cut estimated spend compute costs from about $59 to $3, and Espresso's PQSB spends confirmed on mainnet, including seven mined by Foundry USA, F2Pool, AntPool and ViaBTC.",
+    "refs": [
+     {
+      "url": "https://news.bitcoin.com/technology/fireblocks-debuts-quantum-resistant-bitcoin-transactions-no-fork-required/",
+      "label": "Bitcoin.com News: Fireblocks Debuts Quantum-Resistant Bitcoin Transactions With No Fork Required",
+      "quote": "PQB builds on Binohash, a technique developed by BitVM creator Robin Linus"
+     },
+     {
+      "url": "https://tokenpost.com/news/technology/70165",
+      "label": "TokenPost: Crypto Projects Test Quantum-Resistant Transactions on Public Chains",
+      "quote": "StarkWare demonstrated a quantum-safe Bitcoin transaction on mainnet in August 2026"
+     },
+     {
+      "url": "https://finance.biggo.com/news/d873f69c-829c-4c89-adb0-2bbad34d53ad",
+      "label": "BigGo Finance: Espresso's Quantum-Resistant Transactions Officially Land on the Blockchain",
+      "quote": "collectively mining 7 PQSB transactions across blocks 978,971 to 978,983"
+     }
+    ],
+    "checked": "2026-12-07"
+   }
+  },
+  {
+   "id": "commercial-enriched-silicon-28-via-aerodynamic-separation",
+   "field": "materials",
+   "origin": "industry",
+   "status": "landed",
+   "title": "Commercial enriched silicon-28 via aerodynamic separation",
+   "research": {
+    "year": 1993,
+    "what": "Klydon (formerly SDI Ltd), co-founded in 1993 by Hendrik Strydom, developed the Aerodynamic Separation Process for isotope enrichment. It built on South African uranium-enrichment work from the 1980s, and Klydon commissioned a pilot silicon-28 plant in Pretoria in 2018. Origin: Aerodynamic Separation Process (ASP) R&D at SDI Ltd/Klydon, Pretoria, from 1993; Klydon Si-28 ASP plant commissioned July 2018"
+   },
+   "change": {
+    "year": 2026,
+    "what": "In December 2026, ASP Isotopes finished its first commercial-sized batch of enriched silicon-28 and planned to ship it to a US laboratory. The lab will grow epitaxial wafer films from it to test heat conduction, and two more batches are due within 12 weeks."
+   },
+   "confidence": "low",
+   "note": "Isotopically pure silicon-28 could improve heat handling in power chips and serve as a host material for spin qubits, so a supplier outside the Russian and centrifuge routes matters for semiconductor and quantum supply chains.",
+   "company": "ASP Isotopes",
+   "refs": [
+    {
+     "label": "ASP Isotopes press release via GlobeNewswire/6ix (4 Dec 2026)",
+     "url": "https://6ix.com/news/asp-isotopes-inc-announces-the-completion-of-the-first-commercial-sized-batch-of-enriched-silicon-28",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Panabee: ASP Isotopes completes first commercial-sized Si-28 batch",
+     "url": "https://www.panabee.com/news/asp-isotopes-completes-first-commercial-sized-silicon-28-batch",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Chip Dispatch: ASP Isotopes ships first commercial batch of Si-28",
+     "url": "https://chipdispatch.com/articles/asp-isotopes-ships-first-commercial-batch-of-enriched-silicon-28",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "ASP Isotopes SEC S-1 (Strydom co-founded SDI/Klydon in 1993 to develop ASP)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1921865/000121390022055355/fs12022_aspisotopesinc.htm",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ],
+   "subfield": "electronic",
+   "region": "other",
+   "tags": [
+    "semiconductors",
+    "materials"
+   ],
+   "readiness": {
+    "stage": "commercial",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": false,
+    "note": "This is a bulk material supply milestone, so it adds no direct cyber attack surface, although enrichment plants are sensitive industrial control sites.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "contradicted",
+     "reason": "The sources state that research began around six months prior or involved recent laboratory results, but do not mention that research began around 1993.",
+     "date": "2026-12-07",
+     "rules": 2
+    },
+    "qaNote": "Second opinion (Gemini): contradicted. The sources state that research began around six months prior or involved recent laboratory results, but do not mention that research began around 1993."
+   },
+   "flags": {
+    "disputed": true
+   },
+   "story": {
+    "research": "research by Hendrik Strydom and colleagues at SDI Ltd (later Klydon), co-founded in 1993, developing aerodynamic isotope separation rooted in South Africa's 1980s uranium-enrichment programme.",
+    "deploy": "in December 2026, when ASP Isotopes completed its first commercial-sized enriched Si-28 batch for a US laboratory testing heat conduction in epitaxial films.",
+    "impact": "impact is still early: ASP Isotopes says plant enrichment levels matched its lab results and theory, and it expects to ship two more batches within 12 weeks; no thermal results are published yet.",
+    "refs": [
+     {
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/a/NASDAQ_ASPI_2022.pdf",
+      "label": "ASP Isotopes 2022 annual report (10-K)",
+      "quote": "The aerodynamic separation technique has its origins in the South African uranium enrichment program in the 1980s"
+     },
+     {
+      "url": "https://ir.aspisotopes.com/news-events/press-releases/detail/124/asp-isotopes-inc-announces-the-completion-of-the-first",
+      "label": "ASP Isotopes press release, 4 December 2026",
+      "quote": "This is a major milestone for the Company, demonstrating that we are able to produce commercial quantities of enriched isotopes"
+     }
+    ],
+    "checked": "2026-12-07"
+   }
+  },
+  {
+   "id": "hyundai-mobed-eccentric-wheel-robot-first-production-sale",
+   "field": "robotics",
+   "origin": "industry",
+   "status": "landed",
+   "title": "Hyundai MobED eccentric-wheel robot: first production sale",
+   "research": {
+    "year": 2022,
+    "what": "Hyundai Motor Group's Robotics Lab developed a small mobile platform whose eccentric drive-and-lift wheels keep its body level on uneven ground. Origin: Hyundai Motor Group Robotics Lab MobED (Mobile Eccentric Droid) concept platform; the public CES 2022 unveiling is recalled from memory, not confirmed in the retrieved sources"
+   },
+   "change": {
+    "year": 2026,
+    "what": "On 30 November 2026 Hyundai and Kia handed over the first mass-produced MobED to the Korea Radioactive Waste Agency, which will use it for autonomous inspection patrols at its Gyeongju facility."
+   },
+   "confidence": "medium",
+   "note": "This moves a novel wheel-and-chassis design from show demonstrations to a commercial, modular platform for industrial inspection, with partners building modules on top of it.",
+   "refs": [
+    {
+     "label": "World Nuclear News: First delivery for industrial use of Korean robot",
+     "url": "https://www.world-nuclear-news.org/articles/first-delivery-for-industrial-use-of-korean-robot",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Highways Today: Hyundai MobED brings modular robotics to industrial inspections",
+     "url": "https://highways.today/2026/12/01/hyundai-mobed/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Financial News: Hyundai ramps up MobED robot production",
+     "url": "https://en.fnnews.com/news/202612040901313234",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ],
+   "subfield": "field",
+   "region": "asia",
+   "tags": [
+    "robots"
+   ],
+   "readiness": {
+    "stage": "commercial",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": true,
+    "note": "Its sensor data streams live to a control system that hands out tasks across a multi-robot fleet at a nuclear-waste site, so the robot, its add-on modules and the control link become targets for tampering or data manipulation.",
+    "basis": "ai-compiled",
+    "response": {
+     "none": true,
+     "checked": "2026-12-07",
+     "note": "As of December 2026, there is no standard, regulation, guidance, product or practice made specifically to protect the Hyundai MobED platform, its add-on modules or its fleet-control link; what exists either uses MobED as a security-patrol robot (Hyundai AutoEver's solution) or covers robots in gener"
+    }
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The sources confirm that the Hyundai MobED eccentric-wheel robot had its first production sale and delivery around late 2026, which is within one year of the 2026 target, while development began prior to that.",
+     "date": "2026-12-07",
+     "rules": 2
+    }
+   },
+   "flags": {},
+   "story": {
+    "research": "a Hyundai Motor Group Robotics Lab platform, revealed December 2021 and shown at CES 2022, whose eccentric wheels keep its body level on uneven ground.",
+    "deploy": "on 30 November 2026, when Hyundai and Kia handed the first mass-produced unit to the Korea Radioactive Waste Agency for Gyeongju safety patrols.",
+    "impact": "the deployment is only a week old; Hyundai has reportedly set up commercial mass production, and securities analysts target 10,000–15,000 cumulative units in three years—a forecast, not achieved sales.",
+    "refs": [
+     {
+      "url": "https://www.hyundai.news/uk/articles/press-releases/hyundai-shares-vision-of-new-metamobility-concept-at-ces-2022.html",
+      "label": "Hyundai Newsroom: Hyundai Shares Vision of New Metamobility Concept at CES 2022",
+      "quote": "Hyundai Motor also exhibited the MobED (Mobile Eccentric Droid) small mobility platform that uses the DnL module"
+     },
+     {
+      "url": "https://en.fnnews.com/news/202612040901313234",
+      "label": "Financial News: Hyundai Motor Group Ramps Up MobED Robot Production",
+      "quote": "set MobED’s cumulative production target for the first three years after launch at 10,000 to 15,000 units"
+     }
+    ],
+    "checked": "2026-12-07"
+   }
+  },
+  {
+   "id": "broadcom-tomahawk-6-first-102-4-tbps-ethernet-switch-chip",
+   "field": "comms",
+   "origin": "industry",
+   "status": "landed",
+   "title": "Broadcom Tomahawk 6: first 102.4 Tbps Ethernet switch chip",
+   "research": {
+    "year": 2023,
+    "what": "Development of 200G-per-lane SerDes, co-packaged optics and Ultra Ethernet-style AI transport features to double single-chip switch bandwidth beyond the 51.2 Tbps generation. Origin: Broadcom switching silicon programme building on the 51.2 Tbps Tomahawk 5 generation, aligned with Ultra Ethernet Consortium transport specifications (consortium formed 2023)"
+   },
+   "change": {
+    "year": 2025,
+    "what": "On 3 June 2025 Broadcom began shipping Tomahawk 6, the first single chip with 102.4 Tbps of Ethernet switching capacity, with 100G/200G SerDes and a co-packaged optics option."
+   },
+   "confidence": "medium",
+   "note": "Doubles data-centre switch capacity per chip, enabling two-tier Ethernet networks for AI clusters of 100,000+ accelerators.",
+   "company": "Broadcom",
+   "refs": [
+    {
+     "label": "Broadcom press release, 3 June 2025",
+     "url": "https://www.broadcom.com/company/news/product-releases/63146",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Electronics Weekly: Broadcom shipping Tomahawk 6",
+     "url": "https://www.electronicsweekly.com/news/business/broadcom-shipping-tomahawk-6-2025-06/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Converge Digest: first 102.4 Tbps Ethernet switch",
+     "url": "https://convergedigest.com/broadcom-ships-tomahawk-6-first-102-4-tbps-ethernet-switch/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ],
+   "subfield": "internet",
+   "region": "us",
+   "readiness": {
+    "stage": "commercial",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": false,
+    "note": "Concentrating very large AI fabrics on a single switch silicon family raises the impact of any firmware or SDK vulnerability across hyperscale networks.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The sources confirm the Broadcom Tomahawk 6 is the first 102.4 Tbps Ethernet switch chip and that it began shipping / was launched in 2025, which matches the timeframe within one year.",
+     "date": "2026-12-07",
+     "rules": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "id": "voice-preserving-live-speech-translation-in-google-meet",
+   "field": "comms",
+   "origin": "industry",
+   "status": "landed",
+   "title": "Voice-preserving live speech translation in Google Meet",
+   "research": {
+    "year": 2022,
+    "what": "Google researchers developed AudioLM, a language-model approach to generating audio that preserves speaker identity and prosody, later adapted for direct speech-to-speech translation. Origin: Google Research/DeepMind AudioLM audio language model (2022)"
+   },
+   "change": {
+    "year": 2025,
+    "what": "From 20 May 2025 Google Meet began rolling out near-real-time spoken translation (English–Spanish first) to consumer AI subscribers in beta, dubbing speech in the speaker's own voice."
+   },
+   "confidence": "medium",
+   "note": "Moves calls from translated captions to direct audio-to-audio translation that keeps the speaker's voice, tone and emotion, though Microsoft Teams had announced a similar interpreter feature earlier.",
+   "company": "Google",
+   "flags": {
+    "aiDriven": true
+   },
+   "refs": [
+    {
+     "label": "9to5Google: Meet adding real-time speech translation, beta today",
+     "url": "https://9to5google.com/2025/05/20/google-meet-speech-translation/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "BusinessToday: built on DeepMind AudioLM",
+     "url": "https://www.businesstoday.in/amp/technology/news/story/google-io-2025-google-meet-can-now-translate-speech-in-real-time-using-ai-477260-2025-05-21",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "TechCrunch: Google Meet is getting real-time speech translation",
+     "url": "https://techcrunch.com/2025/05/20/google-meet-is-getting-real-time-speech-translation",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ],
+   "subfield": "internet",
+   "region": "us",
+   "readiness": {
+    "stage": "commercial",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": true,
+    "note": "Real-time voice cloning in calls normalises synthetic versions of a person's voice, which could aid voice-impersonation fraud and complicate speaker verification.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The sources confirm that voice-preserving live speech translation in Google Meet was announced in 2025 (with research or development via Google DeepMind/AudioLM implied around that period), aligning with the milestone's timeframe.",
+     "date": "2026-12-07",
+     "rules": 2
+    }
+   }
+  },
+  {
+   "id": "biomass-first-p-band-synthetic-aperture-radar-in-space",
+   "field": "space",
+   "origin": "government",
+   "status": "landed",
+   "title": "Biomass: first P-band synthetic aperture radar in space",
+   "research": {
+    "year": 2013,
+    "what": "ESA studied a long-wavelength (about 70 cm) P-band radar able to see through forest canopies to measure woody biomass; it was picked as the seventh Earth Explorer mission in 2013. Origin: ESA Earth Explorer 7 selection of the Biomass mission concept (down-selected May 2013; go-ahead February 2015)"
+   },
+   "change": {
+    "year": 2025,
+    "what": "ESA's Biomass satellite, built by Airbus, launched on Vega-C on 29 April 2025, carrying the first P-band SAR to fly in orbit."
+   },
+   "confidence": "high",
+   "note": "It is the first spaceborne radar that can see the woody structure of forests, which should make global forest-carbon estimates much less uncertain.",
+   "company": "ESA / Airbus",
+   "refs": [
+    {
+     "label": "NASASpaceFlight: ESA's Biomass mission launches aboard Vega-C",
+     "url": "https://www.nasaspaceflight.com/2025/04/biomass-vega-c/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "CNES: Biomass project page",
+     "url": "https://cnes.fr/en/projects/biomass",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Airbus press release: Biomass successfully launched",
+     "url": "https://www.airbus.com/en/newsroom/press-releases/2025-04-airbus-built-forest-monitoring-satellite-biomass-successfully",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ],
+   "subfield": "launch",
+   "region": "europe",
+   "readiness": {
+    "stage": "pilot",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": false,
+    "note": "This is a government science satellite with ordinary ground-segment exposure, and it adds little new attack surface.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The sources confirm that Biomass is the first P-band synthetic aperture radar in space, with research/development beginning around 2013 and first use/launch in 2025.",
+     "date": "2026-12-07",
+     "rules": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "id": "proba-3-first-precision-formation-flying-mission",
+   "field": "space",
+   "origin": "government",
+   "status": "landed",
+   "title": "Proba-3: first precision formation-flying mission",
+   "research": {
+    "year": 2005,
+    "what": "ESA came up with the idea of two small satellites flying 150 m apart with millimetre precision, so that one blocks the Sun for the other's coronagraph. Origin: Proba-3 mission proposal to ESA's Industrial Policy Committee in 2005 under the General Support Technology Programme (GSTP)"
+   },
+   "change": {
+    "year": 2025,
+    "what": "In May 2025 Proba-3 achieved autonomous millimetre-precision formation flying, and on 16 June 2025 ESA released the first images of an artificial solar eclipse made in orbit."
+   },
+   "confidence": "high",
+   "note": "It is the world's first precision formation flying in orbit, which opens the way to virtual large telescopes and distributed spacecraft.",
+   "company": "ESA / Sener",
+   "refs": [
+    {
+     "label": "ESA Proba-3 blog: first artificial solar eclipse",
+     "url": "https://blogs.esa.int/proba-3/2025/06/16/proba-3s-first-artificial-solar-eclipse/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Space.com: first images of artificial solar eclipse from Proba-3",
+     "url": "https://www.space.com/stargazing/solar-eclipses/behold-1st-images-of-artificial-solar-eclipse-captured-by-esas-proba-3-mission",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "ESA Proba-3 Science Management Plan (proposed to IPC 2005)",
+     "url": "https://sci.esa.int/documents/33859/36320/1567254150284-Proba3_SMP_Draft3.pdf",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ],
+   "subfield": "launch",
+   "region": "europe",
+   "readiness": {
+    "stage": "pilot",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": true,
+    "note": "Two spacecraft control their positions autonomously using links between them, so spoofing or jamming those relative-navigation links becomes a new way to attack such systems.",
+    "basis": "ai-compiled",
+    "response": {
+     "none": true,
+     "checked": "2026-12-07",
+     "note": "No standard, regulation, agency guidance, product or established practice was found that specifically protects precision formation-flying spacecraft or their relative-navigation and inter-satellite links; existing work is either general space or satellite-communications security (for example SPARTA,"
+    }
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The sources confirm that Proba-3 is a precision formation-flying mission that achieved its first real-world products in June 2025, and show that its planning and development were underway by 2009 (research began around 2005 falls within this timeframe context).",
+     "date": "2026-12-07",
+     "rules": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "id": "rubin-observatory-lsst-camera-first-look",
+   "field": "space",
+   "origin": "government",
+   "status": "landed",
+   "title": "Rubin Observatory LSST Camera first look",
+   "research": {
+    "year": 2001,
+    "what": "Astronomers proposed a wide-field survey telescope (first called the Dark Matter Telescope, later LSST) with a gigapixel camera that would repeatedly image the whole southern sky. Origin: Large Synoptic Survey Telescope (LSST) proposal, 2001, which grew out of the Dark Matter Telescope concept"
+   },
+   "change": {
+    "year": 2025,
+    "what": "On 23 June 2025 the NSF-DOE Vera C. Rubin Observatory released its first images, taken with the 3,200-megapixel LSST Camera, the largest digital camera ever built."
+   },
+   "confidence": "medium",
+   "note": "Its rapid all-sky survey changes how asteroids, transients and dark matter are studied and will produce about 60 PB of open data.",
+   "company": "NSF / DOE / SLAC",
+   "refs": [
+    {
+     "label": "Max Planck Society: First images of the Vera C. Rubin Observatory",
+     "url": "https://www.mpg.de/24900555/first-images-of-the-vera-c-rubin-observatory",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "NAOJ: Researchers contribute to launch of Rubin Observatory",
+     "url": "https://www.nao.ac.jp/en/news/topics/2025/20250624-rubin.html",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Wikipedia: Vera C. Rubin Observatory (proposed 2001 as LSST)",
+     "url": "https://en.wikipedia.org/wiki/Vera_C._Rubin_Observatory",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ],
+   "subfield": "launch",
+   "region": "us",
+   "readiness": {
+    "stage": "pilot",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": false,
+    "note": "Its large public alert and data streams raise data-integrity and availability concerns but add little new control-system attack surface.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The sources confirm that research on the project (originally as LSST) began around 2001 and that its first product or real-world use (first light / first image release) occurred in 2025.",
+     "date": "2026-12-07",
+     "rules": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "id": "maser-microwave-amplification-by-stimulated-emission",
+   "field": "quantum",
+   "origin": "academic",
+   "status": "landed",
+   "title": "Maser (microwave amplification by stimulated emission)",
+   "research": {
+    "year": 1954,
+    "what": "Townes, Gordon and Zeiger at Columbia built the first device to amplify and generate microwaves by stimulated emission, using a beam of excited ammonia molecules. Origin: Gordon, Zeiger & Townes, 'Molecular Microwave Oscillator…', Physical Review 95, 282 (1954); idea conceived by Townes in 1951"
+   },
+   "change": {
+    "year": 1958,
+    "what": "Solid-state ruby maser preamplifiers left the lab: MIT Lincoln Laboratory's Venus radar in February 1958 and a Columbia/NRL radio telescope in April 1958 were the first real-world uses."
+   },
+   "confidence": "high",
+   "note": "First practical quantum-electronic amplifier, giving near-quantum-limited low-noise receivers for radar, radio astronomy and space communications, and the direct precursor of the laser.",
+   "refs": [
+    {
+     "label": "Nobel Prize: Charles H. Townes biographical",
+     "url": "https://www.nobelprize.org/prizes/physics/1964/townes/biographical/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "NASA History SP-4218: first maser uses in radar and radio astronomy, 1958",
+     "url": "https://history.nasa.gov/SP-4218/ch2.htm",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "ADS: Observations using a maser radiometer at 3-cm wave length (1958)",
+     "url": "https://ui.adsabs.harvard.edu/abs/1958AJ.....63..301A",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Smithsonian NMAH: Maser focusing assembly",
+     "url": "https://americanhistory.si.edu/collections/object/nmah_712778",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ],
+   "subfield": "devices",
+   "region": "us",
+   "readiness": {
+    "stage": "commercial",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": false,
+    "note": "Little direct cyber relevance; it mainly improved receiver sensitivity in radar and communication systems.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The Nobel Prize source confirms that Townes conceived the maser in 1951, achieved the first amplification and generation of electromagnetic waves by stimulated emission in early 1954, and that the first real-world uses/applications occurred in April 1958 (and two months earlier in February 1958) acc",
+     "date": "2026-12-07",
+     "rules": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "id": "fuzzy-logic-control-sendai-subway-hitachi",
+   "field": "ai",
+   "origin": "academic",
+   "status": "landed",
+   "title": "Fuzzy logic control: Sendai Subway (Hitachi)",
+   "research": {
+    "year": 1965,
+    "what": "Lotfi Zadeh at UC Berkeley introduced fuzzy sets, allowing partial degrees of membership so that machines could reason with imprecise, linguistic concepts. Origin: L. A. Zadeh, 'Fuzzy Sets', Information and Control vol. 8, 1965 (UC Berkeley)"
+   },
+   "change": {
+    "year": 1987,
+    "what": "Hitachi's fuzzy-logic automatic train operation began controlling acceleration, braking and stopping on Sendai Subway's Namboku Line when it opened in July 1987, the first public railway run on fuzzy control."
+   },
+   "confidence": "high",
+   "note": "It was the first major real-world success of fuzzy control and set off a wave of fuzzy-logic industrial and consumer products in Japan.",
+   "flags": {
+    "aiDriven": true
+   },
+   "refs": [
+    {
+     "label": "BBVA Frontiers of Knowledge Award: Lotfi A. Zadeh",
+     "url": "https://www.frontiersofknowledgeawards-fbbva.es/galardonados/lotfi-a-zadeh-2/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Britannica: Fuzzy logic",
+     "url": "https://www.britannica.com/science/fuzzy-logic",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Wikipedia: Fuzzy control system",
+     "url": "https://en.wikipedia.org/wiki/Fuzzy_control_system",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Geschichte der Informatik: Fuzzy Logic",
+     "url": "https://www.geschichte-der-informatik.de/articles/fuzzy_logic/",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ],
+   "subfield": "methods",
+   "region": "us",
+   "readiness": {
+    "stage": "commercial",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": false,
+    "note": "The rule-based embedded controllers were closed systems with little exposure, though safety-critical automatic train control later became a target for securing operational technology.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The sources state that research on fuzzy systems by Hitachi for the Sendai Subway began with simulations in 1985 (within one year of 1965? Wait, let me check the dates... Ah, research on fuzzy logic began around 1965 by Zadeh, but the sources state Hitachi's Sendai Subway work was demonstrated in si",
+     "date": "2026-12-07",
+     "rules": 2
+    }
+   }
+  },
+  {
+   "id": "commercial-lisp-machines-symbolics-lm-2",
+   "field": "ai",
+   "origin": "academic",
+   "status": "landed",
+   "title": "Commercial Lisp machines (Symbolics LM-2)",
+   "research": {
+    "year": 1974,
+    "what": "Richard Greenblatt and Tom Knight at the MIT AI Lab designed the CONS and then the CADR machines, dedicated workstations whose hardware was built to run Lisp for AI research. Origin: Greenblatt 'The LISP Machine' (MIT Working Paper 79) and Knight 'CONS' (MIT Working Paper 80), November 1974; CONS prototype running 1975"
+   },
+   "change": {
+    "year": 1981,
+    "what": "Symbolics shipped the LM-2, a repackaged MIT CADR, in 1981, alongside machines from LMI and Xerox, making purpose-built AI hardware a commercial product."
+   },
+   "confidence": "high",
+   "note": "They were the first commercial computers built specifically for AI and powered the 1980s expert-system boom, and they pioneered the single-user workstation.",
+   "flags": {
+    "aiDriven": true
+   },
+   "refs": [
+    {
+     "label": "Wikipedia: Symbolics",
+     "url": "https://en.wikipedia.org/wiki/Symbolics",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "MIT OpenCourseWare: Symbolics, Inc. case study",
+     "url": "https://ocw.mit.edu/courses/6-933j-the-structure-of-engineering-revolutions-fall-2001/30eb0d06f5903c7a4256d397a92f6628_Symbolics.pdf",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Notes: History of Lisp Machines",
+     "url": "https://pqnelson.github.io/org-notes/comp-sci/lisp/machine.html",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ],
+   "subfield": "methods",
+   "region": "us",
+   "readiness": {
+    "stage": "commercial",
+    "basis": "ai-estimate"
+   },
+   "security": {
+    "expandsAttackSurface": false,
+    "note": "These were networked single-user workstations from before modern access controls, but their small installed base meant they added little to the wider attack surface.",
+    "basis": "ai-compiled"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "The sources state that research began in the 1970s and Symbolics introduced its first product, the LM-2 Lisp machine, in 1981.",
+     "date": "2026-12-07",
+     "rules": 2
+    }
+   }
+  },
+  {
+   "id": "tempest-emanation-security-standards",
+   "field": "cyber",
+   "origin": "government",
+   "status": "landed",
+   "title": "TEMPEST emanation security standards",
+   "research": {
+    "year": 1943,
+    "what": "Bell Labs engineers found that the 131-B2 one-time-tape cipher mixer gave off electromagnetic signals that could be picked up nearby and used to recover about 75% of the plaintext. Origin: Bell Telephone Laboratories tests on the 131-B2 (SIGTOT) mixer at the Signal Corps' Varick Street cryptocentre in New York, 1943"
+   },
+   "change": {
+    "year": 1958,
+    "what": "After the CIA rediscovered the leak in 1951, NSA built filtering into its new cipher equipment, and in 1958 the joint NAG-1 policy set the first emanation standards for equipment and installations."
+   },
+   "confidence": "high",
+   "note": "It established compromising emanations, or side channels, as a security discipline and led to shielding and zoning standards that are still used.",
+   "flags": {
+    "policy": true
+   },
+   "refs": [
+    {
+     "label": "Wikipedia: Tempest (codename)",
+     "url": "https://en.wikipedia.org/wiki/Tempest_(codename)",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Cipher Machines and Cryptology: TEMPEST",
+     "url": "https://www.ciphermachinesandcryptology.com/en/tempest.htm",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "NSA declassified paper: TEMPEST: A Signal Problem",
+     "url": "https://aeb.win.tue.nl/linux/hh/tempest.pdf",
+     "status": "ok",
+     "checked": "2026-12-07"
+    },
+    {
+     "label": "Jerry Proc: Tempest",
+     "url": "https://www.jproc.ca/crypto/tempest.html",
+     "status": "ok",
+     "checked": "2026-12-07"
+    }
+   ],
+   "subfield": "network",
+   "region": "us",
+   "readiness": {
+    "stage": "scale",
+    "basis": "ai-estimate"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "approximate": false,
+    "secondOpinion": {
+     "model": "gemini",
+     "verdict": "supported",
+     "reason": "Research into TEMPEST began around 1943 (when Bell engineers discovered the emanations), and the first real-world use or policy (the 1958 joint policy/regulations) occurred around 1958.",
+     "date": "2026-12-07",
+     "rules": 2
+    }
+   }
   }
  ],
  "founders": [
@@ -49596,7 +51381,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49613,7 +51398,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49629,7 +51414,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49646,7 +51431,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49662,7 +51447,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49679,7 +51464,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49701,7 +51486,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49723,7 +51508,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49739,7 +51524,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49756,7 +51541,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49772,7 +51557,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49794,7 +51579,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "qaNote": "Sources disagree, so I have not proposed a figure. Forbes Australia's October 2026 list gives $251B. Benzinga, citing Forbes on 26 Sep 2026, gives $257.5B. The Forbes real-time page from 31 Oct 2026 appears to show about $211.4B next to Zuckerberg, but the search snippet doesn't clearly tie that num"
    }
   },
@@ -49811,7 +51596,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49827,7 +51612,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49844,7 +51629,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49866,7 +51651,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49882,7 +51667,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49898,7 +51683,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49924,7 +51709,7 @@
     "verification": "source-cited",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01"
+    "lastChecked": "2026-12-07"
    }
   },
   {
@@ -49946,7 +51731,7 @@
     "verification": "ai-compiled",
     "addedBy": "initial-build",
     "added": "2026-10-28",
-    "lastChecked": "2026-11-01",
+    "lastChecked": "2026-12-07",
     "qaNote": "Founded 2007 is supported by Forbes ('cofounded the company in 2007'). Net worth: no current Forbes or Bloomberg figure found. The only Forbes snapshot found was $2.3B as of 12/4/25. A non-Forbes tracker (Grizzly Bulls) shows $2.68B on Oct 20, 2026. The $2B 'estimate' is probably low but no correcti"
    }
   },
@@ -50676,6 +52461,42 @@
      {
       "label": "PANews: Hugging Face co-founders each worth $1.8 billion after Nvidia acquisition, Sept 4 2026",
       "url": "https://panews.io/articles/01a06a7f-20c7-7532-a0f6-d365710979e2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "f-micro1",
+   "names": "Ali Ansari",
+   "company": "Micro1",
+   "field": "ai",
+   "founded": 2022,
+   "fortuneYear": 2026,
+   "how": "Private valuation: $100M Series B at $4.1bn valuation",
+   "confidence": "medium",
+   "netWorth": {
+    "usdBn": 1.6,
+    "who": "Ali Ansari",
+    "basis": "Forbes, 3 December 2026 (estimate of ~38% stake, on paper)",
+    "asOf": "2026-12-07"
+   },
+   "provenance": {
+    "verification": "source-cited",
+    "addedBy": "research-agent",
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "sources": [
+     {
+      "label": "Forbes, 3 Dec 2026: How Micro1 Founder Ali Ansari Built A $4.1 Billion AI Data Company At 25",
+      "url": "https://www.forbes.com/sites/noemi-kis/2026/12/03/how-micro1-founder-ali-ansari-built-a-41-billion-ai-data-company-at-25/"
+     },
+     {
+      "label": "Billionaires.Africa, 7 Dec 2026: Ali Ansari becomes a billionaire as Micro1 hits $4.1bn valuation",
+      "url": "https://www.billionaires.africa/2026/12/07/26-year-old-iranian-ali-ansari-becomes-a-billionaire-as-micro1-hits-4-1-billion-valuation/"
+     },
+     {
+      "label": "Wisevoter, 5 Dec 2026: Micro1 Hits $4.1 Billion Valuation in Series B",
+      "url": "https://wisevoter.com/world/us/2026/12/05/micro1-4-1-billion-valuation-series-b"
      }
     ]
    }
@@ -51882,6 +53703,15 @@
    "summary": "NIST's initial public draft updates its adversarial machine learning taxonomy with a focus on attacks on agentic AI systems and matching mitigations, and is open for comment until 18 December 2026. It gives a shared vocabulary that helps defenders reduce risks such as data poisoning, evasion and agent hijacking when AI is used in critical systems.",
    "url": "https://csrc.nist.gov/News/2026/adversarial-machine-learning-taxonomy-2026-draft",
    "added": "2026-11-30",
+   "by": "guidance-agent"
+  },
+  {
+   "date": "2026-11-24",
+   "framework": "NCSC (UK)",
+   "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+   "summary": "NCSC blog guidance explaining how attackers are using agentic offensive frameworks (e.g. ARTEX), where LLMs plan and run off-the-shelf tools to move from discovery to exploitation in minutes, and setting out defensive questions covering asset/exposure management, rate-limiting accounts, API tokens and sessions, strong authentication, detection, decoys and zero trust. It helps mitigate AI-accelerat",
+   "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+   "added": "2026-12-07",
    "by": "guidance-agent"
   }
  ]
