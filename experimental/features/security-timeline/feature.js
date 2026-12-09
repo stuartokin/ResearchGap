@@ -5,6 +5,17 @@ const SEC = 'cyber';
 const yearOf = it => (typeof it.changeYear === 'number' && isFinite(it.changeYear) ? Math.round(it.changeYear) : null);
 const timed = items => items.filter(it => yearOf(it) != null && (it.kind === 'landed' || it.kind === 'outlook'));
 const median = xs => { if (!xs.length) return null; const s = [...xs].sort((a, b) => a - b), m = s.length >> 1; return s.length % 2 ? s[m] : Math.round((s[m - 1] + s[m]) / 2); };
+let view = 'timeline';   // 'timeline' or 'half'
+const landedYears = list => list.filter(it => it.kind === 'landed').map(yearOf);
+/* one row per field with landed milestones: first year, the year by which half had landed, and the last */
+const halfRows = items => {
+  const rows = rowsOf(items), sMid = median(landedYears(rows[0].list));
+  const out = rows.slice(1).map(r => { const ys = landedYears(r.list); return ys.length ? {k: r.k, name: r.name, n: ys.length, first: Math.min(...ys), mid: median(ys), last: Math.max(...ys)} : null; })
+    .filter(Boolean).sort((a, b) => a.mid - b.mid || String(a.name).localeCompare(String(b.name)));
+  return {sec: landedYears(rows[0].list), sMid, rows: out};
+};
+const viewBtns = () => '<div class="xst-views" role="group" aria-label="How to show the security timeline">'
+  + [['timeline', 'Timeline'], ['half', 'Half-way']].map(([k, l]) => `<button class="mini" data-xact="view" data-xval="${k}" aria-pressed="${view === k}">${l}</button>`).join('') + '</div>';
 let bin = 5;   // years per bar, set from the width on each draw
 const binOf = y => Math.floor(y / bin) * bin;
 const period = s => bin === 1 ? String(s) : `${s} to ${s + bin - 1}`;
@@ -15,13 +26,9 @@ const rowsOf = items => {
 const storyList = (list, esc) => list.length
   ? '<ul class="xst-list">' + list.sort((a, b) => yearOf(a) - yearOf(b) || String(a.title).localeCompare(String(b.title))).map(it => `<li><span class="xst-y">${it.kind === 'outlook' ? '~' : ''}${yearOf(it)}</span><button class="mini" data-xact="story" data-xval="${esc(it.id)}">${esc(it.title)}</button></li>`).join('') + '</ul>'
   : '<p class="note-s">None in your view.</p>';
-SGX.registerChart({
-  id: 'timeline',
-  name: 'Security timeline',
-  note: 'When security milestones arrived, beside each field\'s technology milestones. Solid: landed. Pale: outlook. Select a bar to compare.',
-  render: ({width, fontSize, items, esc}) => {
+function renderTimeline(width, fontSize, items, esc) {
     const fs = fontSize, rows = rowsOf(items), all = rows.flatMap(r => r.list);
-    let h = `<div class="xst" style="font-size:${fs}px">`
+    let h = `<div class="xst" style="font-size:${fs}px">` + viewBtns()
       + '<p class="xst-key"><span class="xst-sw xst-sec"></span>Security milestones <span class="xst-sw xst-tech"></span>Technology milestones <span class="xst-sw xst-pale"></span>Outlook (AI estimate)</p>';
     if (!all.length) return h + '<p class="note-s">No dated milestones in your view. Try widening the filters.</p></div>';
     const narrow = width < 640, longest = Math.max(...rows.map(r => String(r.name).length));
@@ -55,8 +62,8 @@ SGX.registerChart({
     svg += '</svg>';
     svg += '<div class="xst-fields" role="group" aria-label="Summary for a field">' + rows.map(r => `<button class="mini" data-xact="field" data-xval="${esc(r.k)}">${esc(r.name)}</button>`).join('') + '</div>';
     return h + svg + `<p class="xst-foot">Each bar counts milestones in ${bin === 1 ? 'one year' : 'a ' + bin + '-year period'}; heights use a square-root scale so single milestones show. Security milestones are not matched to a technology here; the Security lag chart matches them by category.</p></div>`;
-  },
-  onAction: (action, value, api) => {
+}
+function act(action, value, api) {
     if (action === 'story') { api.openStory(value); return; }
     const rows = rowsOf(api.items()), sec = rows[0];
     if (action === 'field') {
@@ -66,6 +73,7 @@ SGX.registerChart({
       api.panel(r.name, `<p><b>Landed:</b> ${landed.length}${landed.length ? `, first in ${Math.min(...landed)}, half by ${median(landed)}` : ''}</p>`
         + `<p><b>Outlook:</b> ${out}</p>`
         + (r.k !== SEC && sl.length ? `<p><b>Security milestones landed:</b> ${sl.length}, first in ${Math.min(...sl)}, half by ${median(sl)}</p>` : '')
+        + (r.k !== SEC && sl.length && landed.length ? `<p class="note-s">Security reached half ${median(sl) === median(landed) ? 'in the same year' : `${Math.abs(median(sl) - median(landed))} years ${median(sl) > median(landed) ? 'later' : 'earlier'}`} than this field. Security milestones here are from any category.</p>` : '')
         + '<p class="note-s">Select a bar to list the milestones in that period.</p>');
       return;
     }
@@ -77,13 +85,60 @@ SGX.registerChart({
       + (k === SEC ? '' : `<h4 class="xst-h">Security, same period: ${secs.length}</h4>` + storyList(secs, api.esc)
         + '<p class="note-s">Security milestones here are from any category, not only this field\'s.</p>')
       + '<p class="note-s">~ marks an outlook year: an AI estimate, not a forecast.</p>');
-  },
-  insight: {
-    say: 'In this data, half of the {sec} landed security milestones came in {secMid} or later, against {techMid} for the {tech} landed technology milestones in your view, so far.',
+}
+const INSIGHT = {
+    say: 'In this data, half of the {sec} landed security milestones came in {secMid} or later, against {techMid} for the {tech} landed technology milestones in your view, so far. In {ahead} of {fields} fields, half the technology milestones had landed before that security year.',
     facts: api => {
-      const rows = rowsOf(api.items()), landed = list => list.filter(it => it.kind === 'landed').map(yearOf);
-      const s = landed(rows[0].list), t = rows.slice(1).flatMap(r => landed(r.list));
-      return {sec: s.length, secMid: median(s) ?? 'no year', tech: t.length, techMid: median(t) ?? 'no year'};
+      const rows = rowsOf(api.items()), hw = halfRows(api.items());
+      const t = rows.slice(1).flatMap(r => landedYears(r.list));
+      return {sec: hw.sec.length, secMid: hw.sMid ?? 'no year', tech: t.length, techMid: median(t) ?? 'no year',
+        ahead: hw.sMid == null ? 'none' : hw.rows.filter(r => r.mid < hw.sMid).length, fields: hw.rows.length};
     }
-  }
+};
+function renderHalf(width, fs, items, esc) {
+  const hw = halfRows(items), S = hw.sMid;
+  let h = `<div class="xst" style="font-size:${fs}px">` + viewBtns()
+    + '<p class="xst-key"><span class="xst-dot" aria-hidden="true"></span>Half of the field\'s landed milestones by this year <span class="xst-sw xst-sec"></span>Same year for security <span class="xst-span" aria-hidden="true"></span>First to latest landed</p>';
+  if (!hw.rows.length) return h + '<p class="note-s">No landed technology milestones in your view. Try widening the filters.</p></div>';
+  const narrow = width < 640, longest = Math.max(...hw.rows.map(r => String(r.name).length));
+  const left = Math.round(Math.min(fs * .58 * longest, width * (narrow ? .3 : .22)) + fs), right = Math.round(fs * (narrow ? 3.2 : 9)), plotW = Math.max(100, width - left - right - 16);
+  const yrs = hw.rows.flatMap(r => [r.first, r.last]).concat(S == null ? [] : [S]);
+  const y0 = Math.floor(Math.min(...yrs) / 10) * 10, y1 = Math.ceil((Math.max(...yrs) + 1) / 10) * 10, px = plotW / Math.max(10, y1 - y0), X = y => left + (y - y0) * px;
+  const rowH = Math.round(fs * 2.2), top = Math.round(fs * 1.6), axisH = Math.round(fs * 2), H = top + hw.rows.length * rowH + axisH, plotB = top + hw.rows.length * rowH;
+  let svg = `<svg width="${width - 8}" height="${H}" viewBox="0 0 ${width - 8} ${H}" style="font-size:${fs}px" role="img" aria-label="For each field, the year by which half its landed milestones had arrived, against the same year for security">`;
+  const step = [10, 20, 25, 50].find(s => (s / (y1 - y0)) * plotW >= fs * 3.4) || 50;
+  for (let t = Math.ceil(y0 / step) * step; t <= y1; t += step) svg += `<line x1="${X(t)}" y1="${top}" x2="${X(t)}" y2="${plotB}" stroke="var(--line)" stroke-width="1"></line><text x="${X(t)}" y="${H - fs * .5}" text-anchor="middle" fill="var(--muted)" font-size="${fs * .85}">${t}</text>`;
+  if (S != null) svg += `<line class="xst-sline" x1="${X(S)}" y1="${top - fs * .3}" x2="${X(S)}" y2="${plotB}"></line><text x="${X(S)}" y="${top - fs * .55}" text-anchor="middle" class="xst-stext" font-size="${fs * .85}">Security ${S}</text>`;
+  hw.rows.forEach((r, i) => {
+    const y = top + i * rowH + rowH / 2, d = S == null ? null : S - r.mid;
+    const gap = d == null ? '' : d === 0 ? 'same year' : narrow ? (d > 0 ? '+' : '−') + Math.abs(d) : `security ${Math.abs(d)} yr${Math.abs(d) === 1 ? '' : 's'} ${d > 0 ? 'later' : 'earlier'}`;
+    const tip = `${r.name}: ${r.n} landed, first ${r.first}, half by ${r.mid}, latest ${r.last}.` + (d == null ? '' : d === 0 ? ' Security reached half the same year.' : ` Security reached half ${Math.abs(d)} year${Math.abs(d) === 1 ? '' : 's'} ${d > 0 ? 'later' : 'earlier'}.`);
+    svg += `<g data-xact="field" data-xval="${esc(r.k)}" class="xst-hrow" aria-label="${esc(tip)} Select for a summary."><title>${esc(tip)}</title>`
+      + `<rect x="0" y="${y - rowH / 2}" width="${width - 8}" height="${rowH}" fill="transparent"></rect>`
+      + `<text x="${left - 8}" y="${y + fs * .35}" text-anchor="end" fill="var(--text)">${esc(r.name)}</text>`
+      + `<line class="xst-hspan" x1="${X(r.first)}" y1="${y}" x2="${X(r.last)}" y2="${y}"></line>`
+      + (S != null ? `<line class="xst-hgap" x1="${X(Math.min(S, r.mid))}" y1="${y}" x2="${X(Math.max(S, r.mid))}" y2="${y}"></line>` : '')
+      + `<circle class="xst-hdot" cx="${X(r.mid)}" cy="${y}" r="${Math.max(3.5, fs * .38)}"></circle>`
+      + `<text x="${left + plotW + 10}" y="${y + fs * .35}" fill="var(--muted)" font-size="${fs * .85}">${gap}</text></g>`;
+  });
+  svg += '</svg>';
+  return h + svg + `<p class="xst-foot">Fields are ordered by the year half their landed milestones had arrived, earliest first. ${narrow ? 'The number on the right is how many years later (+) or earlier (−) security reached the same point. ' : ''}Security milestones are from any category, not matched to a field; the Security lag chart matches them by category. Outlook and in-lab milestones are left out.</p></div>`;
+}
+
+SGX.registerChart({
+  id: 'timeline',
+  name: 'Security timeline',
+  note: 'When security milestones arrived, beside each field\'s technology milestones. Solid: landed. Pale: outlook. Select a bar to compare.',
+  render: ({width, fontSize, items, esc}) => view === 'half' ? renderHalf(width, fontSize, items, esc) : renderTimeline(width, fontSize, items, esc),
+  onAction: (action, value, api) => {
+    if (action === 'view') {
+      view = value === 'half' ? 'half' : 'timeline';
+      api.panel(view === 'half' ? 'Half-way' : 'Timeline', view === 'half'
+        ? '<p class="note-s">Each field\'s row runs from its first to its latest landed milestone. The dot is the year by which half had landed; the coral line is that year for security. Select a row for its summary.</p>'
+        : '<p class="note-s">Each bar counts a period\'s milestones. Select a bar to compare it with the security milestones of the same period.</p>');
+      return;
+    }
+    act(action, value, api);
+  },
+  insight: INSIGHT
 });

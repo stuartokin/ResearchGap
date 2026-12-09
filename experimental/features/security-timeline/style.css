@@ -19,3 +19,15 @@
 .xst-list li{display:flex;align-items:baseline;gap:.5em;margin:.2em 0}
 .xst-list .mini{text-align:left;white-space:normal}
 .xst-y{min-width:3.2em;color:var(--muted);font-variant-numeric:tabular-nums}
+/* view buttons and the Half-way view */
+.xst-views{display:flex;flex-wrap:wrap;gap:.35em;margin:0 0 .5em}
+.xst-views .mini[aria-pressed="true"]{background:var(--accent,#4CD3C2);color:#06121a;border-color:transparent}
+.xst-dot{display:inline-block;width:.75em;height:.75em;border-radius:50%;background:#4CD3C2;vertical-align:middle}
+.xst-span{display:inline-block;width:1.4em;height:2px;background:var(--muted);vertical-align:middle;opacity:.6}
+.xst-hrow{cursor:pointer}
+.xst-hrow:hover text,.xst-hrow:focus text{text-decoration:underline}
+.xst-hspan{stroke:var(--muted);stroke-width:2;opacity:.45;stroke-linecap:round}
+.xst-hgap{stroke:#FF8A7A;stroke-width:3;opacity:.45}
+.xst-hdot{fill:#4CD3C2;stroke:var(--text);stroke-width:.5}
+.xst-sline{stroke:#FF8A7A;stroke-width:2;stroke-dasharray:4 3}
+.xst-stext{fill:var(--text);font-weight:700}

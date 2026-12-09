@@ -1,3 +1,6 @@
+## 9 December 2026
+- Security timeline (in Charts) has a new "Half-way" view. Each field gets one row: a dot for the year by which half of its landed milestones had arrived, set against a dashed line for the same year for security. You can see which fields came before security work and which came after, and by how many years. Select a row for its summary. The insight now also counts the fields where half the technology had landed before that security year. Security milestones are from any category here, not matched to a field; the Security lag chart matches them.
+
 ## 3 December 2026
 - Coming next (in Charts) now marks security milestones with a coral square, and has a "Security" button to show only them. You can see what security work is expected beside the technologies coming in the same years. Select a milestone to see how many security milestones are expected by its year. Years with many milestones now show their first twelve, with "Show all" to see the rest. The insight also counts the security milestones. The years are AI estimates, and security milestones are not matched to a technology here.
 
