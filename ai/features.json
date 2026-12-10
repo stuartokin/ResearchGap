@@ -1,5 +1,5 @@
 {
- "built": "07 Dec 2026, 17:57 UTC",
+ "built": "09 Dec 2026, 19:31 UTC",
  "features": [
   {
    "id": "ai-by-readiness",
@@ -18,9 +18,9 @@
   {
    "id": "security-timeline",
    "title": "Security timeline",
-   "description": "A timeline with the security field on top and each other field below, counting landed and outlook milestones by period, so you can see when security work arrived beside the technologies. Select a bar to compare a period's milestones; with an insight.",
+   "description": "A timeline with the security field on top and each other field below, counting landed and outlook milestones by period, so you can see when security work arrived beside the technologies; and a Half-way view comparing the year by which half of each field's landed milestones had arrived with the same year for security. Select a bar or a row for details; with an insight.",
    "added": "2026-11-05",
-   "updated": null
+   "updated": "2026-12-09"
   },
   {
    "id": "coming-next",
