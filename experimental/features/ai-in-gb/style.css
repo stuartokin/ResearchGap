@@ -19,3 +19,13 @@
 .xgb-why{min-width:1.8em;padding:0 .5em}
 .xgb-st{display:inline-block;margin-left:.35em;padding:0 .4em;border-radius:999px;font-size:.82em;color:var(--muted);border:1px solid var(--line);white-space:nowrap}
 .xgb-st-scale,.xgb-st-commercial{color:var(--text);border-color:#4CD3C2}
+.xgb-key{display:flex;flex-wrap:wrap;align-items:center;gap:.3em .8em;margin:.3em 0 .7em}
+.xgb-dot{display:inline-block;width:.7em;height:.7em;border-radius:50%;background:var(--gc);margin-right:.3em;vertical-align:middle}
+.xgb-yr{display:grid;grid-template-columns:7.5em 1fr;gap:.2em .8em;padding:.45em 0;border-top:1px solid var(--line)}
+.xgb-yl{display:flex;flex-direction:column;line-height:1.2}
+.xgb-yl b{font-variant-numeric:tabular-nums}
+.xgb-yr .xgb-chips{margin-top:0}
+.xgb .xgb-chip.xgb-y-trial{border-left:4px solid #7FD6A0}
+.xgb .xgb-chip.xgb-y-planned{border-left:4px solid #F2D38A}
+.xgb-msg{color:var(--muted);font-size:.85em;margin:.2em 0 .4em}
+@media (max-width:520px){.xgb-yr{grid-template-columns:1fr}.xgb-yl{flex-direction:row;gap:.5em;align-items:baseline}}

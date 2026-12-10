@@ -1,3 +1,6 @@
+## 10 December 2026
+- AI in Great Britain (in Charts) has a new "By year" view. It takes the AI-driven clean energy technologies that are in trials or planned in Great Britain and places them by the year each became real-world change somewhere, or is expected to, soonest first. A coloured edge shows whether each is in trials or planned here. Select one to see its year beside its Great Britain status. The insight now also gives the median expected year for those still in the outlook. The years are AI estimates for anywhere in the world, not dates for Great Britain.
+
 ## 9 December 2026
 - Security timeline (in Charts) has a new "Half-way" view. Each field gets one row: a dot for the year by which half of its landed milestones had arrived, set against a dashed line for the same year for security. You can see which fields came before security work and which came after, and by how many years. Select a row for its summary. The insight now also counts the fields where half the technology had landed before that security year. Security milestones are from any category here, not matched to a field; the Security lag chart matches them.
 
