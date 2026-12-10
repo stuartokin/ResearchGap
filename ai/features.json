@@ -1,5 +1,5 @@
 {
- "built": "09 Dec 2026, 19:31 UTC",
+ "built": "10 Dec 2026, 00:48 UTC",
  "features": [
   {
    "id": "ai-by-readiness",
@@ -11,9 +11,9 @@
   {
    "id": "ai-in-gb",
    "title": "AI in Great Britain",
-   "description": "A chart of AI-driven clean energy technologies grouped by how close they are to use in Great Britain (in use, trials, planned, not yet, not known), ordered and tagged by readiness worldwide, with a Closest next strip for those in trials or planned that are already in commercial use or at scale somewhere; with each technology's details and an insight.",
+   "description": "A chart of AI-driven clean energy technologies grouped by how close they are to use in Great Britain (in use, trials, planned, not yet, not known), ordered and tagged by readiness worldwide, with a Closest next strip for those in trials or planned that are already in commercial use or at scale somewhere; and a By year view placing those in trials or planned by the year they landed somewhere or are expected to. With each technology's details and an insight.",
    "added": "2026-11-04",
-   "updated": "2026-11-25"
+   "updated": "2026-12-10"
   },
   {
    "id": "security-timeline",
