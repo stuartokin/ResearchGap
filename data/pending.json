@@ -54,79 +54,7 @@
    "AWS"
   ],
   "proposed": "2026-11-30",
-  "attempts": 2
- },
- {
-  "id": "reversible-solid-oxide-carbon-oxygen-battery-noon-energy",
-  "field": "energy",
-  "origin": "industry",
-  "status": "landed",
-  "title": "Reversible solid-oxide carbon-oxygen battery (Noon Energy)",
-  "research": {
-   "year": 2018,
-   "what": "A NASA MOXIE scientist found that reversible solid-oxide cells could split CO2 into solid carbon and oxygen and later reverse the reaction, giving very cheap multi-day energy storage. The work was backed by ARPA-E. Origin: Noon Energy was co-founded in 2018 by Chris Graves, who had worked on solid-oxide electrolysis for the NASA Perseverance MOXIE instrument. ARPA-E funded the carbon-oxygen battery concept."
-  },
-  "change": {
-   "year": 2026,
-   "what": "In December 2026 Noon deployed its first commercial-scale 100+ hour system: a 10 MWh, 50 kW behind-the-meter pilot in East Palo Alto that will pair with a 1 MW solar farm to supply firm power around the clock."
-  },
-  "confidence": "medium",
-  "note": "This is a new chemistry for multi-day storage, different from iron-air. It is at commercial scale but still a pilot, so it is not yet a commercial sale.",
-  "desnz": "rd",
-  "refs": [
-   {
-    "label": "Noon Energy press release, GlobeNewswire, 2 Dec 2026",
-    "url": "https://www.globenewswire.com/news-release/2026/12/02/3413984/0/en/noon-energy-deploys-first-commercial-scale-100-hour-energy-storage-system-for-10-mwh-behind-the-meter-pilot.html",
-    "status": "ok",
-    "checked": "2026-12-07"
-   },
-   {
-    "label": "Energy-Storage.News, 4 Dec 2026",
-    "url": "https://www.energy-storage.news/multi-day-energy-storage-startup-noon-energy-deploys-first-commercial-scale-ess-in-california-pilot/",
-    "status": "ok",
-    "checked": "2026-12-07"
-   },
-   {
-    "label": "TaiyangNews: Noon demonstrates 100-hour solid oxide ESS",
-    "url": "https://taiyangnews.info/technology/noon-energy-demonstrates-100-hour-solid-oxide-ess",
-    "status": "ok",
-    "checked": "2026-12-07"
-   },
-   {
-    "label": "Canary Media: Noon founding and MOXIE origin",
-    "url": "https://www.canarymedia.com/articles/long-duration-energy-storage/noon-energy-raises-28m-for-a-whole-new-kind-of-long-duration-storage",
-    "status": "ok",
-    "checked": "2026-12-07"
-   }
-  ],
-  "subfield": "storage",
-  "region": "us",
-  "tags": [
-   "storage",
-   "hydrogen"
-  ],
-  "readiness": {
-   "stage": "pilot",
-   "basis": "ai-estimate"
-  },
-  "gb": {
-   "status": "not-yet",
-   "basis": "ai-estimate"
-  },
-  "security": {
-   "expandsAttackSurface": false,
-   "note": "Like any connected storage asset, it adds remote monitoring and control interfaces, but it brings no new kind of attack.",
-   "basis": "ai-compiled"
-  },
-  "evidence_terms": [
-   "Noon Energy",
-   "reversible solid oxide",
-   "ultra-LDES",
-   "East Palo Alto",
-   "MOXIE"
-  ],
-  "proposed": "2026-12-07",
-  "attempts": 1
+  "attempts": 3
  },
  {
   "id": "bell-lapadula-multilevel-security-multics-aim",
@@ -178,7 +106,7 @@
    "*-property"
   ],
   "proposed": "2026-12-07",
-  "attempts": 1
+  "attempts": 2
  },
  {
   "id": "voyager-1-launch-for-interstellar-exploration",
@@ -226,7 +154,7 @@
    "interstellar space"
   ],
   "proposed": "2026-12-07",
-  "attempts": 1,
+  "attempts": 2,
   "foundBy": "gemini-research"
  }
 ]
