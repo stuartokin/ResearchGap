@@ -1,0 +1,33 @@
+/* Gap by origin: median research-to-change gap by decade, one line per origin */
+.xgo{padding:.4em .4em 1em;color:var(--text);line-height:1.35}
+.xgo svg{display:block;max-width:100%}
+.xgo-key{display:flex;flex-wrap:wrap;align-items:center;gap:.35em .5em;margin:0 0 .6em}
+.xgo-key .mini{display:inline-flex;align-items:center;gap:.35em}
+.xgo-key .mini[aria-pressed="false"]{opacity:.5;text-decoration:line-through}
+.xgo-note{color:var(--muted);font-size:.85em}
+.xgo-sw{display:inline-block;width:.8em;height:.8em;border-radius:50%;vertical-align:middle}
+.xgo-sw.xgo-a{background:#F5B04C}.xgo-sw.xgo-i{background:#4CD3C2}.xgo-sw.xgo-g{background:#A891FF}
+.xgo-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:.4em;margin:0 0 .7em}
+.xgo-tile{display:flex;flex-direction:column;align-items:flex-start;gap:.15em;padding:.45em .6em;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--text);font:inherit;text-align:left;cursor:pointer}
+.xgo-tile:hover,.xgo-tile:focus-visible{border-color:var(--text)}
+.xgo-tn{display:flex;align-items:center;gap:.35em;font-weight:700;font-size:.9em}
+.xgo-tv{font-size:1.15em;font-variant-numeric:tabular-nums}
+.xgo-ts{color:var(--muted);font-size:.78em}
+.xgo-line{fill:none;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.xgo-line.xgo-a{stroke:#F5B04C}.xgo-line.xgo-i{stroke:#4CD3C2}.xgo-line.xgo-g{stroke:#A891FF}
+.xgo-pt{cursor:pointer}
+.xgo-dot{stroke:var(--text);stroke-width:.75}
+.xgo-a .xgo-dot{fill:#F5B04C}.xgo-i .xgo-dot{fill:#4CD3C2}.xgo-g .xgo-dot{fill:#A891FF}
+.xgo-pt:hover .xgo-dot{stroke-width:2}
+.xgo-foot{margin:.6em 0 0;color:var(--muted);font-size:.85em}
+.xgo-h{margin:.6em 0 .3em;font-size:1em}
+.xgo-list{list-style:none;margin:0;padding:0}
+.xgo-list li{display:flex;align-items:baseline;gap:.5em;margin:.2em 0}
+.xgo-list .mini{text-align:left;white-space:normal}
+.xgo-y{min-width:3.6em;color:var(--muted);font-variant-numeric:tabular-nums}
+.xgo-r{color:var(--muted);font-size:.85em;font-variant-numeric:tabular-nums}
+.xgo-tbl{margin:.6em 0 0;font-size:.9em}
+.xgo-tbl summary{cursor:pointer;color:var(--muted)}
+.xgo-tbl table{border-collapse:collapse;margin-top:.4em;font-variant-numeric:tabular-nums}
+.xgo-tbl th,.xgo-tbl td{padding:.15em .6em .15em 0;text-align:left;font-weight:400}
+.xgo-tbl thead th{color:var(--muted)}

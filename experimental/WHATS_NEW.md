@@ -1,3 +1,6 @@
+## 16 December 2026
+- New chart: Gap by origin (in Charts). It shows how long research took to become real-world change, decade by decade, for research that came from universities, industry and government. Each line runs through the median gap of the milestones that landed in each decade. Three tiles compare each origin before and since 2000, with how many milestones each figure rests on. Select a point to list that decade's milestones, shortest gap first, or a tile for a summary. "See as a table" gives the same figures as buttons, for the keyboard. In this data, so far, industry's gap has shortened while university research has taken longer; the counts are small in early decades, and the data may contain errors.
+
 ## 10 December 2026
 - AI in Great Britain (in Charts) has a new "By year" view. It takes the AI-driven clean energy technologies that are in trials or planned in Great Britain and places them by the year each became real-world change somewhere, or is expected to, soonest first. A coloured edge shows whether each is in trials or planned here. Select one to see its year beside its Great Britain status. The insight now also gives the median expected year for those still in the outlook. The years are AI estimates for anywhere in the world, not dates for Great Britain.
 
