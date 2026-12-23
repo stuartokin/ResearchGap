@@ -1,5 +1,5 @@
 {
- "built": "21 Dec 2026, 13:39 UTC",
+ "built": "23 Dec 2026, 12:54 UTC",
  "features": [
   {
    "id": "ai-by-readiness",
@@ -18,9 +18,9 @@
   {
    "id": "security-timeline",
    "title": "Security timeline",
-   "description": "A timeline with the security field on top and each other field below, counting landed and outlook milestones by period, so you can see when security work arrived beside the technologies; and a Half-way view comparing the year by which half of each field's landed milestones had arrived with the same year for security. Select a bar or a row for details; with an insight.",
+   "description": "A timeline with the security field on top and each other field below, counting landed and outlook milestones by period, so you can see when security work arrived beside the technologies; and a Half-way view comparing the year by which half of each field's landed milestones had arrived with the same year for security. Select a bar or a row for details, or use \"See as a table\" (by decade, as buttons) with the keyboard; with an insight.",
    "added": "2026-11-05",
-   "updated": "2026-12-09"
+   "updated": "2026-12-23"
   },
   {
    "id": "coming-next",
@@ -32,9 +32,9 @@
   {
    "id": "gap-by-origin",
    "title": "Gap by origin",
-   "description": "A line chart of the median years from research to real-world change, decade by decade, for research from universities, industry and government, with tiles comparing each before and since 2000. Select a point to list that decade's milestones, shortest gap first, or a tile for a summary and the quickest since 2000; with an insight.",
+   "description": "A line chart of the median years from research to real-world change, decade by decade, for research from universities, industry and government, with tiles comparing each before and since 2000. Select a point to list that decade's milestones, shortest gap first, or a tile for a summary and the quickest since 2000. \"See as a table\" gives the same as buttons and stays open while you use it; with an insight.",
    "added": "2026-12-16",
-   "updated": null
+   "updated": "2026-12-23"
   }
  ],
  "report": [
