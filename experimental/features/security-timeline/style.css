@@ -31,3 +31,12 @@
 .xst-hdot{fill:#4CD3C2;stroke:var(--text);stroke-width:.5}
 .xst-sline{stroke:#FF8A7A;stroke-width:2;stroke-dasharray:4 3}
 .xst-stext{fill:var(--text);font-weight:700}
+/* "See as a table": the same figures as buttons, for the keyboard */
+.xst-tbl{margin-top:.6em}
+.xst-tbl summary{cursor:pointer;color:var(--muted)}
+.xst-scroll{overflow-x:auto;max-width:100%}
+.xst-tbl table{border-collapse:collapse;margin-top:.4em;font-variant-numeric:tabular-nums;font-size:.9em}
+.xst-tbl th,.xst-tbl td{padding:.15em .35em;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+.xst-tbl thead th{color:var(--muted);font-weight:400}
+.xst-r{color:var(--muted);font-size:.85em}
+.xst-tbl .mini .xst-r{margin-left:.15em}

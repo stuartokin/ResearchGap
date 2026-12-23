@@ -1,3 +1,7 @@
+## 23 December 2026
+- Security timeline (in Charts) now works with the keyboard. "See as a table", under each view, gives the same figures as buttons. In the Timeline view, it counts each field's milestones by decade; select a number to list them beside the security milestones of the same decade. In the Half-way view, it gives each field's first, half-way and latest years, and how many years later or earlier security reached half. On a phone, the decade table scrolls sideways.
+- Gap by origin (in Charts): "See as a table" no longer closes each time you select a button in it.
+
 ## 16 December 2026
 - New chart: Gap by origin (in Charts). It shows how long research took to become real-world change, decade by decade, for research that came from universities, industry and government. Each line runs through the median gap of the milestones that landed in each decade. Three tiles compare each origin before and since 2000, with how many milestones each figure rests on. Select a point to list that decade's milestones, shortest gap first, or a tile for a summary. "See as a table" gives the same figures as buttons, for the keyboard. In this data, so far, industry's gap has shortened while university research has taken longer; the counts are small in early decades, and the data may contain errors.
 

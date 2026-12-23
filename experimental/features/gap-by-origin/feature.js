@@ -13,6 +13,7 @@ const yrs = v => v == null ? 'no data' : `${fmt(v)} year${v === 1 ? '' : 's'}`;
 const decOf = y => Math.floor(y / 10) * 10;
 const nameOf = k => (ORIGINS.find(o => o[0] === k) || [k, k])[1];
 let hide = {};          // origins switched off with the key buttons
+let tblOpen = false;    // whether "See as a table" is open; kept across redraws so a button in it does not close it
 
 /* per origin: {decade: [milestones]} */
 const byDecade = items => {
@@ -64,7 +65,7 @@ function render({width, fontSize, items, esc}) {
   svg += '</svg>';
   /* the same figures as a table of buttons, for the keyboard and screen readers */
   const shown = ORIGINS.filter(o => !hide[o[0]]), decs = [...new Set(pts.map(p => p.d))].sort((a, b) => b - a);
-  const table = '<details class="xgo-tbl"><summary>See as a table</summary><table><thead><tr><th scope="col">Decade landed</th>'
+  const table = `<details class="xgo-tbl"${tblOpen ? ' open' : ''}><summary data-xact="table" data-xval="">See as a table</summary>` + '<table><thead><tr><th scope="col">Decade landed</th>'
     + shown.map(([, n]) => `<th scope="col">${n}</th>`).join('') + '</tr></thead><tbody>'
     + decs.map(d => `<tr><th scope="row">${d}s</th>` + shown.map(([k, n]) => { const p = pts.find(q => q.k === k && q.d === d);
       return p ? `<td><button class="mini" data-xact="point" data-xval="${k}|${d}" aria-label="${n}, ${d}s: median ${yrs(p.m)}, ${p.list.length} milestones. List them.">${fmt(p.m)} <span class="xgo-r">(${p.list.length})</span></button></td>` : '<td class="xgo-r">–</td>'; }).join('') + '</tr>').join('')
@@ -77,6 +78,7 @@ const storyList = (list, esc) => '<ul class="xgo-list">' + [...list].sort((a, b)
 
 function onAction(action, value, api) {
   if (action === 'story') { api.openStory(value); return; }
+  if (action === 'table') { tblOpen = !tblOpen; return; }   // the details element opens itself; remember it for the next redraw
   if (action === 'toggle') { if (ORIGINS.some(o => o[0] === value)) { hide[value] = !hide[value]; if (ORIGINS.every(o => hide[o[0]])) hide = {}; } api.panel('Gap by origin', '<p class="note-s">Use the buttons to show or hide an origin. Select a point to list its milestones.</p>'); return; }
   const items = api.items();
   if (action === 'origin') {

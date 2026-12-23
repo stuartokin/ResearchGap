@@ -25,3 +25,7 @@ which milestones the data holds. The data is AI-compiled from public sources and
 was no focus, and both open ideas, #35 and #36, already have charts). The app asks how quickly research becomes
 real-world change; the standard charts can colour milestones by origin but do not show how each origin's gap has moved
 over time. In this data the answer differs by origin, which is worth seeing.
+
+**Updated 23 December 2026:** "See as a table" now stays open after you select a button in it. Before, the chart
+redrew and the table closed every time, so a keyboard user had to reopen it after each choice. It remembers whether
+you opened it until you close it.

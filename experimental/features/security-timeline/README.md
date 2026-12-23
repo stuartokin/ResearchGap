@@ -18,7 +18,11 @@ milestones count.
 field's milestones in that period beside the security milestones of the same period; each opens its story. Select a
 field's name (or its button under the chart) for a summary: how many landed, the first year, the year by which half
 had landed, and the same for security. In the Half-way view, select a row for the same summary, which also says how many years earlier or later security
-reached half. It follows your filters.
+reached half. "See as a table", under each view, gives the same figures as buttons, for the keyboard and screen
+readers: in the Timeline view, each field's landed (and +outlook) milestones by decade, where a number lists them
+beside the security milestones of the same decade; in the Half-way view, each field's count, first, half-way and latest
+years, and how many years later or earlier security reached half. On a phone the decade table scrolls sideways. It
+follows your filters.
 
 **Insight:** the year by which half of the landed security milestones had arrived, against the same year for the
 landed technology milestones, with both counts; and in how many fields half the technology milestones had landed
@@ -38,3 +42,8 @@ brings the comparison down from "all technology" to each field, which is as clos
 as the extension interface allows. Security milestones are still not matched to a field or a technology; the
 Security lag chart does that. The bar timeline was hard to compare across rows, and cramped on a phone; the Half-way
 view is one dot per field, so it reads at 390 px wide.
+
+**Updated 23 December 2026:** added "See as a table" to both views. The bars and the Half-way rows could only be
+selected with a mouse or a touch, so keyboard and screen reader users could not list a period's milestones. The table
+gives every figure as a button; it stays open while you use it. Counted by decade, so it stays short whatever the
+screen width. The weekly agent's own improvement: nothing needed repair and there was no focus.

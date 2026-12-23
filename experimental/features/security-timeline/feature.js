@@ -6,6 +6,9 @@ const yearOf = it => (typeof it.changeYear === 'number' && isFinite(it.changeYea
 const timed = items => items.filter(it => yearOf(it) != null && (it.kind === 'landed' || it.kind === 'outlook'));
 const median = xs => { if (!xs.length) return null; const s = [...xs].sort((a, b) => a - b), m = s.length >> 1; return s.length % 2 ? s[m] : Math.round((s[m - 1] + s[m]) / 2); };
 let view = 'timeline';   // 'timeline' or 'half'
+let tblOpen = false;      // whether "See as a table" is open; kept across redraws
+const tblWrap = (inner, note) => `<details class="xst-tbl"${tblOpen ? ' open' : ''}><summary data-xact="table" data-xval="">See as a table</summary><div class="xst-scroll">${inner}</div><p class="xst-r">${note}</p></details>`;
+const signed = d => d === 0 ? 'same year' : `${Math.abs(d)} yr${Math.abs(d) === 1 ? '' : 's'} ${d > 0 ? 'later' : 'earlier'}`;
 const landedYears = list => list.filter(it => it.kind === 'landed').map(yearOf);
 /* one row per field with landed milestones: first year, the year by which half had landed, and the last */
 const halfRows = items => {
@@ -60,6 +63,14 @@ function renderTimeline(width, fontSize, items, esc) {
       });
     });
     svg += '</svg>';
+    /* the same counts by decade, as buttons, for the keyboard and screen readers */
+    const decs = [...new Set(all.map(it => Math.floor(yearOf(it) / 10) * 10))].sort((a, b) => a - b);
+    svg += tblWrap('<table><thead><tr><th scope="col">Field</th>' + decs.map(d => `<th scope="col">${d}s</th>`).join('') + '</tr></thead><tbody>'
+      + rows.map(r => `<tr><th scope="row"><button class="mini" data-xact="field" data-xval="${esc(r.k)}">${esc(r.name)}</button></th>` + decs.map(d => {
+        const l = r.list.filter(it => Math.floor(yearOf(it) / 10) * 10 === d), o = l.filter(it => it.kind === 'outlook').length;
+        return l.length ? `<td><button class="mini" data-xact="dec" data-xval="${esc(r.k)}|${d}" aria-label="${esc(r.name)}, ${d}s: ${l.length - o} landed, ${o} outlook. List them.">${l.length - o}${o ? `<span class="xst-r">+${o}</span>` : ''}</button></td>` : '<td class="xst-r">–</td>';
+      }).join('') + '</tr>').join('') + '</tbody></table>',
+      'Milestones by the decade they became real-world change: landed, then +outlook. Select a number to list them beside security in the same decade, or a field for its summary.');
     svg += '<div class="xst-fields" role="group" aria-label="Summary for a field">' + rows.map(r => `<button class="mini" data-xact="field" data-xval="${esc(r.k)}">${esc(r.name)}</button>`).join('') + '</div>';
     return h + svg + `<p class="xst-foot">Each bar counts milestones in ${bin === 1 ? 'one year' : 'a ' + bin + '-year period'}; heights use a square-root scale so single milestones show. Security milestones are not matched to a technology here; the Security lag chart matches them by category.</p></div>`;
 }
@@ -77,11 +88,12 @@ function act(action, value, api) {
         + '<p class="note-s">Select a bar to list the milestones in that period.</p>');
       return;
     }
-    if (action !== 'bin') return;
+    if (action !== 'bin' && action !== 'dec') return;
     const [k, s] = String(value).split('|'), start = +s, r = rows.find(x => x.k === k); if (!r || !isFinite(start)) return;
-    const inBin = list => list.filter(it => binOf(yearOf(it)) === start);
+    const w = action === 'dec' ? 10 : bin, when = action === 'dec' ? `${start}s` : period(start);
+    const inBin = list => list.filter(it => Math.floor(yearOf(it) / w) * w === start);
     const mine = inBin(r.list), secs = k === SEC ? [] : inBin(sec.list);
-    api.panel(`${r.name}, ${period(start)}`, `<h4 class="xst-h">${api.esc(r.name)}: ${mine.length}</h4>` + storyList(mine, api.esc)
+    api.panel(`${r.name}, ${when}`, `<h4 class="xst-h">${api.esc(r.name)}: ${mine.length}</h4>` + storyList(mine, api.esc)
       + (k === SEC ? '' : `<h4 class="xst-h">Security, same period: ${secs.length}</h4>` + storyList(secs, api.esc)
         + '<p class="note-s">Security milestones here are from any category, not only this field\'s.</p>')
       + '<p class="note-s">~ marks an outlook year: an AI estimate, not a forecast.</p>');
@@ -122,6 +134,9 @@ function renderHalf(width, fs, items, esc) {
       + `<text x="${left + plotW + 10}" y="${y + fs * .35}" fill="var(--muted)" font-size="${fs * .85}">${gap}</text></g>`;
   });
   svg += '</svg>';
+  svg += tblWrap('<table><thead><tr><th scope="col">Field</th><th scope="col">Landed</th><th scope="col">First</th><th scope="col">Half by</th><th scope="col">Latest</th><th scope="col">Security reached half</th></tr></thead><tbody>'
+    + hw.rows.map(r => `<tr><th scope="row"><button class="mini" data-xact="field" data-xval="${esc(r.k)}">${esc(r.name)}</button></th><td>${r.n}</td><td>${r.first}</td><td>${r.mid}</td><td>${r.last}</td><td>${S == null ? '–' : signed(S - r.mid)}</td></tr>`).join('') + '</tbody></table>',
+    S == null ? 'No landed security milestones in your view.' : `Security: ${hw.sec.length} landed, half by ${S}. Select a field for its summary.`);
   return h + svg + `<p class="xst-foot">Fields are ordered by the year half their landed milestones had arrived, earliest first. ${narrow ? 'The number on the right is how many years later (+) or earlier (−) security reached the same point. ' : ''}Security milestones are from any category, not matched to a field; the Security lag chart matches them by category. Outlook and in-lab milestones are left out.</p></div>`;
 }
 
@@ -131,6 +146,7 @@ SGX.registerChart({
   note: 'When security milestones arrived, beside each field\'s technology milestones. Solid: landed. Pale: outlook. Select a bar to compare.',
   render: ({width, fontSize, items, esc}) => view === 'half' ? renderHalf(width, fontSize, items, esc) : renderTimeline(width, fontSize, items, esc),
   onAction: (action, value, api) => {
+    if (action === 'table') { tblOpen = !tblOpen; return; }   // the details element opens itself; remember it for the next redraw
     if (action === 'view') {
       view = value === 'half' ? 'half' : 'timeline';
       api.panel(view === 'half' ? 'Half-way' : 'Timeline', view === 'half'
