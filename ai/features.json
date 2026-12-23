@@ -1,5 +1,5 @@
 {
- "built": "15 Dec 2026, 07:40 UTC",
+ "built": "21 Dec 2026, 13:39 UTC",
  "features": [
   {
    "id": "ai-by-readiness",
@@ -28,12 +28,20 @@
    "description": "The outlook milestones grouped by the year they are expected to become real-world change, soonest first, with AI for clean energy (purple) and security (coral) marked, and a view for each. Long years fold to their first few. Select one for its expected gap from research beside its field's recent gap; with an insight.",
    "added": "2026-11-11",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "gap-by-origin",
+   "title": "Gap by origin",
+   "description": "A line chart of the median years from research to real-world change, decade by decade, for research from universities, industry and government, with tiles comparing each before and since 2000. Select a point to list that decade's milestones, shortest gap first, or a tile for a summary and the quickest since 2000; with an insight.",
+   "added": "2026-12-16",
+   "updated": null
   }
  ],
  "report": [
   "included ai-by-readiness",
   "included ai-in-gb",
   "included security-timeline",
-  "included coming-next"
+  "included coming-next",
+  "included gap-by-origin"
  ]
 }

@@ -1,15 +1,15 @@
 {
- "version": 40,
- "updated": "2026-12-15",
+ "version": 41,
+ "updated": "2026-12-21",
  "updatedBy": "tour-agent",
  "note": "Narration templates for the guided tours. Figures come from {placeholders} filled from the live data; conclusions are chosen by rules in the app ({\"by\": fact, \"cases\": {...}}). The weekly tour agent may refine wording and choose examples, within the rules checked by tools/validate.py.",
  "tours": {
   "gap": {
    "title": "Is AI shrinking the gap from research to change?",
    "exampleIds": [
-    "transistor",
     "world-wide-web",
     "mrna-vaccines",
+    "transistor",
     "large-language-model-api"
    ],
    "steps": {
@@ -146,7 +146,7 @@
      "say": {
       "by": "newCase",
       "cases": {
-       "some": "The automated search agents have recently added items to the radar, {newCount} in all, including {newTitle}. Mark them as reviewed, and next time you will see only what has arrived since.",
+       "some": "Recent additions from the automated search agents: {newCount}, including {newTitle}. Mark them as reviewed, and next time you will see only what has arrived since.",
        "none": "The automated search agents have found nothing new recently. Mark the radar as reviewed, and next time you will see only what has arrived since."
       }
      }
@@ -155,7 +155,7 @@
      "say": {
       "by": "nextCase",
       "cases": {
-       "some": "Looking five years ahead, the radar shows this many expected products: {nextCount}. The soonest is {nextTitle}, around {nextYear}, and {busiestArea} has the most on the way.",
+       "some": "Looking five years ahead, the radar shows expected products numbering {nextCount}. The soonest is {nextTitle}, around {nextYear}, and {busiestArea} has the most on the way.",
        "none": "On current data, the radar expects no products in the next five years."
       }
      }
@@ -192,7 +192,7 @@
     },
     "lens": {
      "say": [
-      "The Cyber lens estimates how long security took to catch up with new technology. Only {secResearched} waits have been researched with a source; the rest are rough guides. ",
+      "The Cyber lens estimates how long security took to catch up with new technology. Of the waits shown, {secResearched} are researched with a source; the rest are rough guides. ",
       {
        "by": "lagCase",
        "cases": {
@@ -244,7 +244,7 @@
      ]
     },
     "secchart": {
-     "say": "Each bar shows the years before a security response appeared. Only {secResearched} bars rest on a researched, sourced response; the others are rough guides. The longest wait, {secLongestYears} years for {secLongestTitle}, may be one of those guides."
+     "say": "Each bar shows the years before a security response appeared. Only {secResearched} bars rest on a researched, sourced response; the rest are rough guides. The longest wait, {secLongestYears} years for {secLongestTitle}, may be a rough guide too."
     }
    }
   },
@@ -283,7 +283,7 @@
      }
     },
     "uni": {
-     "say": "Now the filter shows university projects. {nUni} of them have yet to reach a product. Any still under way could become future breakthroughs, though not every project will get there."
+     "say": "Now the filter shows university projects. {nUni} of them have yet to reach a product. Projects still under way may become future breakthroughs, though not every one will get there."
     },
     "table": {
      "say": "The Table lists every milestone. Sort by any column, such as the gap between milestones, and select a row to read its story."
@@ -436,13 +436,13 @@
     },
     "sec": {
      "say": [
-      "As a rough guide, a security response typically came about {secMedian} years after the technology; the longest gap is {secLongestYears} years, for {secLongestTitle}. ",
+      "As a rough guide, security responses have typically arrived about {secMedian} years after the technology. The longest gap is {secLongestYears} years, for {secLongestTitle}. ",
       {
        "by": "secCase",
        "cases": {
-        "open": "Still awaited: {secOpen}. Researched with a source: {secResearched} of {secCount}; the rest are rough proxies.",
-        "closed": "Nothing shown is still awaited. Researched with a source: {secResearched} of {secCount}; the rest are rough proxies.",
-        "proxy": "Researched with a source: {secResearched} of {secCount}. Dashed grey rows are rough proxies, not confirmed facts."
+        "open": "Still awaited: {secOpen}. {secResearched} of {secCount} are researched with a source; the rest are rough proxies.",
+        "closed": "Nothing shown is still awaited. {secResearched} of {secCount} are researched with a source; the rest are rough proxies.",
+        "proxy": "{secResearched} of {secCount} are researched with a source. Dashed grey rows are rough proxies, not confirmed facts."
        }
       },
       {
@@ -532,7 +532,7 @@
      "say": "In Forecast drift, each bar counts the milestones expected to arrive in a given year. Select a bar to list them. Trails show how a milestone's expected date has moved each time its forecast was revised."
     },
     "sec": {
-     "say": "Security lag shows the time between a technology arriving and a security response, open gaps first. Researched, sourced timings exist for {secResearched} technologies; for the others, the bar is only a rough guide, based on the nearest later security milestone in a related category."
+     "say": "Security lag compares when a technology arrives with when security responded, open gaps first. Technologies with a researched, sourced response: {secResearched}. For the rest, the bar is only a rough guide, using the nearest later security milestone in a related category."
     },
     "fort": {
      "say": "The Race to a fortune is now playing, unfolding over time. Pause or replay it whenever you like, or select a bubble to read that company's story."
@@ -547,7 +547,7 @@
   },
   "cleanweek": {
    "title": "AI for clean energy analysis",
-   "updated": "2026-12-15T07:28Z",
+   "updated": "2026-12-21T13:27Z",
    "steps": {
     "intro": {
      "say": [
@@ -563,7 +563,7 @@
     },
     "c1": {
      "view": "main",
-     "say": "Let's start with the long road from lab to real use. Of {nGap} landed milestones, the longest journey was {longestTitle}, at {longestYears}. The quickest recent arrival was {quickRecentTitle}, at {quickRecentYears}."
+     "say": "Let's start with the long road from lab to real use. Of {nGap} landed milestones, {longestTitle} took the longest, at {longestYears}. The quickest recent arrival was {quickRecentTitle}, at {quickRecentYears}."
     },
     "c2": {
      "view": "findings",
@@ -583,7 +583,7 @@
     },
     "c6": {
      "view": "sec",
-     "say": "Security still trails. Protections arrive a median of {secMedian} after first use, and {secOpen} technologies lack a researched security response. Liquid air energy storage was flagged as a gap this week."
+     "say": "Security still trails. Protections arrive a median of {secMedian} after first use, and {secOpen} technologies lack a researched security response. The Kraken energy platform was flagged as a gap this week."
     }
    }
   },
@@ -631,11 +631,11 @@
     },
     "security": {
      "say": [
-      "Security tends to arrive about {secMedian} years after the technology it protects, as a rough guide. Only {secResearched} responses are researched with a source; the rest are proxies from related categories. ",
+      "As a rough guide, security arrives about {secMedian} years after the technology it protects. Only {secResearched} responses are researched and sourced; the rest are proxies from related categories. ",
       {
        "by": "secCase",
        "cases": {
-        "open": "Still without a known response in their category: {secOpen}.",
+        "open": "Technologies with no known response in their category yet: {secOpen}.",
         "closed": "No open gaps show at present, though this partly rests on proxies.",
         "proxy": "Any gaps shown rest partly on proxies, so treat them as provisional."
        }
@@ -643,7 +643,7 @@
      ]
     },
     "whatif": {
-     "say": "If AI were used to speed up development, technologies still to arrive could come about {wiAvg} years sooner on average. By 2030, {wi2030AI} technologies could have arrived, against {wi2030Now} on current trends. The biggest lever is {wiTopLever}. This is an illustration, not a forecast."
+     "say": "If AI sped up development, technologies yet to arrive could land about {wiAvg} years sooner on average. By 2030, {wi2030AI} could have arrived, against {wi2030Now} on current trends. The biggest lever is {wiTopLever}. This is an illustration, not a forecast."
     },
     "slips": {
      "say": [
