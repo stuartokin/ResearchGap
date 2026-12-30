@@ -1,16 +1,16 @@
 {
- "version": 41,
- "updated": "2026-12-21",
+ "version": 42,
+ "updated": "2026-12-28",
  "updatedBy": "tour-agent",
  "note": "Narration templates for the guided tours. Figures come from {placeholders} filled from the live data; conclusions are chosen by rules in the app ({\"by\": fact, \"cases\": {...}}). The weekly tour agent may refine wording and choose examples, within the rules checked by tools/validate.py.",
  "tours": {
   "gap": {
    "title": "Is AI shrinking the gap from research to change?",
    "exampleIds": [
+    "transistor",
     "world-wide-web",
     "mrna-vaccines",
-    "transistor",
-    "large-language-model-api"
+    "transformer-models"
    ],
    "steps": {
     "intro": {
@@ -155,7 +155,7 @@
      "say": {
       "by": "nextCase",
       "cases": {
-       "some": "Looking five years ahead, the radar shows expected products numbering {nextCount}. The soonest is {nextTitle}, around {nextYear}, and {busiestArea} has the most on the way.",
+       "some": "Looking five years ahead, products expected on the radar: {nextCount}. The soonest is {nextTitle}, around {nextYear}, and {busiestArea} has the most on the way.",
        "none": "On current data, the radar expects no products in the next five years."
       }
      }
@@ -244,7 +244,7 @@
      ]
     },
     "secchart": {
-     "say": "Each bar shows the years before a security response appeared. Only {secResearched} bars rest on a researched, sourced response; the rest are rough guides. The longest wait, {secLongestYears} years for {secLongestTitle}, may be a rough guide too."
+     "say": "Each bar shows the years before a security response appeared. Only {secResearched} bars rest on a researched, sourced response; the rest are rough guides. The longest wait, {secLongestYears} years for {secLongestTitle}, may itself be only a rough guide."
     }
    }
   },
@@ -275,10 +275,10 @@
      "say": {
       "by": "ukCase",
       "cases": {
-       "faster": "With the filter set to the UK only, research that began in the UK reached a product in {ukYears} years, faster than the {rowYears} years in the rest of the world.",
-       "slower": "With the filter set to the UK only, research that began in the UK took {ukYears} years to reach a product, slower than the {rowYears} years in the rest of the world.",
-       "similar": "With the filter set to the UK only, research that began in the UK reached a product in about the same time as in the rest of the world: {ukYears} years against {rowYears}.",
-       "unclear": "With the filter set to the UK only, there is not yet enough evidence to say whether UK research reaches a product faster or slower than research elsewhere."
+       "faster": "With the filter set to the UK only, we turn from fortunes to products. Research that began in the UK typically reached a product in {ukYears} years, faster than the {rowYears} years in the rest of the world.",
+       "slower": "With the filter set to the UK only, we turn from fortunes to products. Research that began in the UK typically took {ukYears} years to reach a product, slower than the {rowYears} years in the rest of the world.",
+       "similar": "With the filter set to the UK only, we turn from fortunes to products. UK research typically reached a product in about the same time as research elsewhere: {ukYears} years against {rowYears}.",
+       "unclear": "With the filter set to the UK only, we turn from fortunes to products. There is not yet enough evidence to say whether UK research reaches a product faster or slower than research elsewhere."
       }
      }
     },
@@ -429,14 +429,14 @@
        "by": "driftCase",
        "cases": {
         "none": "None has been revised yet. If a weekly update moves a forecast, a trail will show the change here.",
-        "some": "Revised so far: {driftRevised}. Of those, now expected later than first forecast: {driftSlipped}."
+        "some": "Forecasts revised so far: {driftRevised}. Of those, the number now expected later than first forecast: {driftSlipped}."
        }
       }
      ]
     },
     "sec": {
      "say": [
-      "As a rough guide, security responses have typically arrived about {secMedian} years after the technology. The longest gap is {secLongestYears} years, for {secLongestTitle}. ",
+      "As a rough guide, security responses typically arrive about {secMedian} years after the technology. The longest gap, {secLongestYears} years, is for {secLongestTitle}. ",
       {
        "by": "secCase",
        "cases": {
@@ -475,7 +475,7 @@
   },
   "week": {
    "title": "This week's analysis",
-   "updated": "2026-12-15T07:27Z",
+   "updated": "2026-12-28T14:47Z",
    "steps": {
     "intro": {
      "say": [
@@ -490,20 +490,20 @@
      ]
     },
     "w1": {
-     "view": "sec",
-     "say": "Security often trails the technology it protects. AI vulnerability discovery grew from a machine-only hacking tournament into AI systems finding real open-source bugs. Across {secCount} milestones the typical lag is {secMedian} years, with {secOpen} gaps still open."
+     "view": "gaps",
+     "say": "Ideas take time. Across {nGap} landed milestones, the longest journey is {longestTitle}, at {longestYears}. First approved PROTAC protein degrader (vepdegestrant) fits: protein-destroying molecules designed in a lab decades ago are now an approved breast cancer treatment."
     },
     "w2": {
-     "view": "radar",
-     "say": "AI for clean energy matters most when pilots become routine. AI drone inspection of pylons began as a small National Grid pilot and now runs across its network, though I found no published savings figure for the rollout."
+     "view": "pipe",
+     "say": "The clean energy pipeline holds {pipeTotal} items: {pipeResearch} in research, {pipePilot} at pilot, {pipeCommercial} commercial and {pipeScale} at scale. Grid-forming battery stability services moved from a National Grid ESO trial to Zenobē's Blackhillock battery, serving NESO."
     },
     "w3": {
-     "view": "whatif",
-     "say": "What could AI add to clean energy by 2030? In the levers scenario the top lever is {wiTopLever}, moving 2030 from {wi2030Now} to {wi2030AI}. It is a scenario, not a forecast, so treat it with care."
+     "view": "main",
+     "say": "UK robotaxis began with Cambridge students founding Wayve to use machine learning for every layer of driving. London now has Uber riders matched with Wayve cars, but safety drivers remain on board and driverless service still awaits approval."
     },
     "w4": {
      "view": "findings",
-     "say": "A caution on dates: second opinions contradicted the logged research start for two additions, saying the work began much more recently. Newer journey lengths may shift, so treat single figures as estimates."
+     "say": "A caution: not every claim held up. Checks disputed a couple of entries, and {changedCount} corrections were logged this week. Treat single journey times as estimates, especially for newer milestones."
     }
    }
   },
@@ -532,7 +532,7 @@
      "say": "In Forecast drift, each bar counts the milestones expected to arrive in a given year. Select a bar to list them. Trails show how a milestone's expected date has moved each time its forecast was revised."
     },
     "sec": {
-     "say": "Security lag compares when a technology arrives with when security responded, open gaps first. Technologies with a researched, sourced response: {secResearched}. For the rest, the bar is only a rough guide, using the nearest later security milestone in a related category."
+     "say": "Security lag compares when a technology arrives with when security followed, open gaps first. Technologies with a researched, sourced security response: {secResearched}. For the rest, the bar is only a rough guide, using the nearest later security milestone in a related category."
     },
     "fort": {
      "say": "The Race to a fortune is now playing, unfolding over time. Pause or replay it whenever you like, or select a bubble to read that company's story."
@@ -547,7 +547,7 @@
   },
   "cleanweek": {
    "title": "AI for clean energy analysis",
-   "updated": "2026-12-21T13:27Z",
+   "updated": "2026-12-28T14:47Z",
    "steps": {
     "intro": {
      "say": [
@@ -563,7 +563,7 @@
     },
     "c1": {
      "view": "main",
-     "say": "Let's start with the long road from lab to real use. Of {nGap} landed milestones, {longestTitle} took the longest, at {longestYears}. The quickest recent arrival was {quickRecentTitle}, at {quickRecentYears}."
+     "say": "Start with the long road from lab to real use. Of {nGap} landed milestones, {longestTitle} took the longest, at {longestYears}. The quickest recent arrival was {quickRecentTitle}, at {quickRecentYears}."
     },
     "c2": {
      "view": "findings",
@@ -583,7 +583,7 @@
     },
     "c6": {
      "view": "sec",
-     "say": "Security still trails. Protections arrive a median of {secMedian} after first use, and {secOpen} technologies lack a researched security response. The Kraken energy platform was flagged as a gap this week."
+     "say": "Security still trails. Protections arrive a median of {secMedian} after first use, and {secOpen} technologies lack a researched security response. The longest wait was {secLongestTitle}, at {secLongestYears}."
     }
    }
   },
@@ -596,7 +596,7 @@
     },
     "clean-next": {
      "say": [
-      "{cleanNext5} clean energy technologies are forecast to arrive by {next5Year}. ",
+      "Forecast to arrive by {next5Year}: {cleanNext5} clean energy technologies. ",
       {
        "by": "cleanNextCase",
        "cases": {
@@ -631,7 +631,7 @@
     },
     "security": {
      "say": [
-      "As a rough guide, security arrives about {secMedian} years after the technology it protects. Only {secResearched} responses are researched and sourced; the rest are proxies from related categories. ",
+      "Security responses are researched and sourced for only {secResearched} of {secCount} technologies; the rest are rough proxies from related categories. So the typical lag, about {secMedian} years, is only a rough guide. ",
       {
        "by": "secCase",
        "cases": {
@@ -643,7 +643,7 @@
      ]
     },
     "whatif": {
-     "say": "If AI sped up development, technologies yet to arrive could land about {wiAvg} years sooner on average. By 2030, {wi2030AI} could have arrived, against {wi2030Now} on current trends. The biggest lever is {wiTopLever}. This is an illustration, not a forecast."
+     "say": "If AI sped up development, technologies yet to arrive could land about {wiAvg} years sooner on average. By 2030, {wi2030AI} technologies could have arrived, against {wi2030Now} on current trends. The biggest lever is {wiTopLever}. This is an illustration, not a forecast."
     },
     "slips": {
      "say": [

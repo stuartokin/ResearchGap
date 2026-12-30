@@ -1,1 +1,60 @@
-[]
+[
+ {
+  "id": "eu-digital-identity-wallet-deadline-eidas-2",
+  "field": "cyber",
+  "origin": "government",
+  "status": "landed",
+  "title": "EU Digital Identity Wallet deadline (eIDAS 2)",
+  "research": {
+   "year": 2019,
+   "what": "W3C Verifiable Credentials Data Model 1.0 became a W3C Recommendation, giving a standard basis for wallet-held, user-controlled digital credentials. Origin: W3C Verifiable Credentials Data Model 1.0 Recommendation (2019); the EU wallet design builds on this and on the 2022 Architecture and Reference Framework (an inference, not stated in the sources found)"
+  },
+  "change": {
+   "year": 2026,
+   "what": "The legal deadline for every EU member state to offer citizens at least one EU Digital Identity Wallet fell on 24 December 2026, and public bodies must accept notified wallets from that date."
+  },
+  "confidence": "low",
+  "note": "This is a binding rule requiring a specific identity technology. However, one report says no wallet was certified by the deadline, and only Denmark's national wallet was live in production by October 2026.",
+  "flags": {
+   "policy": true
+  },
+  "refs": [
+   {
+    "label": "Garrigues: EUDI Wallet timetable",
+    "url": "https://www.garrigues.com/en_GB/garrigues-digital/european-digital-identity-wallet-now-has-timetable-tasks-be-completed-december",
+    "status": "ok",
+    "checked": "2026-12-28"
+   },
+   {
+    "label": "Technology.org: Who will be ready by 24 December",
+    "url": "https://www.technology.org/2026/12/13/eu-digital-identity-wallet-deadline-december-24/",
+    "status": "ok",
+    "checked": "2026-12-28"
+   },
+   {
+    "label": "MACCUS: deadline reached with no certified wallet",
+    "url": "https://maccus.fr/en/eu-digital-id-wallet-deadline/",
+    "status": "ok",
+    "checked": "2026-12-28"
+   }
+  ],
+  "subfield": "identity",
+  "region": "europe",
+  "tags": [
+   "regulation",
+   "cryptography"
+  ],
+  "readiness": {
+   "stage": "commercial",
+   "basis": "ai-estimate"
+  },
+  "evidence_terms": [
+   "EUDI Wallet",
+   "eIDAS",
+   "24 December 2026",
+   "Regulation (EU) 2024/1183"
+  ],
+  "proposed": "2026-12-28",
+  "attempts": 1
+ }
+]
