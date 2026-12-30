@@ -7,6 +7,7 @@ const NOW = new Date().getFullYear();
 const SEC = 'cyber';
 const FOLD = 12;
 let mode = 'all';
+let view = 'years';
 const open = new Set();
 const yearOf = it => (typeof it.changeYear === 'number' && isFinite(it.changeYear) ? Math.round(it.changeYear) : null);
 const resOf = it => (typeof it.researchYear === 'number' && isFinite(it.researchYear) ? Math.round(it.researchYear) : null);
@@ -17,6 +18,35 @@ const isClean = it => !!it.cleanEnergyArea;
 const isSec = it => it.field === SEC;
 const MODES = {all: () => true, clean: isClean, sec: isSec};
 const byTitle = (a, b) => (isClean(b) - isClean(a)) || (isSec(b) - isSec(a)) || String(a.title).localeCompare(String(b.title));
+/* By field: per field, outlook counts by when expected, and the median expected gap against the field's recent landed gap. */
+const recentLanded = (all, f) => {
+  const landed = all.filter(x => x.kind === 'landed' && x.field === f && gapOf(x) != null && gapOf(x) >= 0);
+  const recent = landed.filter(x => yearOf(x) >= NOW - HORIZON);
+  return {list: recent.length ? recent : landed, recent: recent.length > 0};
+};
+const fieldRows = (items, m) => {
+  const all = items, list = outlook(all).filter(MODES[m] || MODES.all), mid = NOW + 5, end = NOW + HORIZON, by = new Map();
+  list.forEach(it => { if (!by.has(it.field)) by.set(it.field, {f: it.field, name: it.fieldName || it.field, list: []}); by.get(it.field).list.push(it); });
+  return [...by.values()].map(r => {
+    const rl = recentLanded(all, r.f), eg = median(r.list.map(gapOf).filter(x => x != null && x >= 0)), lg = median(rl.list.map(gapOf));
+    return {...r, soon: r.list.filter(it => yearOf(it) <= mid).length, next: r.list.filter(it => yearOf(it) > mid && yearOf(it) <= end).length,
+      later: r.list.filter(it => yearOf(it) > end).length, eg, lg, ln: rl.list.length, recent: rl.recent, d: eg != null && lg != null ? eg - lg : null};
+  }).sort((a, b) => b.list.length - a.list.length || String(a.name).localeCompare(String(b.name)));
+};
+const fieldTable = (items, m, esc) => {
+  const rows = fieldRows(items, m), mid = NOW + 5, end = NOW + HORIZON, hasLater = rows.some(r => r.later), star = rows.some(r => r.lg != null && !r.recent);
+  if (!rows.length) return '<p class="note-s">No outlook milestones in your view. Try widening the filters.</p>';
+  const dTxt = d => d == null ? 'n/a' : d < 0 ? `${-d} shorter` : d > 0 ? `${d} longer` : 'the same';
+  const cell = (r, k, n, what) => n ? `<button class="mini xcn-num" data-xact="fcell" data-xval="${esc(r.f + '|' + k)}" aria-label="${n} ${esc(r.name)} outlook milestones expected ${what}">${n}</button>` : '<span class="xcn-zero" aria-label="none">·</span>';
+  return '<div class="xcn-tw"><table class="xcn-ft"><caption class="note-s">Outlook milestones by field, and their median expected gap from research against the median gap of the field’s landed milestones since ' + (NOW - HORIZON) + '. Select a field or a number to list them.</caption>'
+    + `<thead><tr><th scope="col">Field</th><th scope="col">By ${mid}</th><th scope="col">${mid + 1}–${end}</th>${hasLater ? '<th scope="col">Later</th>' : ''}<th scope="col">Expected gap</th><th scope="col">Recent gap</th><th scope="col">Expected vs recent</th></tr></thead><tbody>`
+    + rows.map(r => `<tr${r.f === SEC ? ' class="xcn-fsec"' : ''}><th scope="row"><button class="mini xcn-fname" data-xact="field" data-xval="${esc(r.f)}">${esc(r.name)} <span class="xcn-c">${r.list.length}</span></button></th>`
+      + `<td>${cell(r, 'soon', r.soon, 'by ' + mid)}</td><td>${cell(r, 'next', r.next, 'from ' + (mid + 1) + ' to ' + end)}</td>${hasLater ? `<td>${cell(r, 'later', r.later, 'after ' + end)}</td>` : ''}`
+      + `<td>${r.eg == null ? 'n/a' : r.eg + ' yrs'}</td><td>${r.lg == null ? 'n/a' : r.lg + ' yrs'}${r.lg != null && !r.recent ? '*' : ''}</td>`
+      + `<td class="${r.d == null ? '' : r.d < 0 ? 'xcn-short' : r.d > 0 ? 'xcn-long' : ''}">${dTxt(r.d)}</td></tr>`).join('')
+    + '</tbody></table></div>'
+    + (star ? '<p class="note-s">* No milestone in this field landed since ' + (NOW - HORIZON) + ' in your view, so all its landed milestones are used. Gaps are medians in years; expected gaps rest on AI-estimated years.</p>' : '<p class="note-s">Gaps are medians in years; expected gaps rest on AI-estimated years.</p>');
+};
 const groups = (items, m) => {
   const list = outlook(items).filter(MODES[m] || MODES.all), end = NOW + HORIZON, out = [];
   const passed = list.filter(it => yearOf(it) < NOW);
@@ -44,8 +74,11 @@ SGX.registerChart({
       + '<div class="xcn-top" role="group" aria-label="Which outlook milestones to show">'
       + btn('all', 'All fields') + btn('clean', 'AI for clean energy') + btn('sec', 'Security')
       + `<span class="xcn-sum">${total} outlook milestones in your view${mode === 'all' ? `, ${ce} in AI for clean energy, ${se} in security` : ''}</span></div>`
+      + '<div class="xcn-top" role="group" aria-label="How to group them">'
+      + ['years', 'fields'].map(k => `<button class="mini xcn-view" data-xact="view" data-xval="${k}" aria-pressed="${view === k}">${k === 'years' ? 'By year' : 'By field'}</button>`).join('') + '</div>'
       + '<p class="xcn-key"><span class="xcn-dot" aria-hidden="true"></span>AI for clean energy <span class="xcn-dot xcn-sdot" aria-hidden="true"></span>Security. Years are AI estimates, not forecasts.</p>';
     if (!total) return h + '<p class="note-s">No outlook milestones in your view. Try widening the filters.</p></div>';
+    if (view === 'fields') return h + fieldTable(items, mode, esc) + '</div>';
     rows.forEach(r => {
       const c = r.list.filter(isClean).length, sc = r.list.filter(isSec).length, folded = r.list.length > FOLD + 2 && !open.has(r.k);
       const shown = folded ? r.list.slice(0, FOLD) : r.list;
@@ -75,6 +108,25 @@ SGX.registerChart({
         + (mode === 'sec' ? '<p class="note-s">Security milestones are not matched to a technology here; the Security lag chart does that.</p>' : ''));
       return;
     }
+    if (action === 'view') {
+      view = value === 'fields' ? 'fields' : 'years';
+      api.panel(view === 'fields' ? 'By field' : 'By year', view === 'fields'
+        ? '<p class="note-s">Each field\u2019s outlook milestones, by when they are expected, with their median expected gap from research beside the median gap of the field\u2019s recent landed milestones. A shorter expected gap means the data expects the field to move faster, if the AI estimates hold. Fields with few milestones move a lot.</p>'
+        : '<p class="note-s">The outlook milestones by the year they are expected to become real-world change, soonest first.</p>');
+      return;
+    }
+    if (action === 'field' || action === 'fcell') {
+      const [f, k] = String(value).split('|'), all = api.items(), mid = NOW + 5, end = NOW + HORIZON;
+      const r = fieldRows(all, mode).find(x => x.f === f);
+      if (!r) return;
+      const when = {soon: it => yearOf(it) <= mid, next: it => yearOf(it) > mid && yearOf(it) <= end, later: it => yearOf(it) > end}[k] || (() => true);
+      const list = r.list.filter(when).sort((a, b) => yearOf(a) - yearOf(b) || String(a.title).localeCompare(String(b.title)));
+      const label = {soon: `expected by ${mid}`, next: `expected from ${mid + 1} to ${end}`, later: `expected after ${end}`}[k] || 'in the outlook';
+      const cmp = r.d == null ? '' : `<p class="note-s">Their median expected gap from research is ${r.eg} years, against ${r.lg} years for the ${r.ln} landed ${api.esc(r.name)} milestones ${r.recent ? `that landed since ${NOW - HORIZON}` : 'in your view'}: ${r.d < 0 ? `${-r.d} years shorter` : r.d > 0 ? `${r.d} years longer` : 'the same'}, if the AI estimates hold.</p>`;
+      api.panel(`${r.name}: ${list.length} ${label}`, cmp + '<div class="xcn-chips">' + list.map(it => `<button class="mini xcn-chip" data-xact="item" data-xval="${api.esc(it.id)}">${api.esc(it.title)} (${yearOf(it)})</button>`).join('') + '</div>'
+        + '<p class="note-s">Select one for its expected gap. Years are AI estimates, not forecasts.</p>');
+      return;
+    }
     if (action !== 'item') return;
     const all = api.items(), it = all.find(x => x.id === value);
     if (!it) return;
@@ -91,12 +143,13 @@ SGX.registerChart({
       + `<button class="mini" data-xact="story" data-xval="${api.esc(it.id)}">Open the story</button>`);
   },
   insight: {
-    say: 'In this data, {cnSoon} outlook milestones are expected to become real-world change by {cnEnd}, {cnClean} of them in AI for clean energy and {cnSec} in security. Their median expected gap from research is {cnGapOut} years, against {cnGapLanded} for milestones that landed since {cnSince}.',
+    say: 'In this data, {cnSoon} outlook milestones are expected to become real-world change by {cnEnd}: {cnClean} in AI for clean energy, {cnSec} in security. Their median expected gap from research is {cnGapOut} years, against {cnGapLanded} for milestones landed since {cnSince}. Field by field, the expected gap is shorter than the recent one in {cnShorter} of {cnFields}.',
     facts: api => {
       const all = api.items(), end = NOW + HORIZON, since = NOW - HORIZON, soon = outlook(all).filter(it => yearOf(it) <= end);
       const landed = all.filter(it => it.kind === 'landed' && yearOf(it) != null && yearOf(it) >= since && gapOf(it) != null && gapOf(it) >= 0);
+      const fr = fieldRows(all, 'all').filter(r => r.d != null);
       const go = median(soon.map(gapOf).filter(x => x != null && x >= 0)), gl = median(landed.map(gapOf));
-      return {cnSoon: soon.length, cnEnd: end, cnClean: soon.filter(isClean).length, cnSec: soon.filter(isSec).length, cnGapOut: go == null ? 'unknown' : go, cnGapLanded: gl == null ? 'unknown' : gl, cnSince: since};
+      return {cnSoon: soon.length, cnEnd: end, cnClean: soon.filter(isClean).length, cnSec: soon.filter(isSec).length, cnGapOut: go == null ? 'unknown' : go, cnGapLanded: gl == null ? 'unknown' : gl, cnSince: since, cnFields: fr.length, cnShorter: fr.filter(r => r.d < 0).length};
     }
   }
 });

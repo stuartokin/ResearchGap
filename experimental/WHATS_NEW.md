@@ -1,3 +1,6 @@
+## 30 December 2026
+- Coming next (in Charts) has a new "By field" view. A table gives each field's outlook milestones, counted by when they are expected (the next five years, then the five after), with their median expected gap from research beside the median gap of the field's milestones that landed in the last ten years. It shows which fields the data expects to move faster or slower than they have lately. Select a field or a number to list its milestones. Every cell is a button, so it works with the keyboard. The insight now says in how many fields the expected gap is shorter. In this data, so far, most fields' expected gaps are longer than their recent ones; the expected years are AI estimates, and newer research has had less time to land.
+
 ## 23 December 2026
 - Security timeline (in Charts) now works with the keyboard. "See as a table", under each view, gives the same figures as buttons. In the Timeline view, it counts each field's milestones by decade; select a number to list them beside the security milestones of the same decade. In the Half-way view, it gives each field's first, half-way and latest years, and how many years later or earlier security reached half. On a phone, the decade table scrolls sideways.
 - Gap by origin (in Charts): "See as a table" no longer closes each time you select a button in it.
