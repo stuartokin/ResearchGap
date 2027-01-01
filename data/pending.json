@@ -55,6 +55,2024 @@
    "Regulation (EU) 2024/1183"
   ],
   "proposed": "2026-12-28",
-  "attempts": 1
+  "attempts": 2
+ },
+ {
+  "id": "sealhyfe-first-offshore-green-hydrogen-at-sea",
+  "field": "energy",
+  "origin": "industry",
+  "status": "landed",
+  "title": "Sealhyfe: first offshore green hydrogen at sea",
+  "research": {
+   "year": 2015,
+   "what": "Testing whether a 1 MW-class electrolyser can make hydrogen on a floating platform in real sea conditions, using power from a floating wind turbine. Origin: Centrale Nantes SEM-REV offshore test site and power hub off Le Croisic, France (site year is my recollection, not stated in the sources)."
+  },
+  "change": {
+   "year": 2023,
+   "what": "Lhyfe's Sealhyfe pilot was launched in September 2022 and, after towing 20 km out to the SEM-REV hub, made its first offshore hydrogen from 20 June 2023."
+  },
+  "confidence": "medium",
+  "note": "It was the first demonstration that green hydrogen can be made at sea from offshore wind, a step towards large offshore hydrogen hubs.",
+  "desnz": "asset",
+  "refs": [
+   {
+    "label": "RenewEconomy: Sealhyfe produces first green hydrogen at sea",
+    "url": "https://reneweconomy.com.au/sealhyfe-produces-first-green-hydrogen-at-sea-from-offshore-wind-farm/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Maritime Executive: Lhyfe produces first green hydrogen from floating offshore platform",
+    "url": "https://maritime-executive.com/article/lhyfe-produces-first-green-hydrogen-from-floating-offshore-platform",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Lhyfe: SeaLhyfe production unit page",
+    "url": "https://www.lhyfe.com/production-unit/sealhyfe/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "grids",
+  "region": "europe",
+  "readiness": {
+   "stage": "pilot",
+   "basis": "ai-estimate"
+  },
+  "gb": {
+   "status": "not-yet",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": true,
+   "note": "Remote, unmanned offshore platforms depend on remote control and telemetry, which adds new targets for attackers.",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "Sealhyfe",
+   "SEM-REV",
+   "Lhyfe",
+   "Centrale Nantes"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "enapter-aem-multicore-megawatt-class-aem-electrolyser",
+  "field": "energy",
+  "origin": "industry",
+  "status": "landed",
+  "title": "Enapter AEM Multicore: megawatt-class AEM electrolyser",
+  "research": {
+   "year": 2017,
+   "what": "Anion exchange membrane (AEM) water electrolysis, which aims to combine the low cost of alkaline systems with the compactness of PEM systems, built from small mass-produced stacks. Origin: Enapter's patented AEM electrolysis, developed since 2017 and backed by EU-funded AEM work such as the ANIONE project; first commercial modules came from its Pisa plant."
+  },
+  "change": {
+   "year": 2023,
+   "what": "In May 2023 Enapter inaugurated the AEM Multicore in Saerbeck, Germany, billed as the first megawatt-class AEM electrolyser. It combines 420 stack modules and makes up to 450 kg of hydrogen a day, and orders for seven more units were already in hand."
+  },
+  "confidence": "medium",
+  "note": "It scales a modular, mass-manufacturable electrolyser design from small units to megawatt class for green hydrogen.",
+  "desnz": "asset",
+  "refs": [
+   {
+    "label": "Enapter: Enapter AG stellt weltweit ersten AEM-Elektrolyseur der Megawattklasse vor",
+    "url": "https://enapter.com/de/press-release/enapter-ag-stellt-weltweit-ersten-aem-elektrolyseur-der-megawattklasse-vor/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "KEM: Automatisierungstechnik für den Bau von Wasserstoff-Elektrolyseuren",
+    "url": "https://kem.industrie.de/steuerungstechnik/automatisierungstechnik-fuer-den-bau-von-wasserstoff-elektrolyseuren/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Power-to-X: Enapter entwickelt AEM-Elektrolyseur für die Massenproduktion",
+    "url": "https://power-to-x.de/enapter-entwickelt-aem-elektrolyseur-fuer-die-massenproduktion/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "grids",
+  "region": "europe",
+  "readiness": {
+   "stage": "commercial",
+   "basis": "ai-estimate"
+  },
+  "gb": {
+   "status": "not-yet",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "Networked, automated electrolyser plants add industrial control systems that need securing.",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "AEM Multicore",
+   "Anionenaustauschmembran",
+   "Enapter",
+   "Saerbeck"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "superhot-rock-geothermal-via-millimetre-wave-drilling",
+  "field": "energy",
+  "origin": "academic",
+  "status": "outlook",
+  "title": "Superhot rock geothermal via millimetre-wave drilling",
+  "research": {
+   "year": 2018,
+   "what": "Gyrotron-based millimetre-wave energy can ablate rock without contact, so boreholes could reach much deeper and hotter rock than drill bits can. Origin: MIT fusion-science gyrotron research, commercialised as the MIT spin-out Quaise Energy (spin-out year 2018 is from my own knowledge, not the sources)"
+  },
+  "change": {
+   "year": 2030,
+   "what": "Project Obsidian in Central Oregon is designed to become the first superhot geothermal power plant, with an initial capacity of about 50 MW and a target commercial operation date of 2030."
+  },
+  "confidence": "medium",
+  "note": "Reaching rock above 300°C could give roughly 10 times the output per well and make firm geothermal power possible in many more places.",
+  "desnz": "asset",
+  "refs": [
+   {
+    "label": "Quaise Energy – company site with timeline (Project Obsidian 2030)",
+    "url": "https://www.quaise.com/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Geothermal Rising – Breaking the Depth Barrier with Millimeter-Wave Drilling",
+    "url": "https://www.geothermal.org/our-impact/blog/breaking-depth-barrier-millimeter-wave-drilling-and-first-superhot-geothermal-power",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Interesting Engineering – 50 MW superhot geothermal plant eyes 2030 launch",
+    "url": "https://interestingengineering.com/energy/quaise-superhot-geothermal-oregon-50mw",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "grids",
+  "region": "us",
+  "readiness": {
+   "stage": "pilot",
+   "basis": "ai-estimate"
+  },
+  "gb": {
+   "status": "not-yet",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "Adds a new remote-monitored baseload generation asset, but the sources say nothing about cyber security.",
+   "basis": "ai-compiled"
+  },
+  "forecast": {
+   "estimatedYear": 2030,
+   "estimatedOn": "2027-01-01",
+   "revisions": []
+  },
+  "evidence_terms": [
+   "Project Obsidian",
+   "millimeter wave",
+   "superhot",
+   "Quaise"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "china-russia-lunar-nuclear-power-station",
+  "field": "energy",
+  "origin": "government",
+  "status": "outlook",
+  "title": "China–Russia lunar nuclear power station (月球核电站)",
+  "research": {
+   "year": 2021,
+   "what": "China and Russia agreed to jointly build the International Lunar Research Station, and in 2025 signed a memorandum to build a lunar nuclear power plant to power it, with Russia supplying the reactor and China leading transport and infrastructure. Origin: 2021 China–Russia memorandum on the International Lunar Research Station (ILRS), followed by the 8 May 2025 CNSA–Roscosmos memorandum on a lunar nuclear power plant"
+  },
+  "change": {
+   "year": 2035,
+   "what": "A nuclear reactor is planned to be delivered to the lunar surface between 2033 and 2035 to supply power to the ILRS (Roscosmos separately said it would pick one of five designs in 2027, with a roughly 10 kW station operating in the mid-2030s)."
+  },
+  "confidence": "medium",
+  "note": "A surface reactor would give a permanent lunar base continuous power through the two-week lunar night. Chinese commentary says the 2025 memorandum is not legally binding, so the date is a stated plan rather than a funded contract.",
+  "refs": [
+   {
+    "label": "Sohu: 中俄共建月球核电站 (Nov 2026)",
+    "url": "https://www.sohu.com/a/1101009057_122543339",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Guancha: 白玉京：中俄共建月球核电站，是遥远的未来吗？",
+    "url": "https://www.guancha.cn/baiyujing/2025_05_16_776051.shtml",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Tencent News: 中俄签署备忘录，2035年",
+    "url": "https://news.qq.com/rain/a/20250517A07JI500",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "nuclear",
+  "region": "asia",
+  "tags": [
+   "nuclear",
+   "space"
+  ],
+  "readiness": {
+   "stage": "research",
+   "basis": "ai-estimate"
+  },
+  "gb": {
+   "status": "not-yet",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "A remotely operated reactor and its power electronics would need strong command-link and supply-chain security, since physical access is impossible.",
+   "basis": "ai-compiled"
+  },
+  "forecast": {
+   "estimatedYear": 2035,
+   "estimatedOn": "2027-01-01",
+   "revisions": []
+  },
+  "evidence_terms": [
+   "月球核电站",
+   "国际月球科研站",
+   "2033至2035年",
+   "核反应堆"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "hamr-hard-drives-in-volume-seagate-mozaic-3",
+  "field": "hw",
+  "origin": "industry",
+  "status": "landed",
+  "title": "HAMR hard drives in volume (Seagate Mozaic 3+)",
+  "research": {
+   "year": 2012,
+   "what": "Heat-assisted magnetic recording writes to a high-coercivity medium that a tiny on-head laser heats briefly, allowing much smaller bits. Origin: Seagate's heat-assisted magnetic recording demonstrations (about 1 Tb/in² in 2012); the wider industry worked on HAMR for decades."
+  },
+  "change": {
+   "year": 2024,
+   "what": "Seagate launched Mozaic 3+ HAMR drives (3TB+ per platter, 30TB+ Exos) and shipped them to hyperscale cloud customers in 2024. Volume then grew through 2025."
+  },
+  "confidence": "medium",
+  "note": "This is the first mass-market use of laser-assisted writing in hard drives. It pushes drive capacity beyond what conventional perpendicular recording allows.",
+  "refs": [
+   {
+    "label": "Seagate investor relations: 30TB+ hard drives ramp volume (2024)",
+    "url": "https://investors.seagate.com/news/news-details/2024/Seagates-Breakthrough-30TB-Hard-Drives-Ramp-Volume-Marking-an-Inflection-Point-in-the-Storage-Industry/default.aspx",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Data Center Dynamics: Seagate is shipping 30TB hard drives with HAMR technology",
+    "url": "https://www.datacenterdynamics.com/en/news/seagate-is-shipping-30tb-hard-drives-with-hamr-technology/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "chips",
+  "region": "us",
+  "readiness": {
+   "stage": "scale",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "Little direct security impact. The drives add laser-assisted write firmware and controllers, which is a small new firmware surface.",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "Mozaic 3+",
+   "HAMR",
+   "Exos",
+   "heat-assisted magnetic recording"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "cxl-memory-expansion-modules-samsung-cmm-d",
+  "field": "hw",
+  "origin": "industry",
+  "status": "landed",
+  "title": "CXL memory expansion modules (Samsung CMM-D)",
+  "research": {
+   "year": 2019,
+   "what": "Compute Express Link is an open cache-coherent interconnect. It lets servers attach and pool DRAM over PCIe-style links beyond the CPU's own memory channels. Origin: The CXL Consortium, formed in 2019, brought together chipmakers and data-centre vendors to develop the standard."
+  },
+  "change": {
+   "year": 2025,
+   "what": "Samsung unveiled the first DDR5-based CXL memory expansion module in 2022. In late 2025 it began mass production of the CXL 2.0 CMM-D after customer certification."
+  },
+  "confidence": "medium",
+  "note": "CXL separates memory capacity from CPU sockets, which targets stranded memory in AI and cloud servers.",
+  "refs": [
+   {
+    "label": "Samsung Semiconductor tech blog: World's first CMM-D technology",
+    "url": "https://semiconductor.samsung.com/news-events/tech-blog/worlds-first-cmm-d-technology-leading-the-ai-era/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "The Asia Business Daily: Is CXL the next after HBM?",
+    "url": "https://view.asiae.co.kr/en/article/2025122521051393782",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "memory",
+  "region": "global",
+  "readiness": {
+   "stage": "commercial",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": true,
+   "note": "Pooled, shared memory across hosts adds new isolation and fabric-management attack surface.",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "CMM-D",
+   "CXL",
+   "Compute Express Link",
+   "memory pooling"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "oceanbase-distributed-relational-database-ant-group",
+  "field": "sw",
+  "origin": "industry",
+  "status": "landed",
+  "title": "OceanBase: distributed relational database (Ant Group)",
+  "research": {
+   "year": 2010,
+   "what": "Ant/Alibaba engineers built a self-developed distributed shared-nothing relational database to replace imported proprietary database stacks, first to serve Taobao favourites and then Alipay's ledger. Origin: OceanBase project started inside Alibaba in 2010, as part of the 2009 'de-IOE' programme"
+  },
+  "change": {
+   "year": 2017,
+   "what": "In 2017 Alipay moved its core ledger onto OceanBase and the database was first deployed outside Alibaba/Ant at commercial banks (Bank of Nanjing); in 2019 it topped the TPC-C benchmark."
+  },
+  "confidence": "high",
+  "note": "First audited distributed shared-nothing database to top TPC-C, showing home-built distributed SQL can run core financial systems at scale.",
+  "refs": [
+   {
+    "label": "Leiphone: OceanBase breaks world record again (雷锋网)",
+    "url": "https://m.leiphone.com/category/industrynews/2AHN2E0Cxtj6pFV8.html",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "MPaypass: OceanBase tops TPC-C, first audited distributed shared-nothing DB (移动支付网)",
+    "url": "https://m.mpaypass.com.cn/news/201910/04143412.html",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Alibaba Cloud Developer Community: from 2009 'de-IOE' to TPC-C number one",
+    "url": "https://developer.aliyun.com/article/722656",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "apps",
+  "region": "asia",
+  "readiness": {
+   "stage": "scale",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "Concentrates core financial ledgers in a self-developed distributed database, so its patching and supply-chain assurance matter for financial systems.",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "OceanBase",
+   "TPC-C",
+   "分布式关系数据库",
+   "去IOE"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "carbon-1-0-production-ready-c-successor-language",
+  "field": "sw",
+  "origin": "industry",
+  "status": "outlook",
+  "title": "Carbon 1.0: production-ready C++ successor language",
+  "research": {
+   "year": 2022,
+   "what": "Google engineers designed Carbon as an experimental successor to C++ that interoperates both ways with existing C++ code, so large codebases can migrate incrementally. Origin: Carbon language announced by Chandler Carruth (Google) at CppNorth, Toronto, July 2022"
+  },
+  "change": {
+   "year": 2029,
+   "what": "The public roadmap lists shipping a 1.0 language and an organisation to run it as a goal beyond 2028, after a 0.2 language in 2027-2028."
+  },
+  "confidence": "medium",
+  "note": "If delivered, it gives large C++ codebases a supported migration path to a newer language, but the roadmap calls these dates potential goals and they have already slipped.",
+  "refs": [
+   {
+    "label": "Carbon Language roadmap (official docs)",
+    "url": "https://docs.carbon-lang.dev/docs/project/roadmap.html",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Carbon (programming language) - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Carbon_(programming_language)",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "apps",
+  "region": "us",
+  "readiness": {
+   "stage": "research",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "Aims at easier memory safety for incrementally migrated C++ code, which would reduce memory-corruption vulnerabilities if adopted.",
+   "basis": "ai-compiled"
+  },
+  "forecast": {
+   "estimatedYear": 2029,
+   "estimatedOn": "2027-01-01",
+   "revisions": []
+  },
+  "evidence_terms": [
+   "Carbon",
+   "successor to C++",
+   "1.0 language",
+   "Potential goals beyond 2028"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "alphadev-rl-discovered-sorting-code-in-llvm-libc",
+  "field": "ai",
+  "origin": "industry",
+  "status": "landed",
+  "title": "AlphaDev: RL-discovered sorting code in LLVM libc++",
+  "research": {
+   "year": 2023,
+   "what": "A reinforcement-learning system built on AlphaZero plays a game over CPU assembly instructions to find shorter, faster routines for sorting small fixed-length inputs. Origin: Mankowitz et al., 'Faster sorting algorithms discovered using deep reinforcement learning', Nature, June 2023 (Google DeepMind, building on AlphaZero)"
+  },
+  "change": {
+   "year": 2023,
+   "what": "The AlphaDev sort 3, sort 4 and sort 5 routines were merged into the LLVM libc++ standard sort, the first AI-discovered algorithm added to that library. Its hashing routine also went into Abseil."
+  },
+  "confidence": "high",
+  "note": "This is an AI-discovered algorithm running inside widely used standard-library code. One secondary source says the patch merged in April 2022, so the exact merge date is not settled.",
+  "flags": {
+   "aiDriven": true
+  },
+  "refs": [
+   {
+    "label": "Nature: Faster sorting algorithms discovered using deep reinforcement learning",
+    "url": "https://www.nature.com/articles/s41586-023-06004-9",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Google DeepMind: AlphaDev discovers faster sorting algorithms",
+    "url": "https://deepmind.google/blog/alphadev-discovers-faster-sorting-algorithms/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Wikipedia: AlphaDev",
+    "url": "https://en.wikipedia.org/wiki/AlphaDev",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "methods",
+  "region": "uk",
+  "readiness": {
+   "stage": "scale",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "AI-generated low-level code in core libraries needs independent review and verification because it is a supply-chain trust point.",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "AlphaDev",
+   "LLVM",
+   "libc++",
+   "sorting"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "rebellions-atom-korean-npu-in-a-commercial-ai-cloud",
+  "field": "ai",
+  "origin": "industry",
+  "status": "landed",
+  "title": "Rebellions ATOM: Korean NPU in a commercial AI cloud",
+  "research": {
+   "year": 2020,
+   "what": "Rebellions, a Korean fabless start-up founded in 2020, designed the ATOM NPU, described as the only domestic NPU supporting Transformer language models and floating-point operations. Origin: Rebellions ATOM NPU, the company's second chip, developed after the firm was founded in 2020 (exact design-start date not stated in the sources)"
+  },
+  "change": {
+   "year": 2023,
+   "what": "KT Cloud launched a commercial cloud NPU infrastructure service on ATOM on 30 May 2023, the first data-centre service based on a domestic Korean AI chip; ATOM later entered mass production (first half of 2024)."
+  },
+  "confidence": "medium",
+  "note": "Marks the first real-world data-centre use of a domestic Korean AI accelerator, a step toward non-GPU inference infrastructure.",
+  "flags": {
+   "aiDriven": true
+  },
+  "refs": [
+   {
+    "label": "THE ELEC (KR): KT Cloud commercialises cloud NPU infrastructure",
+    "url": "https://www.thelec.kr/news/articleView.html?idxno=21759",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "AI Times (KR): KT Cloud cloud-based NPU infrastructure",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=152015",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "ZDNet Korea (KR): Rebellions speeds up next-gen chip production",
+    "url": "https://zdnet.co.kr/view/?no=20240821105745",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "methods",
+  "region": "asia",
+  "readiness": {
+   "stage": "commercial",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "Domestic accelerators diversify the AI hardware supply chain, and a public-sector-only NPU service has since obtained Korean cloud security certification (CSAP).",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "리벨리온",
+   "아톰",
+   "NPU",
+   "KT클라우드"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "reversible-logic-ai-inference-chip-vaire",
+  "field": "ai",
+  "origin": "industry",
+  "status": "outlook",
+  "title": "Reversible-logic AI inference chip (Vaire)",
+  "research": {
+   "year": 2025,
+   "what": "A 22 nm CMOS test chip showed net energy recovery using reversible logic with an on-chip resonator, a route to much lower-energy AI processors. Origin: Vaire Computing 'Ice River' 22 nm test chip, announced March 2025, building on a resonator design patented by Mike Frank in 2023"
+  },
+  "change": {
+   "year": 2028,
+   "what": "Vaire plans market-ready reversible chips, starting with parallel AI inference in power-limited data centres; published dates range from 2027 for a first partially reversible chip to around 2028 for market-ready parts."
+  },
+  "confidence": "medium",
+  "note": "If it works at scale, it would attack the energy limit on AI computing. Commercial viability at full-system scale is still unproven.",
+  "refs": [
+   {
+    "label": "The Reversibility Institute: Vaire moves to its second reversible chip",
+    "url": "https://reversibility.org/programming/news/vaire-second-chip-2026/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "IEEE Spectrum: Reversible Computing Escapes the Lab in 2025",
+    "url": "https://spectrum.ieee.org/reversible-computing",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "EE Times: Vaire Demos Energy Recovery With Reversible Computing Test Chip",
+    "url": "https://www.eetimes.com/vaire-demos-energy-recovery-with-reversible-computing-test-chip/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "methods",
+  "region": "uk",
+  "readiness": {
+   "stage": "pilot",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "A new chip architecture would need fresh hardware security review, but the external interface is meant to stay conventional.",
+   "basis": "ai-compiled"
+  },
+  "forecast": {
+   "estimatedYear": 2028,
+   "estimatedOn": "2027-01-01",
+   "revisions": []
+  },
+  "evidence_terms": [
+   "Vaire",
+   "reversible",
+   "AI inference",
+   "2028"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "india-national-quantum-mission-1-000-qubit-indigenous-computer",
+  "field": "quantum",
+  "origin": "government",
+  "status": "outlook",
+  "title": "India National Quantum Mission: 1,000-qubit indigenous computer",
+  "research": {
+   "year": 2023,
+   "what": "India's National Quantum Mission, approved in 2023 with an outlay of about ₹6,003 crore, funds four thematic hubs building superconducting, photonic and other quantum processors. Origin: National Quantum Mission (Department of Science and Technology, India), approved April 2023, running 2023-24 to 2030-31"
+  },
+  "change": {
+   "year": 2031,
+   "what": "The mission's staged targets are 20-50 physical qubits after 3 years, 50-100 after 5 years and 50-1,000 after 8 years. The programme lead expects roughly 1,000 qubits by about 2031."
+  },
+  "confidence": "medium",
+  "note": "It is a government-funded programme to give India an indigenous quantum computer of around 1,000 qubits by the end of the mission.",
+  "refs": [
+   {
+    "label": "PIB (Govt of India): National Quantum Mission: India's Quantum Leap",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025317521101.pdf",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "AEI: India's Quantum Leap (interview with NQM lead)",
+    "url": "https://aei.dempa.net/archives/34970",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "devices",
+  "region": "asia",
+  "readiness": {
+   "stage": "pilot",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "The mission pairs hardware goals with quantum-secure communication and post-quantum cryptography testbeds, so it also adds a new quantum-era threat source.",
+   "basis": "ai-compiled"
+  },
+  "forecast": {
+   "estimatedYear": 2031,
+   "estimatedOn": "2027-01-01",
+   "revisions": []
+  },
+  "evidence_terms": [
+   "National Quantum Mission",
+   "50-1000 physical qubits",
+   "1,000 qubits"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "etsi-en-303-645-consumer-iot-security-baseline",
+  "field": "cyber",
+  "origin": "government",
+  "status": "landed",
+  "title": "ETSI EN 303 645 consumer IoT security baseline",
+  "research": {
+   "year": 2018,
+   "what": "The UK government (DCMS with NCSC) drew up a Code of Practice for Consumer IoT Security, with 13 outcome-focused guidelines for makers of connected devices. Origin: UK DCMS/NCSC Code of Practice for Consumer IoT Security, March 2018 (developed with PETRAS input)"
+  },
+  "change": {
+   "year": 2019,
+   "what": "ETSI published TS 103 645 in February 2019 and EN 303 645 in June 2020, the first globally applicable consumer IoT security standard, later used by national schemes (e.g. Finland, Australia, India)."
+  },
+  "confidence": "medium",
+  "note": "A UK policy document became the international baseline for securing smart-home devices.",
+  "flags": {
+   "policy": true
+  },
+  "refs": [
+   {
+    "label": "GOV.UK: ETSI industry standard based on the Code of Practice",
+    "url": "https://gov.uk/government/publications/etsi-industry-standard-based-on-the-code-of-practice",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "CSA: Consumer IoT Device Cybersecurity Standards, Policies and Certification Schemes 2025",
+    "url": "https://csa-iot.org/wp-content/uploads/2025/06/Consumer-IoT-Device-Cybersecurity-Standards-Policies-and-Certification-Schemes-2025-_FINAL.pdf",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "PETRAS/UCL: The UK Code of Practice for Consumer IoT Security",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/10117734/7/Datta%20Burton_PETRAS_DCMS_UKCoPIoT_07%20April%202021%20(002).pdf",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "network",
+  "region": "uk",
+  "readiness": {
+   "stage": "scale",
+   "basis": "ai-estimate"
+  },
+  "evidence_terms": [
+   "ETSI EN 303 645",
+   "TS 103 645",
+   "Code of Practice",
+   "Consumer Internet of Things"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "ncsc-active-cyber-defence-services-uk",
+  "field": "cyber",
+  "origin": "government",
+  "status": "landed",
+  "title": "NCSC Active Cyber Defence services (UK)",
+  "research": {
+   "year": 2017,
+   "what": "The UK National Cyber Security Centre designed Active Cyber Defence, a set of automated national services aimed at blocking the bulk of commodity attacks. Origin: NCSC Active Cyber Defence (ACD) programme, launched 2017"
+  },
+  "change": {
+   "year": 2017,
+   "what": "ACD launched in 2017 with Mail Check, Web Check, Takedown and Protective DNS services offered free to UK public-sector bodies and later to wider groups such as schools."
+  },
+  "confidence": "medium",
+  "note": "One of the first state-run, automated, national-scale cyber defence service suites, later adopted as a model by other countries.",
+  "refs": [
+   {
+    "label": "NCSC: Active Cyber Defence, the 6th Year – summary",
+    "url": "https://www.ncsc.gov.uk/sites/default/files/documents/acd6-summary.pdf",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "NCSC Annual Review 2022: Active Cyber Defence",
+    "url": "https://www.ncsc.gov.uk/collection/annual-review-2022/resilience/active-cyber-defence",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Hexiosec: NCSC Web Check and Mail Check retired",
+    "url": "https://hexiosec.com/blog/ncsc-web-check-mail-check-what-to-do-next",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "network",
+  "region": "uk",
+  "readiness": {
+   "stage": "scale",
+   "basis": "ai-estimate"
+  },
+  "evidence_terms": [
+   "Active Cyber Defence",
+   "Protective DNS",
+   "Mail Check",
+   "Web Check"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "cheri-memory-safe-hardware-in-opentitan-cosmic-secure-enclaves",
+  "field": "cyber",
+  "origin": "academic",
+  "status": "outlook",
+  "title": "CHERI memory-safe hardware in OpenTitan/COSMIC secure enclaves",
+  "research": {
+   "year": 2010,
+   "what": "CHERI extends processor instruction sets with hardware capabilities (unforgeable bounded pointers) so that memory-safety bugs and software compartments are enforced in hardware. Origin: CHERI research at the University of Cambridge and SRI International from 2010, supported by DARPA; later CHERI-RISC-V, Arm Morello and Microsoft CHERIoT (open-sourced 2023)."
+  },
+  "change": {
+   "year": 2028,
+   "what": "The InnovateUK-backed COSMIC project (running to March 2028) aims to deliver an open-source, commercial-quality, 64-bit CHERI secure-enclave design, and OpenTitan's Earl Grey 2 roadmap targets a mature CHERI-capable root of trust in 2027 Q3, paving the way for products."
+  },
+  "confidence": "medium",
+  "note": "It would move hardware-enforced memory safety and compartmentalisation into the root-of-trust and secure-enclave chips used across servers and devices.",
+  "refs": [
+   {
+    "label": "lowRISC: COSMIC commercial-quality open-source CHERI secure enclave (InnovateUK)",
+    "url": "https://lowrisc.org/news/lowrisc-and-partners-to-deliver-commercial-quality-open-source-cheri-secure-enclave-with-innovateuk-support/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "OpenTitan Roadmap (Earl Grey 2, CHERI support)",
+    "url": "https://opentitan.org/roadmap/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "UKRI/Innovate UK Digital Security by Design final impact evaluation",
+    "url": "https://www.ukri.org/wp-content/uploads/2025/10/IUK-131025-2025-07-04_DSbD-Final-Impact-Evaluation-Report.pdf",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "network",
+  "region": "uk",
+  "readiness": {
+   "stage": "pilot",
+   "basis": "ai-estimate"
+  },
+  "forecast": {
+   "estimatedYear": 2028,
+   "estimatedOn": "2027-01-01",
+   "revisions": []
+  },
+  "evidence_terms": [
+   "COSMIC",
+   "CHERI",
+   "OpenTitan",
+   "Earl Grey 2"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "g-654-e-ultra-low-loss-fibre-on-trunk-routes",
+  "field": "comms",
+  "origin": "industry",
+  "status": "landed",
+  "title": "G.654.E ultra-low-loss fibre on trunk routes",
+  "research": {
+   "year": 2010,
+   "what": "YOFC began developing ultra-low-loss, large-effective-area single-mode fibre, later standardised as ITU G.654.E, to carry 400G+ signals over very long spans. Origin: YOFC (长飞) R&D programme from 2010 on ultra-low-loss large-effective-area fibre; launched globally at OFC 2015; G.654.E standard agreed 2016; national science and technology award 2017"
+  },
+  "change": {
+   "year": 2019,
+   "what": "China Telecom's Shanghai–Jinhua–Heyuan–Guangzhou trunk (about 1,970 km) was built as a pilot-commercial, all-G.654.E route, and China Unicom began G.654.E trunk procurement the same year."
+  },
+  "confidence": "medium",
+  "note": "It was the first large-scale operator use of this fibre on a terrestrial trunk, and it enabled single-wavelength 400G long-haul trials on live routes.",
+  "refs": [
+   {
+    "label": "长飞 (YOFC): G.654.E development timeline and 2019 trunk win",
+    "url": "https://sh.yofc.com/view/3730.html",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "通信世界网: G.654.E fibre technology application report",
+    "url": "https://www.cww.net.cn/article?id=600566",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "OFweek光通讯网: G.654.E growth and China Telecom 2019–2021 pilot project",
+    "url": "https://fiber.ofweek.com/2022-04/ART-8410-2100-30557810.html",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "internet",
+  "region": "asia",
+  "readiness": {
+   "stage": "commercial",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "Higher-capacity long-haul links concentrate more traffic on fewer fibres, which raises the impact of physical tapping or cuts.",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "G.654.E",
+   "长飞",
+   "上海金华河源广州",
+   "400G"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "wi-fi-8-ieee-802-11bn-ultra-high-reliability",
+  "field": "comms",
+  "origin": "industry",
+  "status": "outlook",
+  "title": "Wi-Fi 8 (IEEE 802.11bn Ultra High Reliability)",
+  "research": {
+   "year": 2021,
+   "what": "The IEEE 802.11 group set up work on a Wi-Fi amendment aimed at reliability, latency and multi-access-point coordination rather than peak speed. Origin: IEEE 802.11bn (UHR) task group, formed 2021"
+  },
+  "change": {
+   "year": 2028,
+   "what": "The task group projects final IEEE approval of 802.11bn in May 2028, with wider certified Wi-Fi 8 rollout after that; pre-standard routers already take pre-orders."
+  },
+  "confidence": "medium",
+  "note": "Wi-Fi 8 targets deterministic, low-latency links for industrial and robotics uses. Pre-standard products exist, so the 2028 milestone is the ratified standard and certified mass-market hardware.",
+  "refs": [
+   {
+    "label": "Wikipedia: IEEE 802.11bn",
+    "url": "https://en.wikipedia.org/wiki/IEEE_802.11bn",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Linkspeed: Wi-Fi 8 (802.11bn) Explained – 2028 timeline",
+    "url": "https://www.linkspeed.co.uk/home-network/wifi-8-explained.php",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "internet",
+  "region": "global",
+  "readiness": {
+   "stage": "pilot",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": true,
+   "note": "Denser multi-access-point coordination and industrial use expand the wireless attack surface, so network operators need strong authentication and segmentation.",
+   "basis": "ai-compiled"
+  },
+  "forecast": {
+   "estimatedYear": 2028,
+   "estimatedOn": "2027-01-01",
+   "revisions": []
+  },
+  "evidence_terms": [
+   "802.11bn",
+   "Ultra High Reliability",
+   "Wi-Fi 8"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "enzymatic-pet-recycling-demo-plant-carbios",
+  "field": "materials",
+  "origin": "industry",
+  "status": "landed",
+  "title": "Enzymatic PET recycling demo plant (Carbios)",
+  "research": {
+   "year": 2018,
+   "what": "Carbios scaled up a lab process in which an engineered enzyme depolymerises PET plastic and polyester fibres back into monomers that can make new virgin-quality plastic. Origin: Carbios enzymatic PET depolymerisation process, lab scale-up from 2018 (Chemistry World interview); the underlying enzyme work was with the Toulouse Biotechnology Institute, which I am citing from memory"
+  },
+  "change": {
+   "year": 2021,
+   "what": "Carbios started up an industrial demonstration plant in Clermont-Ferrand in 2021, processing real PET waste in a 20 m3 reactor."
+  },
+  "confidence": "medium",
+  "note": "This was the first industrial-scale test of enzyme-based recycling of PET into virgin-grade monomers, a materials circularity route.",
+  "refs": [
+   {
+    "label": "Carbios: Industrial demonstration plant (operational since 2021)",
+    "url": "https://www.carbios.com/en/pet-biorecycling-technology/demonstration-plant/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Chemistry World: Recycling plastic with enzymes",
+    "url": "https://www.chemistryworld.com/news/recycling-plastic-with-enzymes/4017604.article",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Plastics Engineering: Enzymatic bio-recycling, how close are we to industrial scale?",
+    "url": "https://www.plasticsengineering.org/2025/07/enzymatic-bio-recycling-how-close-are-we-to-industrial-scale-008887/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "polymers",
+  "region": "europe",
+  "readiness": {
+   "stage": "pilot",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "It has little direct cyber relevance beyond normal industrial control systems in a process plant.",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "Carbios",
+   "demonstration plant",
+   "enzymatic recycling",
+   "PET"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "sublime-systems-electrochemical-cement",
+  "field": "materials",
+  "origin": "academic",
+  "status": "landed",
+  "title": "Sublime Systems electrochemical cement",
+  "research": {
+   "year": 2019,
+   "what": "Cement is made electrochemically at ambient temperature from calcium-silicate rock in place of limestone in a kiln, so it avoids fuel and process CO2. Origin: MIT electrochemical cement research (Chiang and Ellis group), later ARPA-E supported; the year 2019 is approximate and is not stated in the retrieved sources"
+  },
+  "change": {
+   "year": 2024,
+   "what": "In May 2024 the company made its first commercial concrete pour, using about 2.5 tons of its cement in the One Boston Wharf Road building in Boston."
+  },
+  "confidence": "medium",
+  "note": "This is the first real construction use of cement made by electrolysis, not by kiln. It is still small scale and the Holyoke commercial plant is delayed.",
+  "refs": [
+   {
+    "label": "MIT Technology Review: 2024 Climate Tech Companies to Watch, Sublime Systems",
+    "url": "https://www.technologyreview.com/2024/10/01/1104396/2024-climate-tech-companies-sublime-systems-low-emissions-cement/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Canary Media: Sublime Systems' low-carbon cement goes commercial",
+    "url": "https://www.canarymedia.com/articles/clean-industry/sublime-systems-low-carbon-cement-goes-commercial",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "polymers",
+  "region": "us",
+  "readiness": {
+   "stage": "commercial",
+   "basis": "ai-estimate"
+  },
+  "evidence_terms": [
+   "Sublime Systems",
+   "electrochemical",
+   "One Boston Wharf",
+   "Holyoke"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "diamond-power-semiconductors-okuma-mass-production",
+  "field": "materials",
+  "origin": "academic",
+  "status": "outlook",
+  "title": "Diamond power semiconductors: Okuma (大熊) mass production",
+  "research": {
+   "year": 2021,
+   "what": "Researchers at Hokkaido University and AIST developed diamond semiconductor technology, including larger-diameter substrates, for power devices that withstand radiation and high temperatures. Origin: Research at Hokkaido University and AIST; the start-up Okuma Diamond Device (大熊ダイヤモンドデバイス) was founded in 2022 to commercialise it. Secondary sources date the large-diameter substrate breakthrough to 2021."
+  },
+  "change": {
+   "year": 2028,
+   "what": "Okuma Diamond Device completed a dedicated factory in Okuma, Fukushima, in May 2026, and targets full mass production in fiscal 2028. The first uses are decommissioning and radiation-resistant applications."
+  },
+  "confidence": "medium",
+  "note": "This would be among the first commercial diamond power devices. Secondary sources say EV-class volume production is a 2030s prospect.",
+  "refs": [
+   {
+    "label": "SEMI VISTA: diamond semiconductors and commercialisation (ダイヤモンド半導体とは)",
+    "url": "https://tmt-blog.jp/articles/diamond-semiconductor",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "mofmof-investor: when will diamond semiconductors be practical? (ダイヤモンド半導体の実用化はいつ?)",
+    "url": "https://mofmof-investor.com/diamond-semiconductor-practical-use",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "BP Platinum: diamond semiconductors nearing practical use",
+    "url": "https://bp-platinum.com/platinum/view/files/bpntogo/column/possiblity/0019/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "polymers",
+  "region": "asia",
+  "readiness": {
+   "stage": "commercial",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "No direct cyber implications. It is a device material, and the risk is mainly supply-chain provenance.",
+   "basis": "ai-compiled"
+  },
+  "forecast": {
+   "estimatedYear": 2028,
+   "estimatedOn": "2027-01-01",
+   "revisions": []
+  },
+  "evidence_terms": [
+   "大熊ダイヤモンドデバイス",
+   "2028年度",
+   "ダイヤモンド半導体",
+   "福島"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "change-6-first-sample-return-from-the-moons-far-side",
+  "field": "space",
+  "origin": "government",
+  "status": "landed",
+  "title": "Chang'e-6: first sample return from the Moon's far side",
+  "research": {
+   "year": 2016,
+   "what": "China built a backup of the Chang'e-5 sampler and adapted it with new drilling and surface-scoop sampling and a relay satellite for far-side work. Origin: Chang'e-5 backup-probe hardware, built 2016–2017 per CAST (China Academy of Space Technology), re-planned for a far-side sample-return mission"
+  },
+  "change": {
+   "year": 2024,
+   "what": "Chang'e-6 landed in the South Pole–Aitken Basin on 2 June 2024 and returned about 1,935 g of far-side samples to Inner Mongolia on 25 June 2024."
+  },
+  "confidence": "high",
+  "note": "The first far-side lunar samples ever returned; they produced early data on far-side volcanism.",
+  "refs": [
+   {
+    "label": "CCTV via Tencent News: Chang'e-6 mission completed (Chinese)",
+    "url": "https://news.qq.com/rain/a/20240625A04W7E00",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "China Academy of Space Technology (CAST): Chang'e-6 returns far-side samples (Chinese)",
+    "url": "https://www.cast.cn/3g/news/8105",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "CAS: Chang'e-6 in 2024 year-end science review (Chinese)",
+    "url": "https://www.cas.cn/zt/kjzt/2024kjpd/kjgj/202412/t20241225_5043404.shtml",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "launch",
+  "region": "asia",
+  "readiness": {
+   "stage": "pilot",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "Deep-space relay links (Queqiao-2) depend on secure command and telemetry channels, though this source set does not discuss security.",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "嫦娥六号",
+   "月球背面",
+   "南极-艾特肯盆地",
+   "采样返回"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "dragonfly-first-aircraft-to-fly-on-titan",
+  "field": "space",
+  "origin": "government",
+  "status": "outlook",
+  "title": "Dragonfly: first aircraft to fly on Titan",
+  "research": {
+   "year": 2007,
+   "what": "Studies of mobile aerial exploration of Saturn's moon Titan matured into a nuclear-powered, multi-rotor rotorcraft lander concept. Origin: 2007 Titan Explorer Flagship study, followed by the NASA New Frontiers 4 selection of Dragonfly in June 2019"
+  },
+  "change": {
+   "year": 2034,
+   "what": "NASA's Dragonfly is planned to launch on a Falcon Heavy in July 2028 and reach Titan in late 2034, where it would become the first aircraft to fly there."
+  },
+  "confidence": "high",
+  "note": "It would be the first powered flight by a science rotorcraft in the dense atmosphere of another moon, and the first mobile laboratory there.",
+  "refs": [
+   {
+    "label": "Johns Hopkins APL: Dragonfly confirmed for 2028 launch",
+    "url": "https://www.jhuapl.edu/news/news-releases/240417-nasa-confirms-apl-led-dragonfly-mission-to-saturn-moon-titan",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Space.com: Falcon Heavy to launch Dragonfly in July 2028",
+    "url": "https://www.space.com/space-exploration/missions/spacex-falcon-heavy-rocket-will-launch-nasas-epic-dragonfly-mission-to-saturns-huge-moon-titan-in-2028",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "launch",
+  "region": "us",
+  "readiness": {
+   "stage": "pilot",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "Deep-space autonomy and long-latency command links would need strong command authentication, but the mission itself adds no new terrestrial attack surface.",
+   "basis": "ai-compiled"
+  },
+  "forecast": {
+   "estimatedYear": 2034,
+   "estimatedOn": "2027-01-01",
+   "revisions": []
+  },
+  "evidence_terms": [
+   "Dragonfly",
+   "Titan",
+   "July 2028",
+   "Falcon Heavy"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "international-lunar-research-station-basic-model",
+  "field": "space",
+  "origin": "government",
+  "status": "outlook",
+  "title": "International Lunar Research Station basic model (国际月球科研站基本型)",
+  "research": {
+   "year": 2019,
+   "what": "A south-pole lunar research station with energy, command, communication and lunar-surface transport systems, built in stages from the Chang'e lunar missions. Origin: Chang'e-6/7/8 missions approved in 2019 (per Chinese Wikipedia); CNSA staging plan for ILRS published in April 2024"
+  },
+  "change": {
+   "year": 2035,
+   "what": "The basic model of the station, centred on the lunar south pole with research operations within about 100 km, is planned for around 2035."
+  },
+  "confidence": "medium",
+  "note": "Chinese Wikipedia says Chang'e-8, the planned ISRU test, was cancelled in 2026 when the lunar programmes merged. The 2035 target comes from 2024 official statements and may have changed.",
+  "refs": [
+   {
+    "label": "新华网: 四年三“嫦娥” 国际月球科研站基本型预计2035年前建成",
+    "url": "http://www.news.cn/politics/20240425/0e5a4c74b7524a249ff2bdc2ec2261d9/c.html",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "中国网: 国际月球科研站基本型预计2035年前后建成",
+    "url": "http://news.china.com.cn/2024-09/26/content_117450427.shtml",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "launch",
+  "region": "asia",
+  "readiness": {
+   "stage": "pilot",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "A lunar station with a central command and information system adds a remote, multi-party infrastructure to secure.",
+   "basis": "ai-compiled"
+  },
+  "forecast": {
+   "estimatedYear": 2035,
+   "estimatedOn": "2027-01-01",
+   "revisions": []
+  },
+  "evidence_terms": [
+   "国际月球科研站",
+   "基本型",
+   "2035年",
+   "月球南极"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "reliable-robotics-faa-certified-autonomous-cargo-caravan",
+  "field": "robotics",
+  "origin": "industry",
+  "status": "outlook",
+  "title": "Reliable Robotics: FAA-certified autonomous cargo Caravan",
+  "research": {
+   "year": 2019,
+   "what": "A remote-supervised autopilot system that can fly a cargo aeroplane gate to gate with no pilot on board. Origin: Reliable Robotics first fully autonomous flight of a Cessna 172 in 2019, followed by an uncrewed Cessna 208B Caravan flight in November 2023."
+  },
+  "change": {
+   "year": 2028,
+   "what": "The FAA is expected to certify the Reliable Autonomy System on the Cessna 208B Caravan, with the company targeting 2028 for type certification and unmanned cargo operations to follow."
+  },
+  "confidence": "medium",
+  "note": "This would be the first FAA-certified autonomous flight system on an existing airframe under existing rules, but the timelines are the CEO's own estimates and not FAA commitments.",
+  "refs": [
+   {
+    "label": "Scientific American: Self-flying cargo planes are coming",
+    "url": "https://www.scientificamerican.com/article/self-flying-cargo-planes-are-coming/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "DroneXL: Reliable Robotics Air Force deal and FAA-approved autonomous testing",
+    "url": "https://dronexl.co/2025/10/15/reliable-robotics-air-force-faa-autonomous-aircraft-testing/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "industrial",
+  "region": "us",
+  "readiness": {
+   "stage": "commercial",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": true,
+   "note": "Remote pilot links and autonomy software for uncrewed aircraft create a new safety-critical target for spoofing, jamming and intrusion.",
+   "basis": "ai-compiled"
+  },
+  "forecast": {
+   "estimatedYear": 2028,
+   "estimatedOn": "2027-01-01",
+   "revisions": []
+  },
+  "evidence_terms": [
+   "Reliable Robotics",
+   "Caravan",
+   "FAA",
+   "certification"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "typbar-tcv-first-who-prequalified-typhoid-conjugate-vaccine",
+  "field": "life",
+  "origin": "industry",
+  "status": "landed",
+  "title": "Typbar-TCV: first WHO-prequalified typhoid conjugate vaccine",
+  "research": {
+   "year": 2013,
+   "what": "Bharat Biotech developed a typhoid conjugate vaccine that links Vi polysaccharide to tetanus toxoid, for use in infants from 6 months old. Origin: Bharat Biotech (Hyderabad, India) Typbar-TCV Vi-polysaccharide–tetanus toxoid conjugate; the year 2013 is the Indian licensure date from my own knowledge and is not in the cited sources."
+  },
+  "change": {
+   "year": 2017,
+   "what": "WHO prequalified Typbar-TCV at the end of December 2017 as the first typhoid conjugate vaccine. This opened the way to WHO's 2018 policy on routine typhoid vaccination and to Gavi funding."
+  },
+  "confidence": "medium",
+  "note": "It is an Indian-made vaccine that helped change global typhoid control, notably in places where antibiotic resistance is rising.",
+  "refs": [
+   {
+    "label": "Drishti IAS (Hindi): Typbar typhoid vaccine",
+    "url": "https://www.drishtiias.com/hindi/daily-updates/prelims-facts/typbar-typhoid-vaccine",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Contagion Live (English): first typhoid conjugate vaccine prequalified by WHO",
+    "url": "https://www.contagionlive.com/view/first-conjugate-vaccine-for-typhoid-prequalified-by-who",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "medRxiv (English): typhoid conjugate vaccine campaign in Navi Mumbai",
+    "url": "https://www.medrxiv.org/content/10.1101/2022.10.26.22281529.full.pdf",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "medicines",
+  "region": "asia",
+  "readiness": {
+   "stage": "scale",
+   "basis": "ai-estimate"
+  },
+  "evidence_terms": [
+   "टाईपबार",
+   "भारत बायोटेक",
+   "WHO प्रीक्वालिफिकेशन",
+   "Typbar-TCV"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "truenat-chip-based-battery-powered-tb-molecular-test",
+  "field": "life",
+  "origin": "industry",
+  "status": "landed",
+  "title": "Truenat: chip-based battery-powered TB molecular test",
+  "research": {
+   "year": 2013,
+   "what": "Molbio Diagnostics built a portable, battery-powered real-time PCR platform that runs disposable micro-PCR chips to detect TB and rifampicin resistance. The company dates the underlying technology to 2013. Origin: Molbio Diagnostics (Goa, India) real-time micro-PCR chip technology, dated to 2013 by the company (per MedTech Spectrum)"
+  },
+  "change": {
+   "year": 2020,
+   "what": "WHO endorsed three Truenat assays as initial TB tests in 2020. India's national TB programme had deployed nearly 2,000 machines at district and sub-district level by the end of 2021."
+  },
+  "confidence": "medium",
+  "note": "It moved molecular TB testing out of central labs into primary health centres, and it was developed and made in India.",
+  "refs": [
+   {
+    "label": "MedTech Spectrum (English): Truenat and two other diagnostics that reached scale",
+    "url": "https://medtechspectrum.com/analysis/49/26284/three-diagnostics-built-for-low-resource-settings-that-actually-reached-scale.html",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Frontiers in Public Health via PMC (English): Truenat MTB-RIF testing across sites under India's NTEP",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10598606/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "PLOS ONE via PMC (English): cost-effectiveness of Truenat in India's public sector (2019)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6605662/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "medicines",
+  "region": "asia",
+  "readiness": {
+   "stage": "scale",
+   "basis": "ai-estimate"
+  },
+  "evidence_terms": [
+   "Truenat",
+   "Molbio Diagnostics",
+   "chip-based",
+   "rifampicin"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "r21-matrix-m-high-efficacy-malaria-vaccine-rolled-out-in-africa",
+  "field": "life",
+  "origin": "academic",
+  "status": "landed",
+  "title": "R21/Matrix-M: high-efficacy malaria vaccine rolled out in Africa",
+  "research": {
+   "year": 2017,
+   "what": "Oxford's Jenner Institute developed the R21 malaria antigen, paired with Novavax's Matrix-M adjuvant, after about 30 years of malaria vaccine research. Origin: Jenner Institute (University of Oxford) R21 circumsporozoite-protein vaccine with Matrix-M adjuvant; Serum Institute of India partnership from 2017 (Oxford press release)"
+  },
+  "change": {
+   "year": 2024,
+   "what": "Serum Institute of India shipped the first doses to Africa in May 2024, and Côte d'Ivoire began routine vaccination with R21 on 15 July 2024."
+  },
+  "confidence": "medium",
+  "note": "It is a low-cost malaria vaccine made at a scale of up to 100 million doses a year, and it widens supply beyond RTS,S.",
+  "refs": [
+   {
+    "label": "University of Oxford: Côte d'Ivoire first nation to deploy R21/Matrix-M",
+    "url": "https://www.ox.ac.uk/news/2024-07-15-c-te-d-ivoire-makes-history-first-nation-deploy-r21matrix-m-malaria-vaccine",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Novavax: first doses of R21/Matrix-M shipped to Africa",
+    "url": "https://ir.novavax.com/press-releases/First-Doses-of-R21-Matrix-M-TM-Malaria-Vaccine-Shipped-to-Africa",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Al Jazeera: malaria vaccine drive in West Africa",
+    "url": "https://www.aljazeera.com/news/2024/7/20/how-is-new-malaria-vaccine-drive-working-in-west-africa",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "medicines",
+  "region": "uk",
+  "readiness": {
+   "stage": "scale",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "Minimal direct cyber relevance; cold-chain and logistics data are the only systems involved.",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "R21/Matrix-M",
+   "Serum Institute of India",
+   "Jenner Institute",
+   "malaria vaccine"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "hb4-drought-tolerant-wheat-argentina",
+  "field": "life",
+  "origin": "academic",
+  "status": "landed",
+  "title": "HB4 drought-tolerant wheat (Argentina)",
+  "research": {
+   "year": 2005,
+   "what": "Researchers at CONICET and the Universidad Nacional del Litoral found a sunflower gene (HaHB4) that confers drought tolerance and transferred it into wheat. Origin: Raquel Chan's team at the Instituto de Agrobiotecnología del Litoral (CONICET–UNL), who discovered the sunflower HaHB4 gene; the year 2005 is approximate, from memory, and not stated in the sources."
+  },
+  "change": {
+   "year": 2022,
+   "what": "In May 2022 Argentina's agriculture ministry approved sowing and sale of HB4 wheat seed through INDEAR, a CONICET–Bioceres venture. The US approved unrestricted cultivation in 2024."
+  },
+  "confidence": "medium",
+  "note": "It was the first regulatory approval of a drought-tolerance trait in wheat, and it came from an Argentine public-sector lab working with a local company.",
+  "refs": [
+   {
+    "label": "Infobae: El Gobierno aprobó la siembra del trigo transgénico HB4 resistente a sequía",
+    "url": "https://www.infobae.com/economia/campo/2022/05/12/el-gobierno-aprobo-la-siembra-del-trigo-transgenico-hb4-resistente-a-sequia/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "CONICET: Hito: Estados Unidos aprobó el cultivo del trigo tolerante a la sequía",
+    "url": "https://www.conicet.gov.ar/hito-estados-unidos-aprobo-el-cultivo-del-trigo-tolerante-a-la-sequia-desarrollado-por-especialistas-del-conicet/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "medicines",
+  "region": "other",
+  "readiness": {
+   "stage": "scale",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "No direct cyber implications; the main security-related concern is biosecurity and traceability of genetically modified seed.",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "HB4",
+   "Raquel Chan",
+   "Bioceres",
+   "INDEAR",
+   "HaHB4"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "covifenz-first-plant-based-virus-like-particle-vaccine-approved-canada",
+  "field": "life",
+  "origin": "industry",
+  "status": "landed",
+  "title": "Covifenz: first plant-based virus-like-particle vaccine approved (Canada)",
+  "research": {
+   "year": 2009,
+   "what": "Medicago developed a platform that grows virus-like particles in carrier plants as vaccine antigens. The year 2009 is approximate, from memory, and not stated in the sources. Origin: Medicago's proprietary plant-based virus-like-particle (CoVLP) technology, developed in Quebec City; the start year is approximate."
+  },
+  "change": {
+   "year": 2022,
+   "what": "Health Canada approved Covifenz on 24 February 2022 for adults aged 18 to 64. It was the first authorised vaccine developed in Canada and the first to use plant-based virus-like particles."
+  },
+  "confidence": "medium",
+  "note": "It was the first regulatory approval of a plant-made VLP vaccine for humans, and it gave an alternative to mRNA and viral-vector vaccines.",
+  "refs": [
+   {
+    "label": "Contagion Live: With Two Firsts, Health Canada Approves Medicago's Covifenz",
+    "url": "https://www.contagionlive.com/view/with-two-firsts-health-canada-approves-covifenz-covid-19-vaccine",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "GSK: Medicago and GSK announce the approval by Health Canada of COVIFENZ",
+    "url": "https://www.gsk.com/en-gb/media/press-releases/medicago-and-gsk-announce-the-approval-by-health-canada-of-covifenz/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "medicines",
+  "region": "other",
+  "readiness": {
+   "stage": "commercial",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "No direct cyber implications.",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "COVIFENZ",
+   "Medicago",
+   "plant-based",
+   "Health Canada",
+   "virus-like particles"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "first-fully-synthetic-human-chromosome-synhg",
+  "field": "life",
+  "origin": "academic",
+  "status": "outlook",
+  "title": "First fully synthetic human chromosome (SynHG)",
+  "research": {
+   "year": 2025,
+   "what": "Building tools to write a human chromosome, about 2% of human DNA, from scratch and testing it in cultured human cells. Origin: Synthetic Human Genome Project (SynHG), a five-year project launched in 2025 with £10m from Wellcome and led by Jason Chin. It involves Cambridge/MRC LMB, Oxford, Imperial, Manchester and Kent."
+  },
+  "change": {
+   "year": 2033,
+   "what": "The team aims to build a full synthetic human chromosome within 5 to 10 years of the 2025 launch. This is a laboratory milestone, not yet a therapy or product, and a full synthetic genome is expected to take decades."
+  },
+  "confidence": "low",
+  "note": "It would be proof of concept for writing large genomes, which could later support designer cell therapies. The date is the midpoint of a stated 5–10 year aim.",
+  "refs": [
+   {
+    "label": "Wellcome: Researchers take first steps to creating synthetic human genomes",
+    "url": "https://wellcome.org/insights/articles/researchers-take-first-steps-creating-synthetic-human-genomes",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Chemistry World: Wellcome backs 'moonshot' project to recreate human genome in the lab",
+    "url": "https://www.chemistryworld.com/news/wellcome-backing-gets-project-to-recreate-human-genome-from-scratch-off-the-ground/4021806.article",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "medicines",
+  "region": "uk",
+  "readiness": {
+   "stage": "research",
+   "basis": "ai-estimate"
+  },
+  "forecast": {
+   "estimatedYear": 2033,
+   "estimatedOn": "2027-01-01",
+   "revisions": []
+  },
+  "evidence_terms": [
+   "SynHG",
+   "Synthetic Human Genome Project",
+   "Wellcome",
+   "synthetic human chromosome"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "compute-power-coordination-ai-scheduling-of-data-centres-with-green-po",
+  "field": "energy",
+  "origin": "government",
+  "status": "outlook",
+  "title": "Compute–power coordination: AI scheduling of data centres with green power (China)",
+  "research": {
+   "year": 2023,
+   "what": "Co-scheduling AI computing load with wind and solar generation so that compute demand follows green power, for example by shifting non-real-time tasks to periods of surplus. Origin: 2023 NDRC and four other departments' implementation opinion on the 'East Data, West Computing' project, which first set out a compute–power coordination mechanism; the April/May 2026 four-ministry action plan on two-way AI–energy empowerment then made it a national target."
+  },
+  "change": {
+   "year": 2030,
+   "what": "By 2030 the plan targets world-leading clean-energy supply for AI computing facilities and energy-sector AI, with new data centres at national hubs reaching over 80% green power by 2027; an industry white paper expects 'compute as electricity' intelligent dispatch after 2031."
+  },
+  "confidence": "low",
+  "note": "It pairs grid-side AI dispatch with flexible AI data-centre load under a national plan. The 2030 and 2031+ dates come from the plan and a non-official industry white paper, and reporting on the plan's detailed targets varies.",
+  "desnz": "demand",
+  "flags": {
+   "aiDriven": true
+  },
+  "refs": [
+   {
+    "label": "21经济网：算电深度协同时代启幕，中国AI竞争力实现“超级跳跃”",
+    "url": "https://www.21jingji.com/article/20260509/herald/f872b951ffd5d7ecf5b98cfe9e120406.html",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "天天基金网：四部门印发行动方案：算电协同 增强绿色算力供给水平",
+    "url": "https://fund.eastmoney.com/a/202605103732463692.html",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "国家能源局：谭洪江：从两方面持续深化算电协同",
+    "url": "https://www.nea.gov.cn/20261030/417c3369620343cc9584ce66621619ed/c.html",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "算电协同技术白皮书（第九届未来网络发展大会组委会，2025年8月）",
+    "url": "https://www.gfnds.com/uploads/20250818/63c414d3d2082ded22487edace5ca3ed.pdf",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "grids",
+  "region": "asia",
+  "readiness": {
+   "stage": "commercial",
+   "basis": "ai-estimate"
+  },
+  "gb": {
+   "status": "not-yet",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": true,
+   "note": "Linking data-centre scheduling systems to grid dispatch and power markets adds cross-domain control interfaces that attackers could target.",
+   "basis": "ai-compiled"
+  },
+  "forecast": {
+   "estimatedYear": 2030,
+   "estimatedOn": "2027-01-01",
+   "revisions": []
+  },
+  "evidence_terms": [
+   "算电协同",
+   "人工智能与能源双向赋能",
+   "绿电直连",
+   "算力即电力"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "autonomous-start-stop-and-ai-oandm-robots-for-nuclear-plants",
+  "field": "energy",
+  "origin": "government",
+  "status": "outlook",
+  "title": "Autonomous start-stop and AI O&M robots for nuclear plants",
+  "research": {
+   "year": 2023,
+   "what": "China's energy regulator set a 2023 course for digitalising nuclear plants and applying AI across their design, construction and operation. A later academic strategy paper sets out an intelligent nuclear plant architecture for 2035. Origin: 2023 National Energy Administration guidance on nuclear power digital transformation (关于推进核电数字化转型发展的指导意见), followed by the 2035 intelligent-nuclear-plant architecture paper by Ye Qizhen et al."
+  },
+  "change": {
+   "year": 2035,
+   "what": "AI-assisted nuclear units would gain automatic start-up and shutdown with human-machine collaboration, plus special-purpose O&M robots, as part of an intelligent nuclear plant control platform."
+  },
+  "confidence": "low",
+  "note": "It is a published policy and strategy programme, but the 2035 date comes from the paper's framing rather than a commissioning schedule. The 2030 standards target is the nearer milestone.",
+  "desnz": "asset",
+  "refs": [
+   {
+    "label": "数智赋能：面向2035智能核电构架建设与发展战略 (CAST journals, PDF)",
+    "url": "https://castjournals.cast.org.cn/joweb/kjdb/CN/PDF/1284897478155670009",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "两部门：到2027年推动五个以上专业大模型…… (财联社)",
+    "url": "https://www.cls.cn/detail/2138177",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "grids",
+  "region": "asia",
+  "tags": [
+   "nuclear"
+  ],
+  "readiness": {
+   "stage": "research",
+   "basis": "ai-estimate"
+  },
+  "gb": {
+   "status": "not-yet",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": true,
+   "note": "Autonomous control of reactor start-up and shutdown would put AI-enabled control software and robot fleets inside safety-critical nuclear systems, which are high-value attack targets.",
+   "basis": "ai-compiled"
+  },
+  "forecast": {
+   "estimatedYear": 2035,
+   "estimatedOn": "2027-01-01",
+   "revisions": []
+  },
+  "evidence_terms": [
+   "智能核电",
+   "自动启停",
+   "核工业特种运维机器人"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "enedis-cartoline-bt-ai-predicts-low-voltage-faults",
+  "field": "energy",
+  "origin": "industry",
+  "status": "landed",
+  "title": "Enedis CartoLine BT: AI predicts low-voltage faults",
+  "research": {
+   "year": 2018,
+   "what": "Enedis R&D built an AI tool that reads power-quality data from Linky smart meters (outages, overvoltages) to flag likely faults on the low-voltage network. Origin: Enedis in-house R&D, CartoLine, run on the PSCC platform for Linky data; the Enedis document links it to its 2018 innovation work (year uncertain)"
+  },
+  "change": {
+   "year": 2023,
+   "what": "Enedis field teams use CartoLine BT for predictive maintenance on the public low-voltage network. Over 95% of the anomalies it flagged proved real, and it won an ISGAN Award in 2023."
+  },
+  "confidence": "low",
+  "note": "It turns smart-meter data into maintenance recommendations before customers lose supply. A medium-voltage version, CartoLine HTA, followed.",
+  "desnz": "asset",
+  "flags": {
+   "aiDriven": true
+  },
+  "refs": [
+   {
+    "label": "Enedis press release: ISGAN Award 2023 for CartoLine BT",
+    "url": "https://www.enedis.fr/presse/intelligence-artificielle-enedis-remporte-un-prix-international-lisgan-award-2023-pour-son",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Alpiq: Optimiser les réseaux électriques grâce à l'intelligence artificielle",
+    "url": "https://particuliers.alpiq.fr/guide-energie/economie-energie/ia-optimiser-reseaux-electriques",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "grids",
+  "region": "europe",
+  "readiness": {
+   "stage": "commercial",
+   "basis": "ai-estimate"
+  },
+  "gb": {
+   "status": "not-yet",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": true,
+   "note": "It relies on data streams from smart meters and a central AI platform, which adds more connected data sources to protect.",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "CartoLine BT",
+   "maintenance prédictive",
+   "Linky",
+   "réseau basse tension"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "ia-eco-pilot-ai-predictive-control-of-public-buildings",
+  "field": "energy",
+  "origin": "industry",
+  "status": "outlook",
+  "title": "IA Eco-Pilot: AI predictive control of public buildings",
+  "research": {
+   "year": 2024,
+   "what": "A French consortium is developing AI that automates building energy monitoring and then predictive control of HVAC, including electrical flexibility that shifts demand when the grid is tight. Origin: IA Eco-Pilot demonstrator (advizeo, Métropole du Grand Paris, Tilt), selected in 2024 under the France 2030 call for frugal-AI demonstrators in the territories"
+  },
+  "change": {
+   "year": 2030,
+   "what": "Predictive AI control is planned to move from trials in about six local authorities and a dozen buildings to support tertiary-sector energy targets for 2030, with flexibility offers. Advizeo's own page targets equipping half of French buildings over 1,000 m² by 2030."
+  },
+  "confidence": "low",
+  "note": "It is a published France 2030 programme for AI-driven efficiency and demand flexibility in tertiary buildings. Evidence of the 2028–2037 scale-up is thin because the stated milestone is 2030, and some pilots may start before 2028.",
+  "desnz": "demand",
+  "flags": {
+   "aiDriven": true
+  },
+  "refs": [
+   {
+    "label": "advizeo – Le projet IA Eco-Pilot (press page)",
+    "url": "https://www.advizeo.io/articles-de-presse/advizeo-la-metropole-du-grand-paris-et-tilt-selectionnes-pour-creer-un-demonstrateur-dia-pilote-de-la-performance-energetique/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "Environnement Magazine – Un projet de démonstrateur d'IA pilote de la performance énergétique",
+    "url": "https://www.environnement-magazine.fr/cleantech/article/2024/09/24/150170/projet-demonstrateur-ia-pilote-performance-energetique",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "grids",
+  "region": "europe",
+  "readiness": {
+   "stage": "pilot",
+   "basis": "ai-estimate"
+  },
+  "gb": {
+   "status": "not-yet",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": true,
+   "note": "Remote AI control of building HVAC and flexibility adds connected, remotely actuated devices that could be attacked.",
+   "basis": "ai-compiled"
+  },
+  "forecast": {
+   "estimatedYear": 2030,
+   "estimatedOn": "2027-01-01",
+   "revisions": []
+  },
+  "evidence_terms": [
+   "IA Eco-Pilot",
+   "Métropole du Grand Paris",
+   "Tilt",
+   "éco-énergie tertiaire"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
+ },
+ {
+  "id": "ai-found-blind-geothermal-system-zanskar-big-blind",
+  "field": "energy",
+  "origin": "industry",
+  "status": "landed",
+  "title": "AI-found blind geothermal system (Zanskar, Big Blind)",
+  "research": {
+   "year": 2024,
+   "what": "Probabilistic AI prospecting models trained on known hidden (blind) geothermal systems, used to pick drilling targets with no surface signs. Origin: Zanskar's in-house AI prospecting toolkit, applied to field operations from its May 2024 purchase of the Lightning Dock plant in New Mexico (the cited sources do not give an earlier start date)."
+  },
+  "change": {
+   "year": 2025,
+   "what": "Drilling confirmed a commercial-grade 250°F reservoir at Big Blind in Nevada, the first blind geothermal system confirmed by industry in the US in over 30 years."
+  },
+  "confidence": "medium",
+  "note": "It moves AI from operations into exploration, which could open the large share of US geothermal resources that are hidden.",
+  "desnz": "rd",
+  "refs": [
+   {
+    "label": "GlobeNewswire via Yahoo Finance: Zanskar Reveals 'Big Blind'",
+    "url": "https://finance.yahoo.com/news/zanskar-reveals-big-blind-discovery-130000052.html",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "CNN: A startup discovered a hidden source of clean energy using AI",
+    "url": "https://www.cnn.com/2025/12/12/climate/blind-geothermal-clean-energy-discovery",
+    "status": "ok",
+    "checked": "2027-01-01"
+   },
+   {
+    "label": "MIT Technology Review: How AI is uncovering hidden geothermal energy resources",
+    "url": "https://www.technologyreview.com/2025/12/04/1128763/ai-geothermal-zanskar/",
+    "status": "ok",
+    "checked": "2027-01-01"
+   }
+  ],
+  "subfield": "grids",
+  "region": "us",
+  "readiness": {
+   "stage": "pilot",
+   "basis": "ai-estimate"
+  },
+  "gb": {
+   "status": "not-yet",
+   "basis": "ai-estimate"
+  },
+  "security": {
+   "expandsAttackSurface": false,
+   "note": "Little direct cyber impact; it relies on proprietary geological datasets and models that need protecting.",
+   "basis": "ai-compiled"
+  },
+  "evidence_terms": [
+   "Zanskar",
+   "Big Blind",
+   "blind geothermal system"
+  ],
+  "proposed": "2027-01-01",
+  "attempts": 1,
+  "foundBy": "deep-search"
  }
 ]
